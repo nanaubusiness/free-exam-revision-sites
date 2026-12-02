@@ -9,17 +9,17 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
+- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
@@ -788,8 +788,8 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Development](https://lessicon.com/s/6dccd84749ee?src=github&c=cbse10-development) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Globalisation and the Indian economy](https://lessicon.com/s/6517b3e551b6?src=github&c=cbse10-globalisation) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Development](https://lessicon.com/library/cbse-class-10-economics/development?src=github&c=cbse10-development) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Globalisation and the Indian economy](https://lessicon.com/library/cbse-class-10-economics/globalisation-and-the-indian-economy?src=github&c=cbse10-globalisation) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Money and credit](https://lessicon.com/library/cbse-class-10-economics/money-and-credit?src=github&c=cbse10-money-credit) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Sectors of the Indian economy](https://lessicon.com/library/cbse-class-10-economics/sectors-of-the-indian-economy?src=github&c=cbse10-sectors-economy) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 
@@ -798,9 +798,9 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Agriculture](https://lessicon.com/library/cbse-class-10-geography/agriculture?src=github&c=cbse10-agriculture) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Manufacturing industries](https://lessicon.com/s/cbb841426d2f?src=github&c=cbse10-manufacturing) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Minerals and energy resources](https://lessicon.com/s/c8fa65fea9d3?src=github&c=cbse10-minerals-energy) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Resources and development](https://lessicon.com/s/5b3b346d7a79?src=github&c=cbse10-resources-development) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Manufacturing industries](https://lessicon.com/library/cbse-class-10-geography/manufacturing-industries?src=github&c=cbse10-manufacturing) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Minerals and energy resources](https://lessicon.com/library/cbse-class-10-geography/minerals-and-energy-resources?src=github&c=cbse10-minerals-energy) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Resources and development](https://lessicon.com/library/cbse-class-10-geography/resources-and-development?src=github&c=cbse10-resources-development) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 10 History
 
@@ -813,9 +813,9 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Areas related to circles](https://lessicon.com/s/935f7ef63b7c?src=github&c=cbse10-areas-circles) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Areas related to circles](https://lessicon.com/library/cbse-class-10-maths/areas-related-to-circles?src=github&c=cbse10-areas-circles) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Arithmetic progressions](https://lessicon.com/library/cbse-class-10-maths/arithmetic-progressions?src=github&c=cbse10-arithmetic-progressions) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Circles](https://lessicon.com/s/4f8827116ba5?src=github&c=cbse10-circles) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Circles](https://lessicon.com/library/cbse-class-10-maths/circles?src=github&c=cbse10-circles) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Coordinate geometry](https://lessicon.com/library/cbse-class-10-maths/coordinate-geometry?src=github&c=cbse10-coordinate-geometry) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Introduction to trigonometry](https://lessicon.com/library/cbse-class-10-maths/introduction-to-trigonometry?src=github&c=cbse10-trigonometry) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Mean, median and mode of grouped data](https://lessicon.com/library/cbse-class-10-maths/mean-median-and-mode-of-grouped-data?src=github&c=cbse10-statistics) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
@@ -832,8 +832,8 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Gender, religion and caste](https://lessicon.com/s/74e154d68d49?src=github&c=cbse10-gender-religion-caste) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Outcomes of democracy](https://lessicon.com/s/4a1a8eba2617?src=github&c=cbse10-outcomes-democracy) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Gender, religion and caste](https://lessicon.com/library/cbse-class-10-political-science/gender-religion-and-caste?src=github&c=cbse10-gender-religion-caste) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Outcomes of democracy](https://lessicon.com/library/cbse-class-10-political-science/outcomes-of-democracy?src=github&c=cbse10-outcomes-democracy) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 10 Science
 
@@ -845,8 +845,8 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Control and coordination](https://lessicon.com/library/cbse-class-10-science/control-and-coordination?src=github&c=cbse10-control-coordination) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Electricity](https://lessicon.com/library/cbse-class-10-science/electricity?src=github&c=cbse10-electricity) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Heredity](https://lessicon.com/library/cbse-class-10-science/heredity?src=github&c=cbse10-heredity) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [How do organisms reproduce](https://lessicon.com/s/57efc4a0c705?src=github&c=cbse10-reproduction) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Life processes](https://lessicon.com/s/f40fc4becc7a?src=github&c=cbse10-life-processes) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [How do organisms reproduce](https://lessicon.com/library/cbse-class-10-science/how-do-organisms-reproduce?src=github&c=cbse10-reproduction) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Life processes](https://lessicon.com/library/cbse-class-10-science/life-processes?src=github&c=cbse10-life-processes) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Light: reflection and refraction](https://lessicon.com/library/cbse-class-10-science/light-reflection-and-refraction?src=github&c=cbse10-light) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Magnetic effects of electric current](https://lessicon.com/library/cbse-class-10-science/magnetic-effects-of-electric-current?src=github&c=cbse10-magnetic-effects) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Metals and non-metals](https://lessicon.com/library/cbse-class-10-science/metals-and-non-metals?src=github&c=cbse10-metals-nonmetals) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
