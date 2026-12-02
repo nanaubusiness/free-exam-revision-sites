@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-418 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+431 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -9,17 +9,17 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
-- NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
@@ -41,7 +41,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
 - [University (first year)](#university-first-year) (67)
-- [Other](#other) (52)
+- [Other](#other) (65)
 
 ## NCEA (New Zealand)
 
@@ -703,7 +703,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Addition reactions of alkenes](https://lessicon.com/library/university-organic-chemistry/addition-reactions-of-alkenes?src=github&c=uni-orgo-alkene-addition) | University Organic Chemistry I midterm / final | US college Organic Chemistry I exams and finals, Nov 16–Dec 18 2026 |  |
-| [Aldehydes and ketones](https://lessicon.com/s/2254a49587bb?src=github&c=uni-orgo-carbonyls) | University Organic Chemistry II final | US college finals, Dec 7–18 2026 |  |
+| [Aldehydes and ketones](https://lessicon.com/library/university-organic-chemistry/aldehydes-and-ketones?src=github&c=uni-orgo-carbonyls) | University Organic Chemistry II final | US college finals, Dec 7–18 2026 |  |
 | [Conformations and cyclohexane chairs](https://lessicon.com/library/university-organic-chemistry/conformations-and-cyclohexane-chairs?src=github&c=uni-orgo-chairs) | University Organic Chemistry I final | US college finals, Dec 7–18 2026 |  |
 | [E1 and E2 elimination reactions](https://lessicon.com/library/university-organic-chemistry/e1-and-e2-elimination-reactions?src=github&c=uni-orgo-e1-e2) | University Organic Chemistry I midterm / final | US college Organic Chemistry I exams and finals, Nov 16–Dec 18 2026 |  |
 | [Electrophilic aromatic substitution](https://lessicon.com/library/university-organic-chemistry/electrophilic-aromatic-substitution?src=github&c=uni-orgo-eas) | University Organic Chemistry II final | US college finals, Dec 7–18 2026 |  |
@@ -771,28 +771,56 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Quant: Algebra, Geometry and Number System](https://lessicon.com/library/cat/quant-algebra-geometry-and-number-system?src=github&c=cat-algebra-geometry-numbers) | CAT 2026 Quantitative Aptitude (exam Sunday 29 November 2026) |  |  |
 | [Quant: Arithmetic](https://lessicon.com/library/cat/quant-arithmetic?src=github&c=cat-arithmetic) | CAT 2026 Quantitative Aptitude (exam Sunday 29 November 2026) |  |  |
 
+### CBSE Class 10 Civics
+
+| Topic | Exam / board | When | Built from |
+|---|---|---|---|
+| [Federalism](https://lessicon.com/s/ebe916d20c75?src=github&c=cbse10-federalism) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+
+### CBSE Class 10 Economics
+
+| Topic | Exam / board | When | Built from |
+|---|---|---|---|
+| [Sectors of the Indian economy](https://lessicon.com/s/aff4edcf3e50?src=github&c=cbse10-sectors-economy) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+
+### CBSE Class 10 History
+
+| Topic | Exam / board | When | Built from |
+|---|---|---|---|
+| [Nationalism in India](https://lessicon.com/s/ae6affc1d3d2?src=github&c=cbse10-nationalism-india) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [The rise of nationalism in Europe](https://lessicon.com/s/7974196e0bb6?src=github&c=cbse10-nationalism-europe) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+
 ### CBSE Class 10 Maths
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Arithmetic progressions](https://lessicon.com/s/0e0c902623fe?src=github&c=cbse10-arithmetic-progressions) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Introduction to trigonometry](https://lessicon.com/s/a63680a94452?src=github&c=cbse10-trigonometry) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Mean, median and mode of grouped data](https://lessicon.com/s/9e8e7cf56a12?src=github&c=cbse10-statistics) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Quadratic equations](https://lessicon.com/s/edfd4f9f8f5f?src=github&c=cbse10-quadratic-equations) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Arithmetic progressions](https://lessicon.com/library/cbse-class-10-maths/arithmetic-progressions?src=github&c=cbse10-arithmetic-progressions) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Coordinate geometry](https://lessicon.com/s/e4d5eb2aee3e?src=github&c=cbse10-coordinate-geometry) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Introduction to trigonometry](https://lessicon.com/library/cbse-class-10-maths/introduction-to-trigonometry?src=github&c=cbse10-trigonometry) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Mean, median and mode of grouped data](https://lessicon.com/library/cbse-class-10-maths/mean-median-and-mode-of-grouped-data?src=github&c=cbse10-statistics) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Pair of linear equations in two variables](https://lessicon.com/s/ef5112b0c144?src=github&c=cbse10-linear-equations) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Polynomials](https://lessicon.com/s/fe7ec2ebe6c1?src=github&c=cbse10-polynomials) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Probability](https://lessicon.com/s/50a057c38d75?src=github&c=cbse10-probability) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Quadratic equations](https://lessicon.com/library/cbse-class-10-maths/quadratic-equations?src=github&c=cbse10-quadratic-equations) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Real numbers](https://lessicon.com/s/c5b06ae20d74?src=github&c=cbse10-real-numbers) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Surface areas and volumes](https://lessicon.com/s/621827c7fc25?src=github&c=cbse10-surface-areas-volumes) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Triangles: similarity](https://lessicon.com/s/ac569cd06e74?src=github&c=cbse10-triangles) | CBSE Class 10 Maths board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 10 Science
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Acids, bases and salts](https://lessicon.com/library/cbse-class-10-science/acids-bases-and-salts?src=github&c=cbse10-acids-bases-salts) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Carbon and its compounds](https://lessicon.com/s/45f904e32a5a?src=github&c=cbse10-carbon-compounds) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Carbon and its compounds](https://lessicon.com/library/cbse-class-10-science/carbon-and-its-compounds?src=github&c=cbse10-carbon-compounds) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Chemical reactions and equations](https://lessicon.com/library/cbse-class-10-science/chemical-reactions-and-equations?src=github&c=cbse10-chemical-reactions) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Control and coordination](https://lessicon.com/library/cbse-class-10-science/control-and-coordination?src=github&c=cbse10-control-coordination) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Electricity](https://lessicon.com/library/cbse-class-10-science/electricity?src=github&c=cbse10-electricity) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Heredity](https://lessicon.com/s/c88c9b06c2eb?src=github&c=cbse10-heredity) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Light: reflection and refraction](https://lessicon.com/library/cbse-class-10-science/light-reflection-and-refraction?src=github&c=cbse10-light) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Magnetic effects of electric current](https://lessicon.com/s/6af1c7b16034?src=github&c=cbse10-magnetic-effects) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Metals and non-metals](https://lessicon.com/s/ce283b75d219?src=github&c=cbse10-metals-nonmetals) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [The human eye and the colourful world](https://lessicon.com/s/f2d2fd2c9ca3?src=github&c=cbse10-human-eye) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Magnetic effects of electric current](https://lessicon.com/library/cbse-class-10-science/magnetic-effects-of-electric-current?src=github&c=cbse10-magnetic-effects) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Metals and non-metals](https://lessicon.com/library/cbse-class-10-science/metals-and-non-metals?src=github&c=cbse10-metals-nonmetals) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Our environment](https://lessicon.com/s/b22df0713a55?src=github&c=cbse10-our-environment) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [The human eye and the colourful world](https://lessicon.com/library/cbse-class-10-science/the-human-eye-and-the-colourful-world?src=github&c=cbse10-human-eye) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CLAT
 
