@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-320 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+329 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -9,22 +9,22 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 3 Earth and Space Science exam, Wed 2 Dec 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Earth and Space Science exam, Tue 1 Dec 2026 9:30am (NZQA timetable)
+- NCEA Level 3 Earth and Space Science exam, Wed 2 Dec 2026 2:00pm (NZQA timetable)
 - SAT: Sat 5 Dec 2026 (registration deadline 20 Nov): 5 sites
 - UK Year 11 GCSE mocks: mid-November to mid-December 2026, school by school: 79 sites
 - UK Year 13 A-level mocks and autumn tests: November to December 2026: 14 sites
@@ -35,7 +35,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Contents
 
 - [NCEA (New Zealand)](#ncea-new-zealand) (30)
-- [GCSE (AQA, Edexcel, OCR)](#gcse-aqa-edexcel-ocr) (139)
+- [GCSE (AQA, Edexcel, OCR)](#gcse-aqa-edexcel-ocr) (148)
 - [A-level](#a-level) (21)
 - [AP (College Board)](#ap-college-board) (53)
 - [SAT](#sat) (7)
@@ -212,10 +212,12 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
+| [A Christmas Carol: poverty and social responsibility](https://lessicon.com/s/4e0ce372f1b7?src=github&c=gcse-carol-poverty) | GCSE (AQA) |  |  |
 | [A Christmas Carol: stave-by-stave summary](https://lessicon.com/library/gcse-english-literature/a-christmas-carol-stave-by-stave-summary?src=github&c=gcse-christmas-carol-staves) | AQA GCSE English Literature Paper 1 (Section B: 19th-century novel) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [A Christmas Carol: themes, characters and quotations](https://lessicon.com/library/gcse-english-literature/a-christmas-carol-themes-characters-and-quotations?src=github&c=a-christmas-carol-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
 | [An Inspector Calls: themes, characters and quotations](https://lessicon.com/library/gcse-english-literature/an-inspector-calls-themes-characters-and-quotations?src=github&c=an-inspector-calls-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
 | [Bayonet Charge by Ted Hughes: poem analysis](https://lessicon.com/library/gcse-english-literature/bayonet-charge-by-ted-hughes-poem-analysis?src=github&c=gcse-bayonet-charge) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [Checking Out Me History: poem analysis](https://lessicon.com/s/eb05f4e9f9d7?src=github&c=gcse-checking-out-me-history) | GCSE (AQA) |  |  |
 | [Eric Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/eric-birling-character-and-key-quotes?src=github&c=gcse-eric-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Exposure by Wilfred Owen: poem analysis](https://lessicon.com/library/gcse-english-literature/exposure-by-wilfred-owen-poem-analysis?src=github&c=gcse-exposure-owen) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Extract from The Prelude: poem analysis](https://lessicon.com/library/gcse-english-literature/extract-from-the-prelude-poem-analysis?src=github&c=gcse-prelude-extract) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
@@ -223,6 +225,10 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Inspector Goole: character and key quotes](https://lessicon.com/library/gcse-english-literature/inspector-goole-character-and-key-quotes?src=github&c=gcse-inspector-goole) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Jekyll and Hyde: chapter-by-chapter summary](https://lessicon.com/library/gcse-english-literature/jekyll-and-hyde-chapter-by-chapter-summary?src=github&c=gcse-jekyll-hyde-chapters) | AQA GCSE English Literature Paper 1 (Section B: 19th-century novel) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Jekyll and Hyde: characters and key quotes](https://lessicon.com/library/gcse-english-literature/jekyll-and-hyde-characters-and-key-quotes?src=github&c=gcse-jekyll-hyde-characters) | AQA GCSE English Literature Paper 1 (Section B: 19th-century novel) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [Jekyll and Hyde: science and religion](https://lessicon.com/s/cd4c3f7421a9?src=github&c=gcse-jekyll-hyde-science-religio) | GCSE (AQA) |  |  |
+| [Jekyll and Hyde: the theme of duality](https://lessicon.com/s/7578cf03a35e?src=github&c=gcse-jekyll-hyde-duality) | GCSE (AQA) |  |  |
+| [Juliet: character and key quotes](https://lessicon.com/s/d313139f5981?src=github&c=gcse-juliet-character) | GCSE (AQA) |  |  |
+| [Kamikaze by Beatrice Garland: poem analysis](https://lessicon.com/s/49cf9f6bfefc?src=github&c=gcse-kamikaze) | GCSE (AQA) |  |  |
 | [Lady Macbeth: character and key quotes](https://lessicon.com/library/gcse-english-literature/lady-macbeth-character-and-key-quotes?src=github&c=gcse-lady-macbeth) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [London by William Blake: poem analysis](https://lessicon.com/library/gcse-english-literature/london-by-william-blake-poem-analysis?src=github&c=gcse-london-blake) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Macbeth Act 1: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-1-scene-by-scene-summary?src=github&c=gcse-macbeth-act-1) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
@@ -238,6 +244,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Mrs Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/mrs-birling-character-and-key-quotes?src=github&c=gcse-mrs-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [My Last Duchess: poem analysis](https://lessicon.com/library/gcse-english-literature/my-last-duchess-poem-analysis?src=github&c=gcse-my-last-duchess) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Ozymandias poem analysis](https://lessicon.com/library/gcse-english-literature/ozymandias-poem-analysis?src=github&c=gcse-ozymandias) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [Poppies by Jane Weir: poem analysis](https://lessicon.com/s/2d3300520c88?src=github&c=gcse-poppies) | GCSE (AQA) |  |  |
 | [Reality of war: comparing poems](https://lessicon.com/library/gcse-english-literature/reality-of-war-comparing-poems?src=github&c=gcse-pc-war-compare) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Remains by Simon Armitage: poem analysis](https://lessicon.com/library/gcse-english-literature/remains-by-simon-armitage-poem-analysis?src=github&c=gcse-remains) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Romeo and Juliet: themes, characters and quotations](https://lessicon.com/library/gcse-english-literature/romeo-and-juliet-themes-characters-and-quotations?src=github&c=romeo-and-juliet-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
@@ -246,7 +253,9 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Sheila Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/sheila-birling-character-and-key-quotes?src=github&c=gcse-sheila-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Storm on the Island: poem analysis](https://lessicon.com/library/gcse-english-literature/storm-on-the-island-poem-analysis?src=github&c=gcse-storm-on-the-island) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [The Charge of the Light Brigade: poem analysis](https://lessicon.com/library/gcse-english-literature/the-charge-of-the-light-brigade-poem-analysis?src=github&c=gcse-charge-light-brigade) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [The Emigrée by Carol Rumens: poem analysis](https://lessicon.com/s/b76ad80f1a72?src=github&c=gcse-the-emigree) | GCSE (AQA) |  |  |
 | [The Strange Case of Dr Jekyll and Mr Hyde: themes and quotations](https://lessicon.com/library/gcse-english-literature/the-strange-case-of-dr-jekyll-and-mr-hyde-themes?src=github&c=jekyll-and-hyde-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
+| [Tissue by Imtiaz Dharker: poem analysis](https://lessicon.com/s/640b0f7af89b?src=github&c=gcse-tissue) | GCSE (AQA) |  |  |
 | [War Photographer by Carol Ann Duffy: poem analysis](https://lessicon.com/s/b555c31de4ad?src=github&c=gcse-war-photographer) | GCSE (AQA) |  |  |
 
 ### GCSE Geography
