@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-374 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+376 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -9,17 +9,17 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
-- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
@@ -29,7 +29,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - UK Year 11 GCSE mocks: mid-November to mid-December 2026, school by school: 79 sites
 - UK Year 13 A-level mocks and autumn tests: November to December 2026: 14 sites
 - US AP unit tests: November to early December 2026: 34 sites
-- US college first-year midterms and finals: Nov 16 to Dec 18 2026: 35 sites
+- US college first-year midterms and finals: Nov 16 to Dec 18 2026: 37 sites
 - IB Diploma: May 2027 session (the Nov 2026 session ends 13 Nov): 2 sites
 
 ## Contents
@@ -40,7 +40,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [AP (College Board)](#ap-college-board) (65)
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
-- [University (first year)](#university-first-year) (36)
+- [University (first year)](#university-first-year) (38)
 - [Other](#other) (39)
 
 ## NCEA (New Zealand)
@@ -184,7 +184,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Acids, alkalis and salts](https://lessicon.com/s/aa7ed0597fd4?src=github&c=gcse-acids-alkalis) | GCSE (AQA/Edexcel/OCR) |  |  |
+| [Acids, alkalis and salts](https://lessicon.com/library/gcse-chemistry/acids-alkalis-and-salts?src=github&c=gcse-acids-alkalis) | GCSE (AQA/Edexcel/OCR) |  |  |
 | [Atomic structure](https://lessicon.com/library/gcse-chemistry/atomic-structure?src=github&c=gcse-atomic-structure) | GCSE (AQA/Edexcel/OCR) |  |  |
 | [Chemical analysis](https://lessicon.com/library/gcse-chemistry/chemical-analysis?src=github&c=gcse-chemical-analysis) | GCSE Chemistry Paper 2 (AQA 8462 Chemical analysis) | UK Year 11 mocks, Nov 16–Dec 4 2026 |  |
 | [Chemistry required practicals](https://lessicon.com/library/gcse-chemistry/chemistry-required-practicals?src=github&c=gcse-required-practicals-chemist) | AQA GCSE Chemistry 8462 / Combined Science Trilogy 8464 required practicals | UK Year 11 mocks, Nov 16–Dec 4 2026 |  |
@@ -197,7 +197,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Organic chemistry: alkenes, alcohols and polymers](https://lessicon.com/library/gcse-chemistry/organic-chemistry-alkenes-alcohols-and-polymers?src=github&c=gcse-organic-chemistry) | GCSE Chemistry Paper 2 (AQA 8462 Organic chemistry: alkenes, alcohols, carboxylic acids, polymers) | UK Year 11 mocks, Nov 16–Dec 4 2026 |  |
 | [Rates of reaction](https://lessicon.com/library/gcse-chemistry/rates-of-reaction?src=github&c=gcse-rates-of-reaction) | GCSE (AQA/Edexcel/OCR) |  |  |
 | [Reactions of acids and neutralisation](https://lessicon.com/library/gcse-chemistry/reactions-of-acids-and-neutralisation?src=github&c=yt-cognito-neutralisation) | GCSE Chemistry Paper 1 (chemical changes: acids, salts, neutralisation) | UK Year 11 mocks, mid-Nov to mid-Dec 2026 | [GCSE Chemistry - Neutralisation Reactions / Reactions of Acids (2027/28 exams)](https://www.youtube.com/watch?v=vcxlISVJ6Os) by Cognito |
-| [Reversible reactions and equilibrium](https://lessicon.com/s/25b8b921c265?src=github&c=gcse-reversible-reactions) | GCSE (AQA/Edexcel/OCR) |  |  |
+| [Reversible reactions and equilibrium](https://lessicon.com/library/gcse-chemistry/reversible-reactions-and-equilibrium?src=github&c=gcse-reversible-reactions) | GCSE (AQA/Edexcel/OCR) |  |  |
 | [Strong and weak acids](https://lessicon.com/library/gcse-chemistry/strong-and-weak-acids?src=github&c=yt-freesciencelessons-strong-wea) | GCSE Chemistry Paper 1 (chemical changes: strong and weak acids, Higher) | UK Year 11 mocks, mid-Nov to mid-Dec 2026 | [GCSE Chemistry Revision "Strong and Weak Acids"](https://www.youtube.com/watch?v=4pIHhXfGZlE) by Freesciencelessons |
 | [The periodic table: groups 1, 7 and 0](https://lessicon.com/library/gcse-chemistry/the-periodic-table-groups-1-7-and-0?src=github&c=gcse-periodic-table) | GCSE (AQA/Edexcel/OCR) |  |  |
 | [The reactivity series](https://lessicon.com/library/gcse-chemistry/the-reactivity-series?src=github&c=gcse-reactivity-series) | GCSE (AQA/Edexcel/OCR) |  |  |
@@ -214,13 +214,13 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [A Christmas Carol: Christmas and family](https://lessicon.com/library/gcse-english-literature/a-christmas-carol-christmas-and-family?src=github&c=gcse-carol-christmas-family) | GCSE (AQA) |  |  |
-| [A Christmas Carol: poverty and social responsibility](https://lessicon.com/library/gcse-english-literature/a-christmas-carol-poverty-and-social-responsibility?src=github&c=gcse-carol-poverty) | GCSE (AQA) |  |  |
+| [A Christmas Carol: Christmas and family](https://lessicon.com/library/gcse-english-literature/a-christmas-carol-christmas-and-family?src=github&c=gcse-carol-christmas-family) | AQA GCSE English Literature Paper 1 (Section B: 19th-century novel) |  |  |
+| [A Christmas Carol: poverty and social responsibility](https://lessicon.com/library/gcse-english-literature/a-christmas-carol-poverty-and-social-responsibility?src=github&c=gcse-carol-poverty) | AQA GCSE English Literature Paper 1 (Section B: 19th-century novel) |  |  |
 | [A Christmas Carol: stave-by-stave summary](https://lessicon.com/library/gcse-english-literature/a-christmas-carol-stave-by-stave-summary?src=github&c=gcse-christmas-carol-staves) | AQA GCSE English Literature Paper 1 (Section B: 19th-century novel) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [A Christmas Carol: themes, characters and quotations](https://lessicon.com/library/gcse-english-literature/a-christmas-carol-themes-characters-and-quotations?src=github&c=a-christmas-carol-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
 | [An Inspector Calls: themes, characters and quotations](https://lessicon.com/library/gcse-english-literature/an-inspector-calls-themes-characters-and-quotations?src=github&c=an-inspector-calls-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
 | [Bayonet Charge by Ted Hughes: poem analysis](https://lessicon.com/library/gcse-english-literature/bayonet-charge-by-ted-hughes-poem-analysis?src=github&c=gcse-bayonet-charge) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Checking Out Me History: poem analysis](https://lessicon.com/library/gcse-english-literature/checking-out-me-history-poem-analysis?src=github&c=gcse-checking-out-me-history) | GCSE (AQA) |  |  |
+| [Checking Out Me History: poem analysis](https://lessicon.com/library/gcse-english-literature/checking-out-me-history-poem-analysis?src=github&c=gcse-checking-out-me-history) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict) |  |  |
 | [Eric Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/eric-birling-character-and-key-quotes?src=github&c=gcse-eric-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Exposure by Wilfred Owen: poem analysis](https://lessicon.com/library/gcse-english-literature/exposure-by-wilfred-owen-poem-analysis?src=github&c=gcse-exposure-owen) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Extract from The Prelude: poem analysis](https://lessicon.com/library/gcse-english-literature/extract-from-the-prelude-poem-analysis?src=github&c=gcse-prelude-extract) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
@@ -228,27 +228,27 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Inspector Goole: character and key quotes](https://lessicon.com/library/gcse-english-literature/inspector-goole-character-and-key-quotes?src=github&c=gcse-inspector-goole) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Jekyll and Hyde: chapter-by-chapter summary](https://lessicon.com/library/gcse-english-literature/jekyll-and-hyde-chapter-by-chapter-summary?src=github&c=gcse-jekyll-hyde-chapters) | AQA GCSE English Literature Paper 1 (Section B: 19th-century novel) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Jekyll and Hyde: characters and key quotes](https://lessicon.com/library/gcse-english-literature/jekyll-and-hyde-characters-and-key-quotes?src=github&c=gcse-jekyll-hyde-characters) | AQA GCSE English Literature Paper 1 (Section B: 19th-century novel) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Jekyll and Hyde: science and religion](https://lessicon.com/library/gcse-english-literature/jekyll-and-hyde-science-and-religion?src=github&c=gcse-jekyll-hyde-science-religio) | GCSE (AQA) |  |  |
-| [Jekyll and Hyde: the theme of duality](https://lessicon.com/library/gcse-english-literature/jekyll-and-hyde-the-theme-of-duality?src=github&c=gcse-jekyll-hyde-duality) | GCSE (AQA) |  |  |
-| [Juliet: character and key quotes](https://lessicon.com/library/gcse-english-literature/juliet-character-and-key-quotes?src=github&c=gcse-juliet-character) | GCSE (AQA) |  |  |
-| [Kamikaze by Beatrice Garland: poem analysis](https://lessicon.com/library/gcse-english-literature/kamikaze-by-beatrice-garland-poem-analysis?src=github&c=gcse-kamikaze) | GCSE (AQA) |  |  |
+| [Jekyll and Hyde: science and religion](https://lessicon.com/library/gcse-english-literature/jekyll-and-hyde-science-and-religion?src=github&c=gcse-jekyll-hyde-science-religio) | AQA GCSE English Literature Paper 1 (Section B: 19th-century novel) |  |  |
+| [Jekyll and Hyde: the theme of duality](https://lessicon.com/library/gcse-english-literature/jekyll-and-hyde-the-theme-of-duality?src=github&c=gcse-jekyll-hyde-duality) | AQA GCSE English Literature Paper 1 (Section B: 19th-century novel) |  |  |
+| [Juliet: character and key quotes](https://lessicon.com/library/gcse-english-literature/juliet-character-and-key-quotes?src=github&c=gcse-juliet-character) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) |  |  |
+| [Kamikaze by Beatrice Garland: poem analysis](https://lessicon.com/library/gcse-english-literature/kamikaze-by-beatrice-garland-poem-analysis?src=github&c=gcse-kamikaze) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict) |  |  |
 | [Lady Macbeth: character and key quotes](https://lessicon.com/library/gcse-english-literature/lady-macbeth-character-and-key-quotes?src=github&c=gcse-lady-macbeth) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [London by William Blake: poem analysis](https://lessicon.com/library/gcse-english-literature/london-by-william-blake-poem-analysis?src=github&c=gcse-london-blake) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Macbeth Act 1: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-1-scene-by-scene-summary?src=github&c=gcse-macbeth-act-1) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Macbeth Act 2: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-2-scene-by-scene-summary?src=github&c=gcse-macbeth-act-2) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Macbeth Act 3: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-3-scene-by-scene-summary?src=github&c=gcse-macbeth-act-3) | GCSE (AQA) |  |  |
-| [Macbeth Act 4: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-4-scene-by-scene-summary?src=github&c=gcse-macbeth-act-4) | GCSE (AQA) |  |  |
-| [Macbeth Act 5: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-5-scene-by-scene-summary?src=github&c=gcse-macbeth-act-5) | GCSE (AQA) |  |  |
+| [Macbeth Act 3: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-3-scene-by-scene-summary?src=github&c=gcse-macbeth-act-3) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) |  |  |
+| [Macbeth Act 4: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-4-scene-by-scene-summary?src=github&c=gcse-macbeth-act-4) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) |  |  |
+| [Macbeth Act 5: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-5-scene-by-scene-summary?src=github&c=gcse-macbeth-act-5) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) |  |  |
 | [Macbeth: character and key quotes](https://lessicon.com/library/gcse-english-literature/macbeth-character-and-key-quotes?src=github&c=gcse-macbeth-character) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Macbeth: themes and quotations](https://lessicon.com/library/gcse-english-literature/macbeth-themes-and-quotations?src=github&c=macbeth-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
 | [Macduff and Banquo: characters and key quotes](https://lessicon.com/library/gcse-english-literature/macduff-and-banquo-characters-and-key-quotes?src=github&c=gcse-macduff-banquo) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Mercutio and Tybalt: characters and key quotes](https://lessicon.com/library/gcse-english-literature/mercutio-and-tybalt-characters-and-key-quotes?src=github&c=gcse-mercutio-tybalt) | GCSE (AQA) |  |  |
+| [Mercutio and Tybalt: characters and key quotes](https://lessicon.com/library/gcse-english-literature/mercutio-and-tybalt-characters-and-key-quotes?src=github&c=gcse-mercutio-tybalt) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) |  |  |
 | [Mr Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/mr-birling-character-and-key-quotes?src=github&c=gcse-mr-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Mrs Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/mrs-birling-character-and-key-quotes?src=github&c=gcse-mrs-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [My Last Duchess: poem analysis](https://lessicon.com/library/gcse-english-literature/my-last-duchess-poem-analysis?src=github&c=gcse-my-last-duchess) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Ozymandias poem analysis](https://lessicon.com/library/gcse-english-literature/ozymandias-poem-analysis?src=github&c=gcse-ozymandias) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Poppies by Jane Weir: poem analysis](https://lessicon.com/library/gcse-english-literature/poppies-by-jane-weir-poem-analysis?src=github&c=gcse-poppies) | GCSE (AQA) |  |  |
-| [Power of nature: comparing poems](https://lessicon.com/s/e152970229bd?src=github&c=gcse-pc-nature-compare) | GCSE (AQA) |  |  |
+| [Poppies by Jane Weir: poem analysis](https://lessicon.com/library/gcse-english-literature/poppies-by-jane-weir-poem-analysis?src=github&c=gcse-poppies) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict) |  |  |
+| [Power of nature: comparing poems](https://lessicon.com/library/gcse-english-literature/power-of-nature-comparing-poems?src=github&c=gcse-pc-nature-compare) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict) |  |  |
 | [Reality of war: comparing poems](https://lessicon.com/library/gcse-english-literature/reality-of-war-comparing-poems?src=github&c=gcse-pc-war-compare) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Remains by Simon Armitage: poem analysis](https://lessicon.com/library/gcse-english-literature/remains-by-simon-armitage-poem-analysis?src=github&c=gcse-remains) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Romeo and Juliet: themes, characters and quotations](https://lessicon.com/library/gcse-english-literature/romeo-and-juliet-themes-characters-and-quotations?src=github&c=romeo-and-juliet-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
@@ -257,10 +257,10 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Sheila Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/sheila-birling-character-and-key-quotes?src=github&c=gcse-sheila-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Storm on the Island: poem analysis](https://lessicon.com/library/gcse-english-literature/storm-on-the-island-poem-analysis?src=github&c=gcse-storm-on-the-island) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [The Charge of the Light Brigade: poem analysis](https://lessicon.com/library/gcse-english-literature/the-charge-of-the-light-brigade-poem-analysis?src=github&c=gcse-charge-light-brigade) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [The Emigrée by Carol Rumens: poem analysis](https://lessicon.com/library/gcse-english-literature/the-emigree-by-carol-rumens-poem-analysis?src=github&c=gcse-the-emigree) | GCSE (AQA) |  |  |
+| [The Emigrée by Carol Rumens: poem analysis](https://lessicon.com/library/gcse-english-literature/the-emigree-by-carol-rumens-poem-analysis?src=github&c=gcse-the-emigree) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict) |  |  |
 | [The Strange Case of Dr Jekyll and Mr Hyde: themes and quotations](https://lessicon.com/library/gcse-english-literature/the-strange-case-of-dr-jekyll-and-mr-hyde-themes?src=github&c=jekyll-and-hyde-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
-| [Tissue by Imtiaz Dharker: poem analysis](https://lessicon.com/library/gcse-english-literature/tissue-by-imtiaz-dharker-poem-analysis?src=github&c=gcse-tissue) | GCSE (AQA) |  |  |
-| [War Photographer by Carol Ann Duffy: poem analysis](https://lessicon.com/library/gcse-english-literature/war-photographer-by-carol-ann-duffy-poem-analysis?src=github&c=gcse-war-photographer) | GCSE (AQA) |  |  |
+| [Tissue by Imtiaz Dharker: poem analysis](https://lessicon.com/library/gcse-english-literature/tissue-by-imtiaz-dharker-poem-analysis?src=github&c=gcse-tissue) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict) |  |  |
+| [War Photographer by Carol Ann Duffy: poem analysis](https://lessicon.com/library/gcse-english-literature/war-photographer-by-carol-ann-duffy-poem-analysis?src=github&c=gcse-war-photographer) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict) |  |  |
 
 ### GCSE Geography
 
@@ -269,16 +269,16 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Climate change](https://lessicon.com/library/gcse-geography/climate-change?src=github&c=gcse-climate-change) | AQA GCSE Geography Paper 1 (The challenge of natural hazards: climate change) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Coasts: processes and landforms](https://lessicon.com/library/gcse-geography/coasts-processes-and-landforms?src=github&c=gcse-coasts) | GCSE Geography (AQA/Edexcel/OCR) |  |  |
 | [Cold environments](https://lessicon.com/library/gcse-geography/cold-environments?src=github&c=gcse-cold-environments) | AQA GCSE Geography Paper 1 (The living world: cold environments) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
-| [Geography fieldwork and enquiry skills](https://lessicon.com/s/39e4196f3557?src=github&c=gcse-fieldwork) | GCSE (AQA) |  |  |
+| [Geography fieldwork and enquiry skills](https://lessicon.com/library/gcse-geography/geography-fieldwork-and-enquiry-skills?src=github&c=gcse-fieldwork) | AQA GCSE Geography Paper 3: Geographical Applications |  |  |
 | [Glacial landscapes in the UK](https://lessicon.com/library/gcse-geography/glacial-landscapes-in-the-uk?src=github&c=gcse-glacial-landscapes) | AQA GCSE Geography Paper 1 (Physical landscapes in the UK: glacial landscapes) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
-| [Hot deserts](https://lessicon.com/library/gcse-geography/hot-deserts?src=github&c=gcse-hot-deserts) | GCSE (AQA) |  |  |
+| [Hot deserts](https://lessicon.com/library/gcse-geography/hot-deserts?src=github&c=gcse-hot-deserts) | AQA GCSE Geography Paper 1: The Living World |  |  |
 | [Plate tectonics and tectonic hazards](https://lessicon.com/library/gcse-geography/plate-tectonics-and-tectonic-hazards?src=github&c=gcse-plate-tectonics) | GCSE Geography (AQA/Edexcel/OCR) |  |  |
 | [Resource management in the UK](https://lessicon.com/library/gcse-geography/resource-management-in-the-uk?src=github&c=gcse-resource-management) | AQA GCSE Geography Paper 2 (The challenge of resource management) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Rivers: processes and landforms](https://lessicon.com/library/gcse-geography/rivers-processes-and-landforms?src=github&c=gcse-rivers) | GCSE Geography (AQA/Edexcel/OCR) |  |  |
 | [The changing economic world: development and Nigeria](https://lessicon.com/library/gcse-geography/the-changing-economic-world-development-and-nigeria?src=github&c=gcse-changing-economic-world) | AQA GCSE Geography Paper 2 (The changing economic world) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
-| [The UK economy in the 21st century](https://lessicon.com/library/gcse-geography/the-uk-economy-in-the-21st-century?src=github&c=gcse-uk-economy) | GCSE (AQA) |  |  |
+| [The UK economy in the 21st century](https://lessicon.com/library/gcse-geography/the-uk-economy-in-the-21st-century?src=github&c=gcse-uk-economy) | AQA GCSE Geography Paper 2: The Changing Economic World |  |  |
 | [Tropical storms](https://lessicon.com/library/gcse-geography/tropical-storms?src=github&c=gcse-tropical-storms) | AQA GCSE Geography Paper 1 (The challenge of natural hazards: weather hazards) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
-| [UK physical landscapes: rocks and relief](https://lessicon.com/library/gcse-geography/uk-physical-landscapes-rocks-and-relief?src=github&c=gcse-uk-landscapes) | GCSE (AQA) |  |  |
+| [UK physical landscapes: rocks and relief](https://lessicon.com/library/gcse-geography/uk-physical-landscapes-rocks-and-relief?src=github&c=gcse-uk-landscapes) | AQA GCSE Geography Paper 1: Physical Landscapes in the UK |  |  |
 | [Urban issues and challenges](https://lessicon.com/library/gcse-geography/urban-issues-and-challenges?src=github&c=gcse-urban-issues) | AQA GCSE Geography Paper 2 (Urban issues and challenges) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 
 ### GCSE History
@@ -290,13 +290,13 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Causes of the Second World War, 1919-1939](https://lessicon.com/library/gcse-history/causes-of-the-second-world-war-1919-1939?src=github&c=causes-of-ww2) | GCSE (AQA/Edexcel/OCR) |  |  |
 | [Cold War crises, 1958-1970](https://lessicon.com/library/gcse-history/cold-war-crises-1958-1970?src=github&c=gcse-cold-war-crises) | Edexcel GCSE History Paper 2 (Superpower relations and the Cold War) / AQA Conflict and Tension 1945-1972 | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Crime and punishment in Britain, c1000-present](https://lessicon.com/library/gcse-history/crime-and-punishment-in-britain-c1000-present?src=github&c=gcse-crime-punishment) | Edexcel GCSE History Paper 1 (Crime and punishment in Britain, c1000-present, with Whitechapel) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
-| [Elizabeth and Spain, 1558-1588](https://lessicon.com/library/gcse-history/elizabeth-and-spain-1558-1588?src=github&c=gcse-early-elizabethan) | GCSE (Edexcel) |  |  |
+| [Elizabeth and Spain, 1558-1588](https://lessicon.com/library/gcse-history/elizabeth-and-spain-1558-1588?src=github&c=gcse-early-elizabethan) | Edexcel GCSE History: Early Elizabethan England |  |  |
 | [Elizabethan England, 1558-1603](https://lessicon.com/library/gcse-history/elizabethan-england-1558-1603?src=github&c=elizabethan-england) | GCSE (AQA/Edexcel) |  |  |
-| [Germany under Kaiser Wilhelm II, 1890-1918](https://lessicon.com/library/gcse-history/germany-under-kaiser-wilhelm-ii-1890-1918?src=github&c=gcse-germany-kaiser) | GCSE (AQA) |  |  |
+| [Germany under Kaiser Wilhelm II, 1890-1918](https://lessicon.com/library/gcse-history/germany-under-kaiser-wilhelm-ii-1890-1918?src=github&c=gcse-germany-kaiser) | AQA GCSE History: Germany 1890-1945 |  |  |
 | [Health and the people, c1000-present](https://lessicon.com/library/gcse-history/health-and-the-people-c1000-present?src=github&c=gcse-health-people) | AQA GCSE History Paper 2 (Britain: Health and the people, c1000 to the present day) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Henry VIII and his ministers, 1509-1540](https://lessicon.com/library/gcse-history/henry-viii-and-his-ministers-1509-1540?src=github&c=gcse-henry-viii) | Edexcel GCSE History Paper 2 (Henry VIII and his ministers, 1509-40) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Hitler's rise to power, 1929-1934](https://lessicon.com/library/gcse-history/hitlers-rise-to-power-1929-1934?src=github&c=rise-of-hitler) | GCSE (AQA/Edexcel) |  |  |
-| [Life in Elizabethan England, 1558-1603](https://lessicon.com/library/gcse-history/life-in-elizabethan-england-1558-1603?src=github&c=gcse-elizabethan-society) | GCSE (AQA) |  |  |
+| [Life in Elizabethan England, 1558-1603](https://lessicon.com/library/gcse-history/life-in-elizabethan-england-1558-1603?src=github&c=gcse-elizabethan-society) | AQA GCSE History: Elizabethan England |  |  |
 | [Life in Nazi Germany, 1933-1939](https://lessicon.com/library/gcse-history/life-in-nazi-germany-1933-1939?src=github&c=gcse-life-nazi-germany) | AQA GCSE History Paper 1 (Germany 1890-1945) / Edexcel Paper 3 (Weimar and Nazi Germany) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Medicine in Britain through time, c1250-present](https://lessicon.com/library/gcse-history/medicine-in-britain-through-time-c1250-present?src=github&c=medicine-through-time) | GCSE (Edexcel) |  |  |
 | [Nazi control of Germany, 1933-1939](https://lessicon.com/library/gcse-history/nazi-control-of-germany-1933-1939?src=github&c=gcse-nazi-control) | AQA GCSE History Paper 1 (Germany 1890-1945) / Edexcel Paper 3 (Weimar and Nazi Germany) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
@@ -306,7 +306,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [The end of the Cold War, 1970-1991](https://lessicon.com/library/gcse-history/the-end-of-the-cold-war-1970-1991?src=github&c=gcse-cold-war-end) | Edexcel GCSE History Paper 2 (Superpower relations and the Cold War, 1941-91: key topic 3) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [The First World War, 1914-1918: the fighting](https://lessicon.com/library/gcse-history/the-first-world-war-1914-1918-the-fighting?src=github&c=gcse-ww1-fighting) | AQA GCSE History Paper 1 (Conflict and Tension, 1894-1918) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [The League of Nations, 1920-1936](https://lessicon.com/library/gcse-history/the-league-of-nations-1920-1936?src=github&c=gcse-league-of-nations) | AQA GCSE History Paper 1 (Conflict and Tension, 1918-1939) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
-| [The People's Health, c1250-present](https://lessicon.com/library/gcse-history/the-peoples-health-c1250-present?src=github&c=gcse-ocr-peoples-health) | GCSE (OCR) |  |  |
+| [The People's Health, c1250-present](https://lessicon.com/library/gcse-history/the-peoples-health-c1250-present?src=github&c=gcse-ocr-peoples-health) | OCR GCSE History B: The People's Health |  |  |
 | [The Russian Revolutions of 1917](https://lessicon.com/library/gcse-history/the-russian-revolutions-of-1917?src=github&c=russian-revolution) | GCSE / A-level |  |  |
 | [The Treaty of Versailles, 1919](https://lessicon.com/library/gcse-history/the-treaty-of-versailles-1919?src=github&c=treaty-of-versailles) | GCSE (AQA/Edexcel/OCR) |  |  |
 | [The US civil rights movement, 1954-1968](https://lessicon.com/library/gcse-history/the-us-civil-rights-movement-1954-1968?src=github&c=us-civil-rights-movement) | GCSE (AQA/Edexcel/OCR) |  |  |
@@ -363,12 +363,12 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 |---|---|---|---|
 | [Christian beliefs and teachings](https://lessicon.com/library/gcse-religious-studies/christian-beliefs-and-teachings?src=github&c=gcse-christian-beliefs) | AQA GCSE Religious Studies A, Paper 1 (Christianity: beliefs and teachings) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Christian practices](https://lessicon.com/library/gcse-religious-studies/christian-practices?src=github&c=gcse-christian-practices) | AQA GCSE Religious Studies A, Paper 1 (Christianity: practices) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
-| [Human rights and social justice](https://lessicon.com/library/gcse-religious-studies/human-rights-and-social-justice?src=github&c=gcse-rs-human-rights) | GCSE (AQA) |  |  |
+| [Human rights and social justice](https://lessicon.com/library/gcse-religious-studies/human-rights-and-social-justice?src=github&c=gcse-rs-human-rights) | AQA GCSE Religious Studies A: Themes |  |  |
 | [Islam: key beliefs](https://lessicon.com/library/gcse-religious-studies/islam-key-beliefs?src=github&c=gcse-muslim-beliefs) | AQA GCSE Religious Studies A, Paper 1 (Islam: beliefs and teachings) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Islam: practices](https://lessicon.com/library/gcse-religious-studies/islam-practices?src=github&c=gcse-muslim-practices) | AQA GCSE Religious Studies A, Paper 1 (Islam: practices) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Relationships and families](https://lessicon.com/library/gcse-religious-studies/relationships-and-families?src=github&c=gcse-rs-relationships) | AQA GCSE Religious Studies A, Paper 2 (Theme A: Relationships and families) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
-| [Religion and life](https://lessicon.com/library/gcse-religious-studies/religion-and-life?src=github&c=gcse-rs-religion-life) | GCSE (AQA) |  |  |
-| [Religion, crime and punishment](https://lessicon.com/library/gcse-religious-studies/religion-crime-and-punishment?src=github&c=gcse-rs-crime-punishment) | GCSE (AQA) |  |  |
+| [Religion and life](https://lessicon.com/library/gcse-religious-studies/religion-and-life?src=github&c=gcse-rs-religion-life) | AQA GCSE Religious Studies A: Themes |  |  |
+| [Religion, crime and punishment](https://lessicon.com/library/gcse-religious-studies/religion-crime-and-punishment?src=github&c=gcse-rs-crime-punishment) | AQA GCSE Religious Studies A: Themes |  |  |
 | [Religion, peace and conflict](https://lessicon.com/library/gcse-religious-studies/religion-peace-and-conflict?src=github&c=gcse-rs-peace-conflict) | AQA GCSE Religious Studies A, Paper 2 (Theme D: Religion, peace and conflict) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 
 ## A-level
@@ -378,7 +378,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Biological molecules](https://lessicon.com/library/a-level-biology/biological-molecules?src=github&c=yt-amoebasisters-biomolecules) | A-level Biology: biological molecules (AQA topic 1 / OCR module 2) | UK Year 12 first-topic tests and Year 13 mocks, Nov 2026–Jan 2027 | [Biomolecules (Updated 2023)](https://www.youtube.com/watch?v=1Dx7LDwINLU) by Amoeba Sisters |
-| [Gene expression and epigenetics](https://lessicon.com/s/b2c389a97870?src=github&c=a-level-bio-gene-expression) | A-level (AQA) |  |  |
+| [Gene expression and epigenetics](https://lessicon.com/s/b2c389a97870?src=github&c=a-level-bio-gene-expression) | AQA A-level Biology Topic 8 |  |  |
 | [Inheritance and the chi-squared test](https://lessicon.com/library/a-level-biology/inheritance-and-the-chi-squared-test?src=github&c=a-level-bio-chi-squared) | A-level Biology Paper 2/3 (AQA 7402 Inheritance, chi-squared) | UK Year 13 autumn tests and mocks, Nov–Dec 2026 |  |
 | [Nerve impulses and the action potential](https://lessicon.com/library/a-level-biology/nerve-impulses-and-the-action-potential?src=github&c=action-potential) | A-level Biology / uni A&P |  |  |
 | [Populations and evolution](https://lessicon.com/library/a-level-biology/populations-and-evolution?src=github&c=a-level-bio-populations-evolutio) | A-level Biology Paper 2 (AQA 7402 Populations and evolution) | UK Year 13 autumn tests and mocks, Nov–Dec 2026 |  |
@@ -423,7 +423,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 |---|---|---|---|
 | [Attachment](https://lessicon.com/library/a-level-psychology/attachment?src=github&c=a-level-psychology-attachment) | A-level (AQA) |  |  |
 | [Memory](https://lessicon.com/library/a-level-psychology/memory?src=github&c=a-level-psychology-memory) | A-level (AQA) |  |  |
-| [Psychopathology](https://lessicon.com/s/0fb05fdb7698?src=github&c=a-level-psychology-psychopatholo) | A-level (AQA) |  |  |
+| [Psychopathology](https://lessicon.com/s/0fb05fdb7698?src=github&c=a-level-psychology-psychopatholo) | AQA A-level Psychology Paper 1 |  |  |
 | [Social influence](https://lessicon.com/library/a-level-psychology/social-influence?src=github&c=a-level-psychology-social-influe) | A-level (AQA) |  |  |
 
 ## AP (College Board)
@@ -445,7 +445,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Accumulation and Riemann sums review](https://lessicon.com/s/410358c5df8b?src=github&c=ap-calc-accumulation-riemann) | AP |  |  |
+| [Accumulation and Riemann sums review](https://lessicon.com/library/ap-calculus-ab/accumulation-and-riemann-sums-review?src=github&c=ap-calc-accumulation-riemann) | AP Calculus AB Unit 6 |  |  |
 | [Chain rule and implicit differentiation](https://lessicon.com/library/ap-calculus-ab/chain-rule-and-implicit-differentiation?src=github&c=ap-calc-chain-rule-implicit) | AP Calculus AB Unit 3 test (Composite, Implicit, and Inverse Functions) | US AP Calculus AB Unit 3 tests, Nov 2026 |  |
 | [Derivative rules](https://lessicon.com/library/ap-calculus-ab/derivative-rules?src=github&c=ap-calc-derivative-rules) | AP Calculus AB |  |  |
 | [Integrals and the FTC](https://lessicon.com/library/ap-calculus-ab/integrals-and-the-ftc?src=github&c=ap-calc-integrals-ftc) | AP Calculus AB |  |  |
@@ -458,8 +458,8 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Acids and bases](https://lessicon.com/s/946be413835d?src=github&c=ap-chem-acids-bases) | AP |  |  |
-| [Chemical equilibrium](https://lessicon.com/s/c667ff9cb6bf?src=github&c=ap-chem-equilibrium) | AP |  |  |
+| [Acids and bases](https://lessicon.com/library/ap-chemistry/acids-and-bases?src=github&c=ap-chem-acids-bases) | AP Chemistry Unit 8 |  |  |
+| [Chemical equilibrium](https://lessicon.com/library/ap-chemistry/chemical-equilibrium?src=github&c=ap-chem-equilibrium) | AP Chemistry Unit 7 |  |  |
 | [Chemical reactions and stoichiometry](https://lessicon.com/library/ap-chemistry/chemical-reactions-and-stoichiometry?src=github&c=ap-chem-stoichiometry-reactions) | AP Chemistry Unit 4 test (Chemical Reactions) | US AP Chemistry Unit 4 tests, Oct to Nov 2026 |  |
 | [Gas laws](https://lessicon.com/library/ap-chemistry/gas-laws?src=github&c=ap-chem-gas-laws) | AP Chemistry |  |  |
 | [Intermolecular forces](https://lessicon.com/library/ap-chemistry/intermolecular-forces?src=github&c=ap-chem-intermolecular-forces) | AP Chemistry |  |  |
@@ -478,7 +478,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Population and migration](https://lessicon.com/s/8daf018d67f6?src=github&c=ap-hug-population-migration) | AP |  |  |
+| [Population and migration](https://lessicon.com/s/8daf018d67f6?src=github&c=ap-hug-population-migration) | AP Human Geography Unit 2 |  |  |
 
 ### AP Macroeconomics
 
@@ -493,7 +493,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Elasticity](https://lessicon.com/s/e88383238e12?src=github&c=ap-micro-elasticity) | AP |  |  |
+| [Elasticity](https://lessicon.com/library/ap-microeconomics/elasticity?src=github&c=ap-micro-elasticity) | AP Microeconomics Unit 2 |  |  |
 | [Supply and demand](https://lessicon.com/library/ap-microeconomics/supply-and-demand?src=github&c=supply-and-demand) | AP Microeconomics |  |  |
 
 ### AP Physics 1
@@ -503,7 +503,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Forces and Newton's laws](https://lessicon.com/library/ap-physics-1/forces-and-newtons-laws?src=github&c=ap-physics-1-newtons-laws) | AP Physics 1 Unit 2 test (Force and Translational Dynamics) | US AP Physics 1 Unit 2 tests, Nov 2026 |  |
 | [Kinematics](https://lessicon.com/library/ap-physics-1/kinematics?src=github&c=ap-physics-1-kinematics) | AP Physics 1 |  |  |
 | [Momentum and impulse](https://lessicon.com/library/ap-physics-1/momentum-and-impulse?src=github&c=ap-physics-1-momentum) | AP Physics 1 Unit 4 test (Linear Momentum) | US AP Physics 1 momentum unit tests, late Nov to Dec 2026 |  |
-| [Torque and rotation](https://lessicon.com/s/03174cf8f336?src=github&c=ap-physics-1-rotation) | AP |  |  |
+| [Torque and rotation](https://lessicon.com/library/ap-physics-1/torque-and-rotation?src=github&c=ap-physics-1-rotation) | AP Physics 1 |  |  |
 | [Work, energy and power](https://lessicon.com/library/ap-physics-1/work-energy-and-power?src=github&c=yt-orgchemtutor-work-energy-powe) | AP Physics 1 Unit 3 (Work, Energy, and Power) test | US AP Physics 1 Unit 3 tests, Nov–Dec 2026 | [Work, Energy, and Power - Basic Introduction](https://www.youtube.com/watch?v=_MR1Dp8-F8w) by The Organic Chemistry Tutor |
 
 ### AP Precalculus
@@ -512,7 +512,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 |---|---|---|---|
 | [Exponential and logarithmic functions](https://lessicon.com/library/ap-precalculus/exponential-and-logarithmic-functions?src=github&c=ap-precalc-exponential-log) | AP Precalculus Unit 2 test (Exponential and Logarithmic Functions) | US AP Precalculus Unit 2 tests, Nov to Dec 2026 |  |
 | [Polynomial and rational functions](https://lessicon.com/library/ap-precalculus/polynomial-and-rational-functions?src=github&c=ap-precalc-polynomial-rational) | AP Precalculus Unit 1 test (Polynomial and Rational Functions) | US AP Precalculus Unit 1 tests and semester reviews, Nov to Dec 2026 |  |
-| [Trigonometric and polar functions](https://lessicon.com/s/773d02d09ec3?src=github&c=ap-precalc-trig) | AP |  |  |
+| [Trigonometric and polar functions](https://lessicon.com/library/ap-precalculus/trigonometric-and-polar-functions?src=github&c=ap-precalc-trig) | AP Precalculus Unit 3 |  |  |
 
 ### AP Psychology
 
@@ -523,14 +523,14 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Memory](https://lessicon.com/library/ap-psychology/memory?src=github&c=ap-psych-memory) | AP Psychology Unit 2 test (Cognition: memory) | US AP Psychology Unit 2 (Cognition) tests, Nov 2026 |  |
 | [Parts of the brain](https://lessicon.com/library/ap-psychology/parts-of-the-brain?src=github&c=ap-psych-brain-structures) | AP Psychology |  |  |
 | [Sensation and perception](https://lessicon.com/library/ap-psychology/sensation-and-perception?src=github&c=yt-crashcourse-sensation-percept) | AP Psychology unit tests (Biological Bases / Cognition: sensation and perception) | US AP Psychology unit tests, Nov–Dec 2026 | [Sensation and Perception: Crash Course Psychology #5](https://www.youtube.com/watch?v=unWnZvXJH2o) by CrashCourse |
-| [Social psychology](https://lessicon.com/s/a104ffa16f5f?src=github&c=ap-psych-social) | AP |  |  |
+| [Social psychology](https://lessicon.com/library/ap-psychology/social-psychology?src=github&c=ap-psych-social) | AP Psychology |  |  |
 | [Thinking and problem solving](https://lessicon.com/library/ap-psychology/thinking-and-problem-solving?src=github&c=yt-crashcourse-cognition) | AP Psychology Unit 2 (Cognition): thinking, problem solving, judgments and decisions | US AP Psychology Unit 2 tests and fall finals, Nov–Dec 2026 | [Cognition - How Your Mind Can Amaze and Betray You: Crash Course Psychology #15](https://www.youtube.com/watch?v=R-sVnmmw6WY) by CrashCourse |
 
 ### AP Statistics
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Confidence intervals for proportions](https://lessicon.com/s/67ed6ba4ff2c?src=github&c=ap-stats-ci-proportions) | AP |  |  |
+| [Confidence intervals for proportions](https://lessicon.com/library/ap-statistics/confidence-intervals-for-proportions?src=github&c=ap-stats-ci-proportions) | AP Statistics Unit 6 |  |  |
 | [Hypothesis testing and p-values](https://lessicon.com/library/ap-statistics/hypothesis-testing-and-p-values?src=github&c=intro-stats-hypothesis-testing) | AP Statistics |  |  |
 | [Sampling distributions](https://lessicon.com/library/ap-statistics/sampling-distributions?src=github&c=ap-stats-sampling-distributions) | AP Statistics Unit 5 test (Sampling Distributions) | US AP Statistics Unit 5 tests, Dec 2026 (taught from mid Nov) |  |
 
@@ -538,7 +538,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Civil liberties and civil rights](https://lessicon.com/s/ebf9d12dda8e?src=github&c=ap-gov-civil-liberties) | AP |  |  |
+| [Civil liberties and civil rights](https://lessicon.com/library/ap-us-government-and-politics/civil-liberties-and-civil-rights?src=github&c=ap-gov-civil-liberties) | AP US Government and Politics Unit 3 |  |  |
 | [Congress, the presidency and the bureaucracy](https://lessicon.com/library/ap-us-government-and-politics/congress-the-presidency-and-the-bureaucracy?src=github&c=ap-gov-congress-presidency) | AP US Government and Politics Unit 2 test (Interactions Among Branches) | US AP Gov Unit 2 tests, Nov to Dec 2026 |  |
 | [Required Supreme Court cases](https://lessicon.com/library/ap-us-government-and-politics/required-supreme-court-cases?src=github&c=ap-gov-supreme-court-cases) | AP US Government and Politics: required Supreme Court cases (Units 1-3, FRQ 3) | US AP Gov Unit 2-3 tests, Nov to Dec 2026 |  |
 
@@ -551,7 +551,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Manifest Destiny to the Civil War, 1844-1865](https://lessicon.com/library/ap-us-history/manifest-destiny-to-the-civil-war-1844-1865?src=github&c=ap-apush-period-5) | APUSH Period 5 test (1844-1877) | US APUSH Period 5 unit tests, Dec 2026 (taught from late Nov) |  |
 | [Reconstruction, 1865-1877](https://lessicon.com/library/ap-us-history/reconstruction-1865-1877?src=github&c=apush-reconstruction) | AP US History |  |  |
 | [The Articles and the Constitution](https://lessicon.com/library/ap-us-history/the-articles-and-the-constitution?src=github&c=apush-constitution-articles) | APUSH Period 3 test (1754-1800) | US APUSH Period 3 unit tests, Nov 2026 |  |
-| [The Gilded Age, 1865-1898](https://lessicon.com/s/31df44635033?src=github&c=ap-apush-period-6) | AP |  |  |
+| [The Gilded Age, 1865-1898](https://lessicon.com/library/ap-us-history/the-gilded-age-1865-1898?src=github&c=ap-apush-period-6) | AP US History Period 6 |  |  |
 
 ### AP World History
 
@@ -559,7 +559,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 |---|---|---|---|
 | [Land-based empires, 1450-1750](https://lessicon.com/library/ap-world-history/land-based-empires-1450-1750?src=github&c=ap-world-land-based-empires) | AP World History Unit 3 test (Land-Based Empires, 1450-1750) | US AP World Unit 3 tests, Nov 2026 |  |
 | [The Columbian Exchange](https://lessicon.com/library/ap-world-history/the-columbian-exchange?src=github&c=ap-world-columbian-exchange) | AP World History |  |  |
-| [The Enlightenment and the Atlantic revolutions](https://lessicon.com/s/98a3fd9907dc?src=github&c=ap-world-revolutions) | AP |  |  |
+| [The Enlightenment and the Atlantic revolutions](https://lessicon.com/library/ap-world-history/the-enlightenment-and-the-atlantic-revolutions?src=github&c=ap-world-revolutions) | AP World History Unit 5 |  |  |
 | [The Industrial Revolution, c. 1750-1900](https://lessicon.com/library/ap-world-history/the-industrial-revolution-c-1750-1900?src=github&c=ap-world-industrial-revolution) | AP World History |  |  |
 | [Transoceanic interconnections, 1450-1750](https://lessicon.com/library/ap-world-history/transoceanic-interconnections-1450-1750?src=github&c=ap-world-transoceanic) | AP World History Unit 4 test (Transoceanic Interconnections) | US AP World Unit 4 tests, Dec 2026 (taught from late Nov) |  |
 
@@ -569,7 +569,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [SAT last-minute practice questions: Math and Reading and Writing](https://lessicon.com/s/d68814fde07b?src=github&c=sat-dec5-40-questions) | SAT |  |  |
+| [SAT last-minute practice questions: Math and Reading and Writing](https://lessicon.com/library/sat/sat-last-minute-practice-questions-math-and-reading?src=github&c=sat-dec5-40-questions) | SAT |  |  |
 
 ### SAT Math
 
@@ -601,7 +601,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Exchange rates](https://lessicon.com/library/ib-economics/exchange-rates?src=github&c=ib-econ-exchange-rates) | IB DP Economics Unit 4.5 Exchange rates (Papers 1, 2, 3) | IB DP May 2027 session (Year 2 classes on Unit 4 now; the Nov 2026 session ends 13 Nov) |  |
-| [Market failure](https://lessicon.com/s/a86420d765b6?src=github&c=ib-econ-market-failure) | IB |  |  |
+| [Market failure](https://lessicon.com/s/a86420d765b6?src=github&c=ib-econ-market-failure) | IB Economics Unit 2: Microeconomics |  |  |
 | [Price elasticity of demand](https://lessicon.com/library/ib-economics/price-elasticity-of-demand?src=github&c=ib-econ-price-elasticity) | IB Economics / intro micro (uni) |  |  |
 
 ## University (first year)
@@ -638,6 +638,8 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Hybrid orbitals and bonding theories](https://lessicon.com/library/university-general-chemistry/hybrid-orbitals-and-bonding-theories?src=github&c=yt-profdave-hybridization) | University General Chemistry I exams and finals (bonding theories) | US college General Chemistry I exams and finals, Nov 16–Dec 18 2026 | [Valence Bond Theory, Hybrid Orbitals, and Molecular Orbital Theory](https://www.youtube.com/watch?v=nTujP4jCbsg) by Professor Dave Explains |
+| [Periodic trends](https://lessicon.com/s/15fda23d2e9f?src=github&c=uni-genchem-periodic-trends) | University General Chemistry I midterm / final | US college General Chemistry I finals, Dec 7–18 2026 |  |
+| [Phase diagrams and vapour pressure](https://lessicon.com/s/ecb4b8399153?src=github&c=uni-genchem-phase-diagrams) | University General Chemistry midterm / final | US college General Chemistry finals, Dec 7–18 2026 |  |
 | [Quantum numbers and electron configuration](https://lessicon.com/library/university-general-chemistry/quantum-numbers-and-electron-configuration?src=github&c=uni-genchem-electron-config) | University General Chemistry I midterm / final | US college General Chemistry I exams and finals, Nov 16–Dec 18 2026 |  |
 | [Stoichiometry and limiting reagents](https://lessicon.com/library/university-general-chemistry/stoichiometry-and-limiting-reagents?src=github&c=uni-genchem-stoichiometry) | University General Chemistry I midterm / final | US college General Chemistry I exams and finals, Nov 16–Dec 18 2026 |  |
 | [Thermochemistry and calorimetry](https://lessicon.com/library/university-general-chemistry/thermochemistry-and-calorimetry?src=github&c=uni-genchem-thermochemistry) | University General Chemistry I midterm / final | US college General Chemistry I exams and finals, Nov 16–Dec 18 2026 |  |
@@ -689,7 +691,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Confidence intervals](https://lessicon.com/library/university-statistics/confidence-intervals?src=github&c=uni-stats-confidence-intervals) | University Introductory Statistics midterm / final | US college intro statistics exams and finals, Nov 16–Dec 18 2026 |  |
-| [Correlation and linear regression](https://lessicon.com/s/5a6e67034cbf?src=github&c=uni-stats-regression) | University |  |  |
+| [Correlation and linear regression](https://lessicon.com/library/university-statistics/correlation-and-linear-regression?src=github&c=uni-stats-regression) | University |  |  |
 | [The normal distribution and z-scores](https://lessicon.com/library/university-statistics/the-normal-distribution-and-z-scores?src=github&c=uni-stats-normal-z-scores) | University Introductory Statistics midterm / final | US college intro statistics exams and finals, Nov 16–Dec 18 2026 |  |
 
 ## Other
@@ -698,7 +700,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [ACT last-minute practice questions: English, Math, Reading and Science](https://lessicon.com/s/de1fbd5daf28?src=github&c=act-dec12-last-minute) | ACT |  |  |
+| [ACT last-minute practice questions: English, Math, Reading and Science](https://lessicon.com/library/act/act-last-minute-practice-questions-english-math-reading?src=github&c=act-dec12-last-minute) | ACT |  |  |
 
 ### ACT English
 
@@ -710,7 +712,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Science reasoning](https://lessicon.com/s/1c17c6007b47?src=github&c=act-science-reasoning) | ACT |  |  |
+| [Science reasoning](https://lessicon.com/library/act-science/science-reasoning?src=github&c=act-science-reasoning) | ACT Science (enhanced ACT) |  |  |
 
 ### CAT
 
@@ -741,11 +743,11 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Anticoagulants: heparin, warfarin and DOACs](https://lessicon.com/s/1bd78dad8786?src=github&c=nursing-anticoagulants) | Nursing (NCLEX) |  |  |
-| [Fluid and electrolyte imbalances](https://lessicon.com/s/9d85c120d5d8?src=github&c=nursing-fluid-electrolytes) | Nursing (NCLEX) |  |  |
-| [Insulin types: onset, peak and duration](https://lessicon.com/s/b52d42762a78?src=github&c=nursing-insulin-types) | Nursing (NCLEX) |  |  |
-| [NCLEX lab values](https://lessicon.com/s/cd6f6a290eaf?src=github&c=nursing-nclex-lab-values) | Nursing (NCLEX) |  |  |
-| [Pharmacology drug suffixes and antidotes](https://lessicon.com/s/06c98a3c4cc8?src=github&c=nursing-pharm-suffixes) | Nursing (NCLEX) |  |  |
+| [Anticoagulants: heparin, warfarin and DOACs](https://lessicon.com/library/nursing-nclex/anticoagulants-heparin-warfarin-and-doacs?src=github&c=nursing-anticoagulants) | NCLEX-RN |  |  |
+| [Fluid and electrolyte imbalances](https://lessicon.com/library/nursing-nclex/fluid-and-electrolyte-imbalances?src=github&c=nursing-fluid-electrolytes) | NCLEX-RN |  |  |
+| [Insulin types: onset, peak and duration](https://lessicon.com/library/nursing-nclex/insulin-types-onset-peak-and-duration?src=github&c=nursing-insulin-types) | NCLEX-RN |  |  |
+| [NCLEX lab values](https://lessicon.com/library/nursing-nclex/nclex-lab-values?src=github&c=nursing-nclex-lab-values) | NCLEX-RN |  |  |
+| [Pharmacology drug suffixes and antidotes](https://lessicon.com/library/nursing-nclex/pharmacology-drug-suffixes-and-antidotes?src=github&c=nursing-pharm-suffixes) | NCLEX-RN |  |  |
 
 ### PAES
 
