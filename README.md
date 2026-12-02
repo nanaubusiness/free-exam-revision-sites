@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-329 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+336 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -10,21 +10,21 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
-- NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 2 Earth and Space Science exam, Tue 1 Dec 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Earth and Space Science exam, Wed 2 Dec 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Earth and Space Science exam, Tue 1 Dec 2026 9:30am (NZQA timetable)
 - SAT: Sat 5 Dec 2026 (registration deadline 20 Nov): 5 sites
 - UK Year 11 GCSE mocks: mid-November to mid-December 2026, school by school: 79 sites
 - UK Year 13 A-level mocks and autumn tests: November to December 2026: 14 sites
@@ -35,7 +35,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Contents
 
 - [NCEA (New Zealand)](#ncea-new-zealand) (30)
-- [GCSE (AQA, Edexcel, OCR)](#gcse-aqa-edexcel-ocr) (148)
+- [GCSE (AQA, Edexcel, OCR)](#gcse-aqa-edexcel-ocr) (155)
 - [A-level](#a-level) (21)
 - [AP (College Board)](#ap-college-board) (53)
 - [SAT](#sat) (7)
@@ -212,12 +212,13 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [A Christmas Carol: poverty and social responsibility](https://lessicon.com/s/4e0ce372f1b7?src=github&c=gcse-carol-poverty) | GCSE (AQA) |  |  |
+| [A Christmas Carol: Christmas and family](https://lessicon.com/s/4330d098dcc8?src=github&c=gcse-carol-christmas-family) | GCSE (AQA) |  |  |
+| [A Christmas Carol: poverty and social responsibility](https://lessicon.com/library/gcse-english-literature/a-christmas-carol-poverty-and-social-responsibility?src=github&c=gcse-carol-poverty) | GCSE (AQA) |  |  |
 | [A Christmas Carol: stave-by-stave summary](https://lessicon.com/library/gcse-english-literature/a-christmas-carol-stave-by-stave-summary?src=github&c=gcse-christmas-carol-staves) | AQA GCSE English Literature Paper 1 (Section B: 19th-century novel) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [A Christmas Carol: themes, characters and quotations](https://lessicon.com/library/gcse-english-literature/a-christmas-carol-themes-characters-and-quotations?src=github&c=a-christmas-carol-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
 | [An Inspector Calls: themes, characters and quotations](https://lessicon.com/library/gcse-english-literature/an-inspector-calls-themes-characters-and-quotations?src=github&c=an-inspector-calls-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
 | [Bayonet Charge by Ted Hughes: poem analysis](https://lessicon.com/library/gcse-english-literature/bayonet-charge-by-ted-hughes-poem-analysis?src=github&c=gcse-bayonet-charge) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Checking Out Me History: poem analysis](https://lessicon.com/s/eb05f4e9f9d7?src=github&c=gcse-checking-out-me-history) | GCSE (AQA) |  |  |
+| [Checking Out Me History: poem analysis](https://lessicon.com/library/gcse-english-literature/checking-out-me-history-poem-analysis?src=github&c=gcse-checking-out-me-history) | GCSE (AQA) |  |  |
 | [Eric Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/eric-birling-character-and-key-quotes?src=github&c=gcse-eric-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Exposure by Wilfred Owen: poem analysis](https://lessicon.com/library/gcse-english-literature/exposure-by-wilfred-owen-poem-analysis?src=github&c=gcse-exposure-owen) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Extract from The Prelude: poem analysis](https://lessicon.com/library/gcse-english-literature/extract-from-the-prelude-poem-analysis?src=github&c=gcse-prelude-extract) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
@@ -225,26 +226,26 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Inspector Goole: character and key quotes](https://lessicon.com/library/gcse-english-literature/inspector-goole-character-and-key-quotes?src=github&c=gcse-inspector-goole) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Jekyll and Hyde: chapter-by-chapter summary](https://lessicon.com/library/gcse-english-literature/jekyll-and-hyde-chapter-by-chapter-summary?src=github&c=gcse-jekyll-hyde-chapters) | AQA GCSE English Literature Paper 1 (Section B: 19th-century novel) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Jekyll and Hyde: characters and key quotes](https://lessicon.com/library/gcse-english-literature/jekyll-and-hyde-characters-and-key-quotes?src=github&c=gcse-jekyll-hyde-characters) | AQA GCSE English Literature Paper 1 (Section B: 19th-century novel) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Jekyll and Hyde: science and religion](https://lessicon.com/s/cd4c3f7421a9?src=github&c=gcse-jekyll-hyde-science-religio) | GCSE (AQA) |  |  |
-| [Jekyll and Hyde: the theme of duality](https://lessicon.com/s/7578cf03a35e?src=github&c=gcse-jekyll-hyde-duality) | GCSE (AQA) |  |  |
-| [Juliet: character and key quotes](https://lessicon.com/s/d313139f5981?src=github&c=gcse-juliet-character) | GCSE (AQA) |  |  |
-| [Kamikaze by Beatrice Garland: poem analysis](https://lessicon.com/s/49cf9f6bfefc?src=github&c=gcse-kamikaze) | GCSE (AQA) |  |  |
+| [Jekyll and Hyde: science and religion](https://lessicon.com/library/gcse-english-literature/jekyll-and-hyde-science-and-religion?src=github&c=gcse-jekyll-hyde-science-religio) | GCSE (AQA) |  |  |
+| [Jekyll and Hyde: the theme of duality](https://lessicon.com/library/gcse-english-literature/jekyll-and-hyde-the-theme-of-duality?src=github&c=gcse-jekyll-hyde-duality) | GCSE (AQA) |  |  |
+| [Juliet: character and key quotes](https://lessicon.com/library/gcse-english-literature/juliet-character-and-key-quotes?src=github&c=gcse-juliet-character) | GCSE (AQA) |  |  |
+| [Kamikaze by Beatrice Garland: poem analysis](https://lessicon.com/library/gcse-english-literature/kamikaze-by-beatrice-garland-poem-analysis?src=github&c=gcse-kamikaze) | GCSE (AQA) |  |  |
 | [Lady Macbeth: character and key quotes](https://lessicon.com/library/gcse-english-literature/lady-macbeth-character-and-key-quotes?src=github&c=gcse-lady-macbeth) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [London by William Blake: poem analysis](https://lessicon.com/library/gcse-english-literature/london-by-william-blake-poem-analysis?src=github&c=gcse-london-blake) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Macbeth Act 1: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-1-scene-by-scene-summary?src=github&c=gcse-macbeth-act-1) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Macbeth Act 2: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-2-scene-by-scene-summary?src=github&c=gcse-macbeth-act-2) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Macbeth Act 3: scene-by-scene summary](https://lessicon.com/s/588bb6b29b19?src=github&c=gcse-macbeth-act-3) | GCSE (AQA) |  |  |
-| [Macbeth Act 4: scene-by-scene summary](https://lessicon.com/s/44dba5f22a8b?src=github&c=gcse-macbeth-act-4) | GCSE (AQA) |  |  |
-| [Macbeth Act 5: scene-by-scene summary](https://lessicon.com/s/c1db8fdb2e92?src=github&c=gcse-macbeth-act-5) | GCSE (AQA) |  |  |
+| [Macbeth Act 3: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-3-scene-by-scene-summary?src=github&c=gcse-macbeth-act-3) | GCSE (AQA) |  |  |
+| [Macbeth Act 4: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-4-scene-by-scene-summary?src=github&c=gcse-macbeth-act-4) | GCSE (AQA) |  |  |
+| [Macbeth Act 5: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-5-scene-by-scene-summary?src=github&c=gcse-macbeth-act-5) | GCSE (AQA) |  |  |
 | [Macbeth: character and key quotes](https://lessicon.com/library/gcse-english-literature/macbeth-character-and-key-quotes?src=github&c=gcse-macbeth-character) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Macbeth: themes and quotations](https://lessicon.com/library/gcse-english-literature/macbeth-themes-and-quotations?src=github&c=macbeth-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
 | [Macduff and Banquo: characters and key quotes](https://lessicon.com/library/gcse-english-literature/macduff-and-banquo-characters-and-key-quotes?src=github&c=gcse-macduff-banquo) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Mercutio and Tybalt: characters and key quotes](https://lessicon.com/s/743e2f9d05d0?src=github&c=gcse-mercutio-tybalt) | GCSE (AQA) |  |  |
+| [Mercutio and Tybalt: characters and key quotes](https://lessicon.com/library/gcse-english-literature/mercutio-and-tybalt-characters-and-key-quotes?src=github&c=gcse-mercutio-tybalt) | GCSE (AQA) |  |  |
 | [Mr Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/mr-birling-character-and-key-quotes?src=github&c=gcse-mr-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Mrs Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/mrs-birling-character-and-key-quotes?src=github&c=gcse-mrs-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [My Last Duchess: poem analysis](https://lessicon.com/library/gcse-english-literature/my-last-duchess-poem-analysis?src=github&c=gcse-my-last-duchess) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Ozymandias poem analysis](https://lessicon.com/library/gcse-english-literature/ozymandias-poem-analysis?src=github&c=gcse-ozymandias) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Poppies by Jane Weir: poem analysis](https://lessicon.com/s/2d3300520c88?src=github&c=gcse-poppies) | GCSE (AQA) |  |  |
+| [Poppies by Jane Weir: poem analysis](https://lessicon.com/library/gcse-english-literature/poppies-by-jane-weir-poem-analysis?src=github&c=gcse-poppies) | GCSE (AQA) |  |  |
 | [Reality of war: comparing poems](https://lessicon.com/library/gcse-english-literature/reality-of-war-comparing-poems?src=github&c=gcse-pc-war-compare) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Remains by Simon Armitage: poem analysis](https://lessicon.com/library/gcse-english-literature/remains-by-simon-armitage-poem-analysis?src=github&c=gcse-remains) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Romeo and Juliet: themes, characters and quotations](https://lessicon.com/library/gcse-english-literature/romeo-and-juliet-themes-characters-and-quotations?src=github&c=romeo-and-juliet-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
@@ -253,10 +254,10 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Sheila Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/sheila-birling-character-and-key-quotes?src=github&c=gcse-sheila-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Storm on the Island: poem analysis](https://lessicon.com/library/gcse-english-literature/storm-on-the-island-poem-analysis?src=github&c=gcse-storm-on-the-island) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [The Charge of the Light Brigade: poem analysis](https://lessicon.com/library/gcse-english-literature/the-charge-of-the-light-brigade-poem-analysis?src=github&c=gcse-charge-light-brigade) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [The Emigrée by Carol Rumens: poem analysis](https://lessicon.com/s/b76ad80f1a72?src=github&c=gcse-the-emigree) | GCSE (AQA) |  |  |
+| [The Emigrée by Carol Rumens: poem analysis](https://lessicon.com/library/gcse-english-literature/the-emigree-by-carol-rumens-poem-analysis?src=github&c=gcse-the-emigree) | GCSE (AQA) |  |  |
 | [The Strange Case of Dr Jekyll and Mr Hyde: themes and quotations](https://lessicon.com/library/gcse-english-literature/the-strange-case-of-dr-jekyll-and-mr-hyde-themes?src=github&c=jekyll-and-hyde-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
-| [Tissue by Imtiaz Dharker: poem analysis](https://lessicon.com/s/640b0f7af89b?src=github&c=gcse-tissue) | GCSE (AQA) |  |  |
-| [War Photographer by Carol Ann Duffy: poem analysis](https://lessicon.com/s/b555c31de4ad?src=github&c=gcse-war-photographer) | GCSE (AQA) |  |  |
+| [Tissue by Imtiaz Dharker: poem analysis](https://lessicon.com/library/gcse-english-literature/tissue-by-imtiaz-dharker-poem-analysis?src=github&c=gcse-tissue) | GCSE (AQA) |  |  |
+| [War Photographer by Carol Ann Duffy: poem analysis](https://lessicon.com/library/gcse-english-literature/war-photographer-by-carol-ann-duffy-poem-analysis?src=github&c=gcse-war-photographer) | GCSE (AQA) |  |  |
 
 ### GCSE Geography
 
@@ -266,10 +267,12 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Coasts: processes and landforms](https://lessicon.com/library/gcse-geography/coasts-processes-and-landforms?src=github&c=gcse-coasts) | GCSE Geography (AQA/Edexcel/OCR) |  |  |
 | [Cold environments](https://lessicon.com/library/gcse-geography/cold-environments?src=github&c=gcse-cold-environments) | AQA GCSE Geography Paper 1 (The living world: cold environments) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Glacial landscapes in the UK](https://lessicon.com/library/gcse-geography/glacial-landscapes-in-the-uk?src=github&c=gcse-glacial-landscapes) | AQA GCSE Geography Paper 1 (Physical landscapes in the UK: glacial landscapes) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
+| [Hot deserts](https://lessicon.com/s/0813ef180853?src=github&c=gcse-hot-deserts) | GCSE (AQA) |  |  |
 | [Plate tectonics and tectonic hazards](https://lessicon.com/library/gcse-geography/plate-tectonics-and-tectonic-hazards?src=github&c=gcse-plate-tectonics) | GCSE Geography (AQA/Edexcel/OCR) |  |  |
 | [Resource management in the UK](https://lessicon.com/library/gcse-geography/resource-management-in-the-uk?src=github&c=gcse-resource-management) | AQA GCSE Geography Paper 2 (The challenge of resource management) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Rivers: processes and landforms](https://lessicon.com/library/gcse-geography/rivers-processes-and-landforms?src=github&c=gcse-rivers) | GCSE Geography (AQA/Edexcel/OCR) |  |  |
 | [The changing economic world: development and Nigeria](https://lessicon.com/library/gcse-geography/the-changing-economic-world-development-and-nigeria?src=github&c=gcse-changing-economic-world) | AQA GCSE Geography Paper 2 (The changing economic world) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
+| [The UK economy in the 21st century](https://lessicon.com/s/5c619f62e28c?src=github&c=gcse-uk-economy) | GCSE (AQA) |  |  |
 | [Tropical storms](https://lessicon.com/library/gcse-geography/tropical-storms?src=github&c=gcse-tropical-storms) | AQA GCSE Geography Paper 1 (The challenge of natural hazards: weather hazards) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Urban issues and challenges](https://lessicon.com/library/gcse-geography/urban-issues-and-challenges?src=github&c=gcse-urban-issues) | AQA GCSE Geography Paper 2 (Urban issues and challenges) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 
@@ -282,18 +285,22 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Causes of the Second World War, 1919-1939](https://lessicon.com/library/gcse-history/causes-of-the-second-world-war-1919-1939?src=github&c=causes-of-ww2) | GCSE (AQA/Edexcel/OCR) |  |  |
 | [Cold War crises, 1958-1970](https://lessicon.com/library/gcse-history/cold-war-crises-1958-1970?src=github&c=gcse-cold-war-crises) | Edexcel GCSE History Paper 2 (Superpower relations and the Cold War) / AQA Conflict and Tension 1945-1972 | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Crime and punishment in Britain, c1000-present](https://lessicon.com/library/gcse-history/crime-and-punishment-in-britain-c1000-present?src=github&c=gcse-crime-punishment) | Edexcel GCSE History Paper 1 (Crime and punishment in Britain, c1000-present, with Whitechapel) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
+| [Elizabeth and Spain, 1558-1588](https://lessicon.com/s/de155d859908?src=github&c=gcse-early-elizabethan) | GCSE (Edexcel) |  |  |
 | [Elizabethan England, 1558-1603](https://lessicon.com/library/gcse-history/elizabethan-england-1558-1603?src=github&c=elizabethan-england) | GCSE (AQA/Edexcel) |  |  |
 | [Health and the people, c1000-present](https://lessicon.com/library/gcse-history/health-and-the-people-c1000-present?src=github&c=gcse-health-people) | AQA GCSE History Paper 2 (Britain: Health and the people, c1000 to the present day) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Henry VIII and his ministers, 1509-1540](https://lessicon.com/library/gcse-history/henry-viii-and-his-ministers-1509-1540?src=github&c=gcse-henry-viii) | Edexcel GCSE History Paper 2 (Henry VIII and his ministers, 1509-40) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Hitler's rise to power, 1929-1934](https://lessicon.com/library/gcse-history/hitlers-rise-to-power-1929-1934?src=github&c=rise-of-hitler) | GCSE (AQA/Edexcel) |  |  |
+| [Life in Elizabethan England, 1558-1603](https://lessicon.com/s/03e90c7db12b?src=github&c=gcse-elizabethan-society) | GCSE (AQA) |  |  |
 | [Life in Nazi Germany, 1933-1939](https://lessicon.com/library/gcse-history/life-in-nazi-germany-1933-1939?src=github&c=gcse-life-nazi-germany) | AQA GCSE History Paper 1 (Germany 1890-1945) / Edexcel Paper 3 (Weimar and Nazi Germany) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Medicine in Britain through time, c1250-present](https://lessicon.com/library/gcse-history/medicine-in-britain-through-time-c1250-present?src=github&c=medicine-through-time) | GCSE (Edexcel) |  |  |
 | [Nazi control of Germany, 1933-1939](https://lessicon.com/library/gcse-history/nazi-control-of-germany-1933-1939?src=github&c=gcse-nazi-control) | AQA GCSE History Paper 1 (Germany 1890-1945) / Edexcel Paper 3 (Weimar and Nazi Germany) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [Origins of the Cold War, 1945-1949](https://lessicon.com/library/gcse-history/origins-of-the-cold-war-1945-1949?src=github&c=cold-war-origins) | GCSE (AQA/Edexcel/OCR) |  |  |
 | [Stalin's Russia, 1924-1941](https://lessicon.com/library/gcse-history/stalins-russia-1924-1941?src=github&c=gcse-stalin-russia) | AQA GCSE History Paper 1 (Russia, 1894-1945: Tsardom and communism) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
+| [The Cold War in the 1950s](https://lessicon.com/s/15083e7e35d2?src=github&c=gcse-cold-war-1949-58) | GCSE (Edexcel/AQA) |  |  |
 | [The end of the Cold War, 1970-1991](https://lessicon.com/library/gcse-history/the-end-of-the-cold-war-1970-1991?src=github&c=gcse-cold-war-end) | Edexcel GCSE History Paper 2 (Superpower relations and the Cold War, 1941-91: key topic 3) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [The First World War, 1914-1918: the fighting](https://lessicon.com/library/gcse-history/the-first-world-war-1914-1918-the-fighting?src=github&c=gcse-ww1-fighting) | AQA GCSE History Paper 1 (Conflict and Tension, 1894-1918) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
 | [The League of Nations, 1920-1936](https://lessicon.com/library/gcse-history/the-league-of-nations-1920-1936?src=github&c=gcse-league-of-nations) | AQA GCSE History Paper 1 (Conflict and Tension, 1918-1939) | UK Year 11 mocks, Nov 16-Dec 11 2026 |  |
+| [The People's Health, c1250-present](https://lessicon.com/s/025072d59f58?src=github&c=gcse-ocr-peoples-health) | GCSE (OCR) |  |  |
 | [The Russian Revolutions of 1917](https://lessicon.com/library/gcse-history/the-russian-revolutions-of-1917?src=github&c=russian-revolution) | GCSE / A-level |  |  |
 | [The Treaty of Versailles, 1919](https://lessicon.com/library/gcse-history/the-treaty-of-versailles-1919?src=github&c=treaty-of-versailles) | GCSE (AQA/Edexcel/OCR) |  |  |
 | [The US civil rights movement, 1954-1968](https://lessicon.com/library/gcse-history/the-us-civil-rights-movement-1954-1968?src=github&c=us-civil-rights-movement) | GCSE (AQA/Edexcel/OCR) |  |  |
