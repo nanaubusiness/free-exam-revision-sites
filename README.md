@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-315 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+320 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -9,22 +9,22 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 2 Earth and Space Science exam, Tue 1 Dec 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Earth and Space Science exam, Wed 2 Dec 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Earth and Space Science exam, Tue 1 Dec 2026 9:30am (NZQA timetable)
 - SAT: Sat 5 Dec 2026 (registration deadline 20 Nov): 5 sites
 - UK Year 11 GCSE mocks: mid-November to mid-December 2026, school by school: 79 sites
 - UK Year 13 A-level mocks and autumn tests: November to December 2026: 14 sites
@@ -35,7 +35,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Contents
 
 - [NCEA (New Zealand)](#ncea-new-zealand) (30)
-- [GCSE (AQA, Edexcel, OCR)](#gcse-aqa-edexcel-ocr) (134)
+- [GCSE (AQA, Edexcel, OCR)](#gcse-aqa-edexcel-ocr) (139)
 - [A-level](#a-level) (21)
 - [AP (College Board)](#ap-college-board) (53)
 - [SAT](#sat) (7)
@@ -227,9 +227,13 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [London by William Blake: poem analysis](https://lessicon.com/library/gcse-english-literature/london-by-william-blake-poem-analysis?src=github&c=gcse-london-blake) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Macbeth Act 1: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-1-scene-by-scene-summary?src=github&c=gcse-macbeth-act-1) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Macbeth Act 2: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-2-scene-by-scene-summary?src=github&c=gcse-macbeth-act-2) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [Macbeth Act 3: scene-by-scene summary](https://lessicon.com/s/588bb6b29b19?src=github&c=gcse-macbeth-act-3) | GCSE (AQA) |  |  |
+| [Macbeth Act 4: scene-by-scene summary](https://lessicon.com/s/44dba5f22a8b?src=github&c=gcse-macbeth-act-4) | GCSE (AQA) |  |  |
+| [Macbeth Act 5: scene-by-scene summary](https://lessicon.com/s/c1db8fdb2e92?src=github&c=gcse-macbeth-act-5) | GCSE (AQA) |  |  |
 | [Macbeth: character and key quotes](https://lessicon.com/library/gcse-english-literature/macbeth-character-and-key-quotes?src=github&c=gcse-macbeth-character) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Macbeth: themes and quotations](https://lessicon.com/library/gcse-english-literature/macbeth-themes-and-quotations?src=github&c=macbeth-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
 | [Macduff and Banquo: characters and key quotes](https://lessicon.com/library/gcse-english-literature/macduff-and-banquo-characters-and-key-quotes?src=github&c=gcse-macduff-banquo) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [Mercutio and Tybalt: characters and key quotes](https://lessicon.com/s/743e2f9d05d0?src=github&c=gcse-mercutio-tybalt) | GCSE (AQA) |  |  |
 | [Mr Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/mr-birling-character-and-key-quotes?src=github&c=gcse-mr-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Mrs Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/mrs-birling-character-and-key-quotes?src=github&c=gcse-mrs-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [My Last Duchess: poem analysis](https://lessicon.com/library/gcse-english-literature/my-last-duchess-poem-analysis?src=github&c=gcse-my-last-duchess) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
@@ -243,6 +247,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Storm on the Island: poem analysis](https://lessicon.com/library/gcse-english-literature/storm-on-the-island-poem-analysis?src=github&c=gcse-storm-on-the-island) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [The Charge of the Light Brigade: poem analysis](https://lessicon.com/library/gcse-english-literature/the-charge-of-the-light-brigade-poem-analysis?src=github&c=gcse-charge-light-brigade) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [The Strange Case of Dr Jekyll and Mr Hyde: themes and quotations](https://lessicon.com/library/gcse-english-literature/the-strange-case-of-dr-jekyll-and-mr-hyde-themes?src=github&c=jekyll-and-hyde-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
+| [War Photographer by Carol Ann Duffy: poem analysis](https://lessicon.com/s/b555c31de4ad?src=github&c=gcse-war-photographer) | GCSE (AQA) |  |  |
 
 ### GCSE Geography
 
