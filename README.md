@@ -10,21 +10,21 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
 - NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
-- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 2 Earth and Space Science exam, Tue 1 Dec 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Earth and Space Science exam, Wed 2 Dec 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Earth and Space Science exam, Tue 1 Dec 2026 9:30am (NZQA timetable)
 - SAT: Sat 5 Dec 2026 (registration deadline 20 Nov): 5 sites
 - UK Year 11 GCSE mocks: mid-November to mid-December 2026, school by school: 99 sites
 - UK Year 13 A-level mocks and autumn tests: November to December 2026: 14 sites
@@ -260,11 +260,11 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Power of nature: comparing poems](https://lessicon.com/library/gcse-english-literature/power-of-nature-comparing-poems?src=github&c=gcse-pc-nature-compare) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict) |  |  |
 | [Reality of war: comparing poems](https://lessicon.com/library/gcse-english-literature/reality-of-war-comparing-poems?src=github&c=gcse-pc-war-compare) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Remains by Simon Armitage: poem analysis](https://lessicon.com/library/gcse-english-literature/remains-by-simon-armitage-poem-analysis?src=github&c=gcse-remains) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Romeo and Juliet Act 1: scene-by-scene summary](https://lessicon.com/s/e63a9d3afcd2?src=github&c=gcse-romeo-act-1) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Romeo and Juliet Act 2: scene-by-scene summary](https://lessicon.com/s/c1d79d196fa9?src=github&c=gcse-romeo-act-2) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Romeo and Juliet Act 3: scene-by-scene summary](https://lessicon.com/s/5dd9fc7c358e?src=github&c=gcse-romeo-act-3) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Romeo and Juliet Act 4: scene-by-scene summary](https://lessicon.com/s/40894f2a8ca3?src=github&c=gcse-romeo-act-4) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Romeo and Juliet Act 5: scene-by-scene summary](https://lessicon.com/s/d66da9720a59?src=github&c=gcse-romeo-act-5) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [Romeo and Juliet Act 1: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/romeo-and-juliet-act-1-scene-by-scene-summary?src=github&c=gcse-romeo-act-1) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [Romeo and Juliet Act 2: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/romeo-and-juliet-act-2-scene-by-scene-summary?src=github&c=gcse-romeo-act-2) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [Romeo and Juliet Act 3: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/romeo-and-juliet-act-3-scene-by-scene-summary?src=github&c=gcse-romeo-act-3) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [Romeo and Juliet Act 4: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/romeo-and-juliet-act-4-scene-by-scene-summary?src=github&c=gcse-romeo-act-4) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [Romeo and Juliet Act 5: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/romeo-and-juliet-act-5-scene-by-scene-summary?src=github&c=gcse-romeo-act-5) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Romeo and Juliet: themes, characters and quotations](https://lessicon.com/library/gcse-english-literature/romeo-and-juliet-themes-characters-and-quotations?src=github&c=romeo-and-juliet-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
 | [Romeo: character and key quotes](https://lessicon.com/library/gcse-english-literature/romeo-character-and-key-quotes?src=github&c=gcse-romeo-character) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Scrooge: character and key quotes](https://lessicon.com/library/gcse-english-literature/scrooge-character-and-key-quotes?src=github&c=gcse-scrooge-character) | AQA GCSE English Literature Paper 1 (Section B: 19th-century novel) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
