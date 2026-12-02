@@ -10,14 +10,14 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
 - NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
+- NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
+- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
@@ -841,29 +841,29 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Biotechnology and its applications](https://lessicon.com/s/40f08bea4848?src=github&c=cbse12-biotech-applications) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Biotechnology and its applications](https://lessicon.com/library/cbse-class-12-biology/biotechnology-and-its-applications?src=github&c=cbse12-biotech-applications) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Biotechnology: principles and processes](https://lessicon.com/library/cbse-class-12-biology/biotechnology-principles-and-processes?src=github&c=cbse12-biotech-principles) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Evolution](https://lessicon.com/library/cbse-class-12-biology/evolution?src=github&c=cbse12-evolution) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Human health and disease](https://lessicon.com/library/cbse-class-12-biology/human-health-and-disease?src=github&c=cbse12-human-health) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Human reproduction](https://lessicon.com/library/cbse-class-12-biology/human-reproduction?src=github&c=cbse12-human-reproduction) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Microbes in human welfare](https://lessicon.com/s/31e9d13a04ff?src=github&c=cbse12-microbes) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Microbes in human welfare](https://lessicon.com/library/cbse-class-12-biology/microbes-in-human-welfare?src=github&c=cbse12-microbes) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Molecular basis of inheritance](https://lessicon.com/library/cbse-class-12-biology/molecular-basis-of-inheritance?src=github&c=cbse12-molecular-inheritance) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Principles of inheritance and variation](https://lessicon.com/library/cbse-class-12-biology/principles-of-inheritance-and-variation?src=github&c=cbse12-inheritance) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Reproductive health](https://lessicon.com/library/cbse-class-12-biology/reproductive-health?src=github&c=cbse12-reproductive-health) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Sexual reproduction in flowering plants](https://lessicon.com/s/965d6f933e85?src=github&c=cbse12-flowering-plants) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Sexual reproduction in flowering plants](https://lessicon.com/library/cbse-class-12-biology/sexual-reproduction-in-flowering-plants?src=github&c=cbse12-flowering-plants) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 12 Chemistry
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Amines](https://lessicon.com/s/87956364bcb7?src=github&c=cbse12-amines) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Amines](https://lessicon.com/library/cbse-class-12-chemistry/amines?src=github&c=cbse12-amines) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Biomolecules](https://lessicon.com/library/cbse-class-12-chemistry/biomolecules?src=github&c=cbse12-biomolecules) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Chemical kinetics](https://lessicon.com/library/cbse-class-12-chemistry/chemical-kinetics?src=github&c=cbse12-chemical-kinetics) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Coordination compounds](https://lessicon.com/library/cbse-class-12-chemistry/coordination-compounds?src=github&c=cbse12-coordination) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Electrochemistry](https://lessicon.com/library/cbse-class-12-chemistry/electrochemistry?src=github&c=cbse12-electrochemistry) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Haloalkanes and haloarenes](https://lessicon.com/library/cbse-class-12-chemistry/haloalkanes-and-haloarenes?src=github&c=cbse12-haloalkanes) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Solutions](https://lessicon.com/library/cbse-class-12-chemistry/solutions?src=github&c=cbse12-solutions) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [The d- and f-block elements](https://lessicon.com/s/88c5dcb2b1ff?src=github&c=cbse12-d-f-block) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [The d- and f-block elements](https://lessicon.com/library/cbse-class-12-chemistry/the-d-and-f-block-elements?src=github&c=cbse12-d-f-block) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 12 Maths
 
@@ -888,17 +888,17 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Alternating current](https://lessicon.com/library/cbse-class-12-physics/alternating-current?src=github&c=cbse12-ac) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Atoms](https://lessicon.com/s/517ef60e654f?src=github&c=cbse12-atoms) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Atoms](https://lessicon.com/library/cbse-class-12-physics/atoms?src=github&c=cbse12-atoms) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Current electricity](https://lessicon.com/library/cbse-class-12-physics/current-electricity?src=github&c=cbse12-current-electricity) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Dual nature of radiation and matter](https://lessicon.com/library/cbse-class-12-physics/dual-nature-of-radiation-and-matter?src=github&c=cbse12-dual-nature) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Electric charges and fields](https://lessicon.com/library/cbse-class-12-physics/electric-charges-and-fields?src=github&c=cbse12-electric-charges-fields) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Electromagnetic induction](https://lessicon.com/library/cbse-class-12-physics/electromagnetic-induction?src=github&c=cbse12-emi) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Electrostatic potential and capacitance](https://lessicon.com/library/cbse-class-12-physics/electrostatic-potential-and-capacitance?src=github&c=cbse12-potential-capacitance) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Moving charges and magnetism](https://lessicon.com/library/cbse-class-12-physics/moving-charges-and-magnetism?src=github&c=cbse12-moving-charges) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Nuclei](https://lessicon.com/s/2389e1424932?src=github&c=cbse12-nuclei) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Nuclei](https://lessicon.com/library/cbse-class-12-physics/nuclei?src=github&c=cbse12-nuclei) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Ray optics and optical instruments](https://lessicon.com/library/cbse-class-12-physics/ray-optics-and-optical-instruments?src=github&c=cbse12-ray-optics) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Semiconductor electronics](https://lessicon.com/library/cbse-class-12-physics/semiconductor-electronics?src=github&c=cbse12-semiconductors) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Wave optics](https://lessicon.com/s/5dbb3a68da5a?src=github&c=cbse12-wave-optics) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Wave optics](https://lessicon.com/library/cbse-class-12-physics/wave-optics?src=github&c=cbse12-wave-optics) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CLAT
 
