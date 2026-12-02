@@ -9,14 +9,14 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
@@ -234,7 +234,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Kamikaze by Beatrice Garland: poem analysis](https://lessicon.com/library/gcse-english-literature/kamikaze-by-beatrice-garland-poem-analysis?src=github&c=gcse-kamikaze) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict) |  |  |
 | [Lady Macbeth: character and key quotes](https://lessicon.com/library/gcse-english-literature/lady-macbeth-character-and-key-quotes?src=github&c=gcse-lady-macbeth) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [London by William Blake: poem analysis](https://lessicon.com/library/gcse-english-literature/london-by-william-blake-poem-analysis?src=github&c=gcse-london-blake) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Love's Philosophy by Percy Bysshe Shelley: poem analysis](https://lessicon.com/s/89c3b0eff693?src=github&c=gcse-poem-loves-philosophy) | AQA GCSE English Literature Paper 2 (Section B: Love and Relationships poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [Love's Philosophy by Percy Bysshe Shelley: poem analysis](https://lessicon.com/library/gcse-english-literature/loves-philosophy-by-percy-bysshe-shelley-poem-analysis?src=github&c=gcse-poem-loves-philosophy) | AQA GCSE English Literature Paper 2 (Section B: Love and Relationships poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Macbeth Act 1: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-1-scene-by-scene-summary?src=github&c=gcse-macbeth-act-1) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Macbeth Act 2: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-2-scene-by-scene-summary?src=github&c=gcse-macbeth-act-2) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Macbeth Act 3: scene-by-scene summary](https://lessicon.com/library/gcse-english-literature/macbeth-act-3-scene-by-scene-summary?src=github&c=gcse-macbeth-act-3) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) |  |  |
@@ -247,10 +247,10 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Mr Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/mr-birling-character-and-key-quotes?src=github&c=gcse-mr-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Mrs Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/mrs-birling-character-and-key-quotes?src=github&c=gcse-mrs-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [My Last Duchess: poem analysis](https://lessicon.com/library/gcse-english-literature/my-last-duchess-poem-analysis?src=github&c=gcse-my-last-duchess) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Neutral Tones by Thomas Hardy: poem analysis](https://lessicon.com/s/d9e7da1e786e?src=github&c=gcse-poem-neutral-tones) | AQA GCSE English Literature Paper 2 (Section B: Love and Relationships poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [Neutral Tones by Thomas Hardy: poem analysis](https://lessicon.com/library/gcse-english-literature/neutral-tones-by-thomas-hardy-poem-analysis?src=github&c=gcse-poem-neutral-tones) | AQA GCSE English Literature Paper 2 (Section B: Love and Relationships poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Ozymandias poem analysis](https://lessicon.com/library/gcse-english-literature/ozymandias-poem-analysis?src=github&c=gcse-ozymandias) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Poppies by Jane Weir: poem analysis](https://lessicon.com/library/gcse-english-literature/poppies-by-jane-weir-poem-analysis?src=github&c=gcse-poppies) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict) |  |  |
-| [Porphyria's Lover by Robert Browning: poem analysis](https://lessicon.com/s/e5d7bcb32341?src=github&c=gcse-poem-porphyrias-lover) | AQA GCSE English Literature Paper 2 (Section B: Love and Relationships poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [Porphyria's Lover by Robert Browning: poem analysis](https://lessicon.com/library/gcse-english-literature/porphyrias-lover-by-robert-browning-poem-analysis?src=github&c=gcse-poem-porphyrias-lover) | AQA GCSE English Literature Paper 2 (Section B: Love and Relationships poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Power of nature: comparing poems](https://lessicon.com/library/gcse-english-literature/power-of-nature-comparing-poems?src=github&c=gcse-pc-nature-compare) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict) |  |  |
 | [Reality of war: comparing poems](https://lessicon.com/library/gcse-english-literature/reality-of-war-comparing-poems?src=github&c=gcse-pc-war-compare) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Remains by Simon Armitage: poem analysis](https://lessicon.com/library/gcse-english-literature/remains-by-simon-armitage-poem-analysis?src=github&c=gcse-remains) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
@@ -258,15 +258,15 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Romeo: character and key quotes](https://lessicon.com/library/gcse-english-literature/romeo-character-and-key-quotes?src=github&c=gcse-romeo-character) | AQA GCSE English Literature Paper 1 (Section A: Shakespeare) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Scrooge: character and key quotes](https://lessicon.com/library/gcse-english-literature/scrooge-character-and-key-quotes?src=github&c=gcse-scrooge-character) | AQA GCSE English Literature Paper 1 (Section B: 19th-century novel) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Sheila Birling: character and key quotes](https://lessicon.com/library/gcse-english-literature/sheila-birling-character-and-key-quotes?src=github&c=gcse-sheila-birling) | AQA GCSE English Literature Paper 2 (Section A: An Inspector Calls) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
-| [Sonnet 29 'I think of thee!' by Elizabeth Barrett Browning: poem analysis](https://lessicon.com/s/d01d1fdedde0?src=github&c=gcse-poem-sonnet-29) | AQA GCSE English Literature Paper 2 (Section B: Love and Relationships poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [Sonnet 29 'I think of thee!' by Elizabeth Barrett Browning: poem analysis](https://lessicon.com/library/gcse-english-literature/sonnet-29-i-think-of-thee-by-elizabeth-barrett-browning-poem?src=github&c=gcse-poem-sonnet-29) | AQA GCSE English Literature Paper 2 (Section B: Love and Relationships poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [Storm on the Island: poem analysis](https://lessicon.com/library/gcse-english-literature/storm-on-the-island-poem-analysis?src=github&c=gcse-storm-on-the-island) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [The Charge of the Light Brigade: poem analysis](https://lessicon.com/library/gcse-english-literature/the-charge-of-the-light-brigade-poem-analysis?src=github&c=gcse-charge-light-brigade) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [The Emigrée by Carol Rumens: poem analysis](https://lessicon.com/library/gcse-english-literature/the-emigree-by-carol-rumens-poem-analysis?src=github&c=gcse-the-emigree) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict) |  |  |
-| [The Farmer's Bride by Charlotte Mew: poem analysis](https://lessicon.com/s/3eb0eae0135d?src=github&c=gcse-poem-farmers-bride) | AQA GCSE English Literature Paper 2 (Section B: Love and Relationships poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [The Farmer's Bride by Charlotte Mew: poem analysis](https://lessicon.com/library/gcse-english-literature/the-farmers-bride-by-charlotte-mew-poem-analysis?src=github&c=gcse-poem-farmers-bride) | AQA GCSE English Literature Paper 2 (Section B: Love and Relationships poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 | [The Strange Case of Dr Jekyll and Mr Hyde: themes and quotations](https://lessicon.com/library/gcse-english-literature/the-strange-case-of-dr-jekyll-and-mr-hyde-themes?src=github&c=jekyll-and-hyde-themes) | GCSE English Literature (AQA/Edexcel/OCR) |  |  |
 | [Tissue by Imtiaz Dharker: poem analysis](https://lessicon.com/library/gcse-english-literature/tissue-by-imtiaz-dharker-poem-analysis?src=github&c=gcse-tissue) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict) |  |  |
 | [War Photographer by Carol Ann Duffy: poem analysis](https://lessicon.com/library/gcse-english-literature/war-photographer-by-carol-ann-duffy-poem-analysis?src=github&c=gcse-war-photographer) | AQA GCSE English Literature Paper 2 (Section B: Power and Conflict) |  |  |
-| [When We Two Parted by Lord Byron: poem analysis](https://lessicon.com/s/843174d56018?src=github&c=gcse-poem-when-we-two-parted) | AQA GCSE English Literature Paper 2 (Section B: Love and Relationships poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
+| [When We Two Parted by Lord Byron: poem analysis](https://lessicon.com/library/gcse-english-literature/when-we-two-parted-by-lord-byron-poem-analysis?src=github&c=gcse-poem-when-we-two-parted) | AQA GCSE English Literature Paper 2 (Section B: Love and Relationships poetry) | UK Year 11 mocks, Nov 2–Dec 17 2026 (school by school) |  |
 
 ### GCSE Geography
 
