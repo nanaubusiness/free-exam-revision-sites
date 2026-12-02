@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-455 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+466 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -9,17 +9,17 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
+- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
-- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
@@ -41,7 +41,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
 - [University (first year)](#university-first-year) (72)
-- [Other](#other) (84)
+- [Other](#other) (95)
 
 ## NCEA (New Zealand)
 
@@ -841,17 +841,19 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Human health and disease](https://lessicon.com/s/a71169b18d03?src=github&c=cbse12-human-health) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Molecular basis of inheritance](https://lessicon.com/s/9da05284acc0?src=github&c=cbse12-molecular-inheritance) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Principles of inheritance and variation](https://lessicon.com/s/277a631adfe8?src=github&c=cbse12-inheritance) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Biotechnology: principles and processes](https://lessicon.com/s/5702aa221efc?src=github&c=cbse12-biotech-principles) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Evolution](https://lessicon.com/s/46360c25b9b7?src=github&c=cbse12-evolution) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Human health and disease](https://lessicon.com/library/cbse-class-12-biology/human-health-and-disease?src=github&c=cbse12-human-health) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Molecular basis of inheritance](https://lessicon.com/library/cbse-class-12-biology/molecular-basis-of-inheritance?src=github&c=cbse12-molecular-inheritance) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Principles of inheritance and variation](https://lessicon.com/library/cbse-class-12-biology/principles-of-inheritance-and-variation?src=github&c=cbse12-inheritance) | CBSE Class 12 Biology board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 12 Chemistry
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Chemical kinetics](https://lessicon.com/s/e4e798a28b78?src=github&c=cbse12-chemical-kinetics) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Electrochemistry](https://lessicon.com/s/6003e02ae4f8?src=github&c=cbse12-electrochemistry) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Solutions](https://lessicon.com/s/0da9e5ea99d7?src=github&c=cbse12-solutions) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Chemical kinetics](https://lessicon.com/library/cbse-class-12-chemistry/chemical-kinetics?src=github&c=cbse12-chemical-kinetics) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Electrochemistry](https://lessicon.com/library/cbse-class-12-chemistry/electrochemistry?src=github&c=cbse12-electrochemistry) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Solutions](https://lessicon.com/library/cbse-class-12-chemistry/solutions?src=github&c=cbse12-solutions) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 12 Maths
 
@@ -861,15 +863,24 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Continuity and differentiability](https://lessicon.com/library/cbse-class-12-maths/continuity-and-differentiability?src=github&c=cbse12-continuity) | CBSE Class 12 Maths board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Determinants](https://lessicon.com/library/cbse-class-12-maths/determinants?src=github&c=cbse12-determinants) | CBSE Class 12 Maths board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Differential equations](https://lessicon.com/library/cbse-class-12-maths/differential-equations?src=github&c=cbse12-differential-equations) | CBSE Class 12 Maths board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Integrals](https://lessicon.com/s/21e830095ddd?src=github&c=cbse12-integrals) | CBSE Class 12 Maths board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Matrices](https://lessicon.com/library/cbse-class-12-maths/matrices?src=github&c=cbse12-matrices) | CBSE Class 12 Maths board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Probability](https://lessicon.com/s/b8a026a59b9c?src=github&c=cbse12-probability) | CBSE Class 12 Maths board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Vector algebra](https://lessicon.com/s/210fa172edbf?src=github&c=cbse12-vectors) | CBSE Class 12 Maths board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 12 Physics
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
+| [Alternating current](https://lessicon.com/s/9e501a966d77?src=github&c=cbse12-ac) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Current electricity](https://lessicon.com/library/cbse-class-12-physics/current-electricity?src=github&c=cbse12-current-electricity) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Dual nature of radiation and matter](https://lessicon.com/library/cbse-class-12-physics/dual-nature-of-radiation-and-matter?src=github&c=cbse12-dual-nature) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Electric charges and fields](https://lessicon.com/library/cbse-class-12-physics/electric-charges-and-fields?src=github&c=cbse12-electric-charges-fields) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Electromagnetic induction](https://lessicon.com/s/190a9983d103?src=github&c=cbse12-emi) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Electrostatic potential and capacitance](https://lessicon.com/s/0fd5ba457016?src=github&c=cbse12-potential-capacitance) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Moving charges and magnetism](https://lessicon.com/s/6bc77ccb7b8e?src=github&c=cbse12-moving-charges) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Ray optics and optical instruments](https://lessicon.com/s/58ffa071acd3?src=github&c=cbse12-ray-optics) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Semiconductor electronics](https://lessicon.com/s/7df15037f212?src=github&c=cbse12-semiconductors) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CLAT
 
