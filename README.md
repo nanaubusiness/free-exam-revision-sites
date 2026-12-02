@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-376 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+386 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -9,27 +9,27 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 3 Earth and Space Science exam, Wed 2 Dec 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Earth and Space Science exam, Tue 1 Dec 2026 9:30am (NZQA timetable)
+- NCEA Level 3 Earth and Space Science exam, Wed 2 Dec 2026 2:00pm (NZQA timetable)
 - SAT: Sat 5 Dec 2026 (registration deadline 20 Nov): 5 sites
 - UK Year 11 GCSE mocks: mid-November to mid-December 2026, school by school: 79 sites
 - UK Year 13 A-level mocks and autumn tests: November to December 2026: 14 sites
 - US AP unit tests: November to early December 2026: 34 sites
-- US college first-year midterms and finals: Nov 16 to Dec 18 2026: 37 sites
+- US college first-year midterms and finals: Nov 16 to Dec 18 2026: 47 sites
 - IB Diploma: May 2027 session (the Nov 2026 session ends 13 Nov): 2 sites
 
 ## Contents
@@ -40,7 +40,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [AP (College Board)](#ap-college-board) (65)
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
-- [University (first year)](#university-first-year) (38)
+- [University (first year)](#university-first-year) (48)
 - [Other](#other) (39)
 
 ## NCEA (New Zealand)
@@ -378,7 +378,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Biological molecules](https://lessicon.com/library/a-level-biology/biological-molecules?src=github&c=yt-amoebasisters-biomolecules) | A-level Biology: biological molecules (AQA topic 1 / OCR module 2) | UK Year 12 first-topic tests and Year 13 mocks, Nov 2026–Jan 2027 | [Biomolecules (Updated 2023)](https://www.youtube.com/watch?v=1Dx7LDwINLU) by Amoeba Sisters |
-| [Gene expression and epigenetics](https://lessicon.com/s/b2c389a97870?src=github&c=a-level-bio-gene-expression) | AQA A-level Biology Topic 8 |  |  |
+| [Gene expression and epigenetics](https://lessicon.com/library/a-level-biology/gene-expression-and-epigenetics?src=github&c=a-level-bio-gene-expression) | AQA A-level Biology Topic 8 |  |  |
 | [Inheritance and the chi-squared test](https://lessicon.com/library/a-level-biology/inheritance-and-the-chi-squared-test?src=github&c=a-level-bio-chi-squared) | A-level Biology Paper 2/3 (AQA 7402 Inheritance, chi-squared) | UK Year 13 autumn tests and mocks, Nov–Dec 2026 |  |
 | [Nerve impulses and the action potential](https://lessicon.com/library/a-level-biology/nerve-impulses-and-the-action-potential?src=github&c=action-potential) | A-level Biology / uni A&P |  |  |
 | [Populations and evolution](https://lessicon.com/library/a-level-biology/populations-and-evolution?src=github&c=a-level-bio-populations-evolutio) | A-level Biology Paper 2 (AQA 7402 Populations and evolution) | UK Year 13 autumn tests and mocks, Nov–Dec 2026 |  |
@@ -389,7 +389,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Acids, bases and pH](https://lessicon.com/library/a-level-chemistry/acids-bases-and-ph?src=github&c=a-level-chem-acids-ph) | A-level Chemistry Paper 1 (AQA 7405 Acids and bases) | UK Year 13 autumn tests and mocks, Nov–Dec 2026 |  |
-| [Electrode potentials and cells](https://lessicon.com/s/c58708466ad9?src=github&c=a-level-chem-electrode-potential) | A-level (AQA/OCR/Edexcel) |  |  |
+| [Electrode potentials and cells](https://lessicon.com/library/a-level-chemistry/electrode-potentials-and-cells?src=github&c=a-level-chem-electrode-potential) | A-level (AQA/OCR/Edexcel) |  |  |
 | [Enthalpy and Hess's law](https://lessicon.com/library/a-level-chemistry/enthalpy-and-hesss-law?src=github&c=a-level-chem-enthalpy-hess) | A-level (AQA/OCR/Edexcel) |  |  |
 | [Equilibrium and Le Chatelier's principle](https://lessicon.com/library/a-level-chemistry/equilibrium-and-le-chateliers-principle?src=github&c=le-chateliers-principle) | A-level (AQA/OCR/Edexcel) |  |  |
 | [Equilibrium constant Kc](https://lessicon.com/library/a-level-chemistry/equilibrium-constant-kc?src=github&c=a-level-chem-kc) | A-level Chemistry Paper 1 (AQA 7405 Equilibrium constant Kc; Kp) | UK Year 13 autumn tests and mocks, Nov–Dec 2026 |  |
@@ -403,16 +403,16 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Chain, product and quotient rules](https://lessicon.com/library/a-level-maths/chain-product-and-quotient-rules?src=github&c=a-level-maths-differentiation) | A-level Maths Pure (Year 2 differentiation: Edexcel 9MA0, AQA 7357, OCR H240) | UK Year 13 autumn tests and mocks, Nov–Dec 2026 |  |
 | [Hypothesis testing](https://lessicon.com/library/a-level-maths/hypothesis-testing?src=github&c=a-level-maths-hypothesis-testing) | A-level Maths Statistics: hypothesis testing (Edexcel 9MA0 Paper 3, AQA 7357, OCR H240) | UK Year 13 autumn tests and mocks, Nov–Dec 2026 |  |
 | [Integration by parts and substitution](https://lessicon.com/library/a-level-maths/integration-by-parts-and-substitution?src=github&c=a-level-maths-integration) | A-level Maths Pure Year 2 integration (Edexcel 9MA0, AQA 7357, OCR H240) | UK Year 13 autumn tests and mocks, Nov–Dec 2026 |  |
-| [Parametric and differential equations](https://lessicon.com/s/7251eca877a4?src=github&c=a-level-maths-differential-param) | A-level (AQA/Edexcel/OCR) |  |  |
-| [Trig identities and equations](https://lessicon.com/s/044b11390b20?src=github&c=a-level-maths-trig-identities) | A-level (AQA/Edexcel/OCR) |  |  |
+| [Parametric and differential equations](https://lessicon.com/library/a-level-maths/parametric-and-differential-equations?src=github&c=a-level-maths-differential-param) | A-level (AQA/Edexcel/OCR) |  |  |
+| [Trig identities and equations](https://lessicon.com/library/a-level-maths/trig-identities-and-equations?src=github&c=a-level-maths-trig-identities) | A-level (AQA/Edexcel/OCR) |  |  |
 
 ### A-level Physics
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Capacitors](https://lessicon.com/s/4171a8ee4bc9?src=github&c=a-level-physics-capacitors) | A-level (AQA/OCR/Edexcel) |  |  |
+| [Capacitors](https://lessicon.com/library/a-level-physics/capacitors?src=github&c=a-level-physics-capacitors) | A-level (AQA/OCR/Edexcel) |  |  |
 | [Circular motion](https://lessicon.com/library/a-level-physics/circular-motion?src=github&c=a-level-physics-circular-motion) | A-level Physics Paper 2 (AQA 7408 Further mechanics: circular motion) | UK Year 13 autumn tests and mocks, Nov–Dec 2026 |  |
-| [Electric fields](https://lessicon.com/s/deeb701b023a?src=github&c=a-level-physics-electric-fields) | A-level (AQA/OCR/Edexcel) |  |  |
+| [Electric fields](https://lessicon.com/library/a-level-physics/electric-fields?src=github&c=a-level-physics-electric-fields) | A-level (AQA/OCR/Edexcel) |  |  |
 | [Gravitational fields](https://lessicon.com/library/a-level-physics/gravitational-fields?src=github&c=a-level-physics-gravitational-fi) | A-level Physics Paper 2 (AQA 7408 Fields: gravitational fields) | UK Year 13 autumn tests and mocks, Nov–Dec 2026 |  |
 | [Simple harmonic motion](https://lessicon.com/library/a-level-physics/simple-harmonic-motion?src=github&c=a-level-physics-shm) | A-level Physics Paper 2 (AQA 7408 Further mechanics: SHM) | UK Year 13 autumn tests and mocks, Nov–Dec 2026 |  |
 | [Thermal physics and ideal gases](https://lessicon.com/library/a-level-physics/thermal-physics-and-ideal-gases?src=github&c=a-level-physics-ideal-gases) | A-level Physics Paper 2 (AQA 7408 Thermal physics) | UK Year 13 autumn tests and mocks, Nov–Dec 2026 |  |
@@ -423,7 +423,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 |---|---|---|---|
 | [Attachment](https://lessicon.com/library/a-level-psychology/attachment?src=github&c=a-level-psychology-attachment) | A-level (AQA) |  |  |
 | [Memory](https://lessicon.com/library/a-level-psychology/memory?src=github&c=a-level-psychology-memory) | A-level (AQA) |  |  |
-| [Psychopathology](https://lessicon.com/s/0fb05fdb7698?src=github&c=a-level-psychology-psychopatholo) | AQA A-level Psychology Paper 1 |  |  |
+| [Psychopathology](https://lessicon.com/library/a-level-psychology/psychopathology?src=github&c=a-level-psychology-psychopatholo) | AQA A-level Psychology Paper 1 |  |  |
 | [Social influence](https://lessicon.com/library/a-level-psychology/social-influence?src=github&c=a-level-psychology-social-influe) | A-level (AQA) |  |  |
 
 ## AP (College Board)
@@ -478,7 +478,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Population and migration](https://lessicon.com/s/8daf018d67f6?src=github&c=ap-hug-population-migration) | AP Human Geography Unit 2 |  |  |
+| [Population and migration](https://lessicon.com/library/ap-human-geography/population-and-migration?src=github&c=ap-hug-population-migration) | AP Human Geography Unit 2 |  |  |
 
 ### AP Macroeconomics
 
@@ -601,7 +601,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Exchange rates](https://lessicon.com/library/ib-economics/exchange-rates?src=github&c=ib-econ-exchange-rates) | IB DP Economics Unit 4.5 Exchange rates (Papers 1, 2, 3) | IB DP May 2027 session (Year 2 classes on Unit 4 now; the Nov 2026 session ends 13 Nov) |  |
-| [Market failure](https://lessicon.com/s/a86420d765b6?src=github&c=ib-econ-market-failure) | IB Economics Unit 2: Microeconomics |  |  |
+| [Market failure](https://lessicon.com/library/ib-economics/market-failure?src=github&c=ib-econ-market-failure) | IB Economics Unit 2: Microeconomics |  |  |
 | [Price elasticity of demand](https://lessicon.com/library/ib-economics/price-elasticity-of-demand?src=github&c=ib-econ-price-elasticity) | IB Economics / intro micro (uni) |  |  |
 
 ## University (first year)
@@ -620,6 +620,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 |---|---|---|---|
 | [DNA replication](https://lessicon.com/library/university-biology/dna-replication?src=github&c=uni-bio-dna-replication) | University Introductory Biology exam / final | US college intro biology exams and finals, Nov 16–Dec 18 2026 |  |
 | [Enzyme kinetics and inhibition](https://lessicon.com/library/university-biology/enzyme-kinetics-and-inhibition?src=github&c=uni-bio-enzyme-kinetics) | University Introductory Biology / Biochemistry exam | US college biology and biochemistry exams and finals, Nov 16–Dec 18 2026 |  |
+| [Hardy–Weinberg equilibrium](https://lessicon.com/s/f0f16e7a513c?src=github&c=uni-bio-hardy-weinberg) | University Intro Biology (evolution / population genetics) final | US college finals, Dec 7–18 2026 |  |
 | [Mendelian genetics and pedigrees](https://lessicon.com/library/university-biology/mendelian-genetics-and-pedigrees?src=github&c=uni-bio-mendelian-genetics) | University Introductory Biology exam / final | US college intro biology exams and finals, Nov 16–Dec 18 2026 |  |
 | [The electron transport chain](https://lessicon.com/library/university-biology/the-electron-transport-chain?src=github&c=uni-bio-etc) | University Introductory Biology / Biochemistry exam | US college biology and biochemistry exams and finals, Nov 16–Dec 18 2026 |  |
 | [The Krebs cycle](https://lessicon.com/library/university-biology/the-krebs-cycle?src=github&c=uni-bio-krebs) | University Introductory Biology / Biochemistry exam | US college biology and biochemistry exams and finals, Nov 16–Dec 18 2026 |  |
@@ -633,14 +634,25 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Optimization problems](https://lessicon.com/library/university-calculus-i/optimization-problems?src=github&c=uni-calc-optimization) | University Calculus I midterm / final | US college Calculus I exams and finals, Nov 16–Dec 18 2026 |  |
 | [Riemann sums and the definite integral](https://lessicon.com/library/university-calculus-i/riemann-sums-and-the-definite-integral?src=github&c=uni-calc-riemann-sums) | University Calculus I midterm / final | US college Calculus I exams and finals, Nov 16–Dec 18 2026 |  |
 
+### University Calculus II
+
+| Topic | Exam / board | When | Built from |
+|---|---|---|---|
+| [Integration by parts](https://lessicon.com/s/99791d4a4a4d?src=github&c=uni-calc2-integration-parts) | University Calculus II final | US college finals, Dec 7–18 2026 |  |
+| [Series convergence tests](https://lessicon.com/s/58511fdf1e57?src=github&c=uni-calc2-series-tests) | University Calculus II final | US college finals, Dec 7–18 2026 |  |
+| [Taylor and Maclaurin series](https://lessicon.com/s/3408c225f85a?src=github&c=uni-calc2-taylor-series) | University Calculus II final | US college finals, Dec 7–18 2026 |  |
+
 ### University General Chemistry
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
+| [Buffer solutions](https://lessicon.com/s/26fffece5ea1?src=github&c=uni-genchem-buffers) | University General Chemistry II final | US college finals, Dec 7–18 2026 |  |
+| [Entropy and Gibbs free energy](https://lessicon.com/s/3c1011e7d26c?src=github&c=uni-genchem-gibbs) | University General Chemistry II final | US college finals, Dec 7–18 2026 |  |
 | [Hybrid orbitals and bonding theories](https://lessicon.com/library/university-general-chemistry/hybrid-orbitals-and-bonding-theories?src=github&c=yt-profdave-hybridization) | University General Chemistry I exams and finals (bonding theories) | US college General Chemistry I exams and finals, Nov 16–Dec 18 2026 | [Valence Bond Theory, Hybrid Orbitals, and Molecular Orbital Theory](https://www.youtube.com/watch?v=nTujP4jCbsg) by Professor Dave Explains |
 | [Periodic trends](https://lessicon.com/s/15fda23d2e9f?src=github&c=uni-genchem-periodic-trends) | University General Chemistry I midterm / final | US college General Chemistry I finals, Dec 7–18 2026 |  |
 | [Phase diagrams and vapour pressure](https://lessicon.com/s/ecb4b8399153?src=github&c=uni-genchem-phase-diagrams) | University General Chemistry midterm / final | US college General Chemistry finals, Dec 7–18 2026 |  |
 | [Quantum numbers and electron configuration](https://lessicon.com/library/university-general-chemistry/quantum-numbers-and-electron-configuration?src=github&c=uni-genchem-electron-config) | University General Chemistry I midterm / final | US college General Chemistry I exams and finals, Nov 16–Dec 18 2026 |  |
+| [Solubility and Ksp](https://lessicon.com/s/dc60dc2c7dcf?src=github&c=uni-genchem-ksp) | University General Chemistry II final | US college finals, Dec 7–18 2026 |  |
 | [Stoichiometry and limiting reagents](https://lessicon.com/library/university-general-chemistry/stoichiometry-and-limiting-reagents?src=github&c=uni-genchem-stoichiometry) | University General Chemistry I midterm / final | US college General Chemistry I exams and finals, Nov 16–Dec 18 2026 |  |
 | [Thermochemistry and calorimetry](https://lessicon.com/library/university-general-chemistry/thermochemistry-and-calorimetry?src=github&c=uni-genchem-thermochemistry) | University General Chemistry I midterm / final | US college General Chemistry I exams and finals, Nov 16–Dec 18 2026 |  |
 | [VSEPR theory and molecular shapes](https://lessicon.com/library/university-general-chemistry/vsepr-theory-and-molecular-shapes?src=github&c=uni-genchem-vsepr) | University General Chemistry I midterm / final | US college General Chemistry I exams and finals, Nov 16–Dec 18 2026 |  |
@@ -666,6 +678,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Addition reactions of alkenes](https://lessicon.com/library/university-organic-chemistry/addition-reactions-of-alkenes?src=github&c=uni-orgo-alkene-addition) | University Organic Chemistry I midterm / final | US college Organic Chemistry I exams and finals, Nov 16–Dec 18 2026 |  |
+| [Conformations and cyclohexane chairs](https://lessicon.com/s/08a3371c9e5b?src=github&c=uni-orgo-chairs) | University Organic Chemistry I final | US college finals, Dec 7–18 2026 |  |
 | [E1 and E2 elimination reactions](https://lessicon.com/library/university-organic-chemistry/e1-and-e2-elimination-reactions?src=github&c=uni-orgo-e1-e2) | University Organic Chemistry I midterm / final | US college Organic Chemistry I exams and finals, Nov 16–Dec 18 2026 |  |
 | [IUPAC naming of organic compounds](https://lessicon.com/library/university-organic-chemistry/iupac-naming-of-organic-compounds?src=github&c=uni-orgo-nomenclature) | University Organic Chemistry I midterm / final | US college Organic Chemistry I exams and finals, Nov 16–Dec 18 2026 |  |
 | [Resonance and acidity](https://lessicon.com/library/university-organic-chemistry/resonance-and-acidity?src=github&c=uni-orgo-acidity-resonance) | University Organic Chemistry I midterm / final | US college Organic Chemistry I exams and finals, Nov 16–Dec 18 2026 |  |
@@ -677,6 +690,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Coulomb's law and electric force](https://lessicon.com/library/university-physics/coulombs-law-and-electric-force?src=github&c=yt-orgchemtutor-coulombs-law) | University Physics II (electricity and magnetism) exams and finals; also AP Physics 2 / A-level electric fields | US college Physics II finals, Dec 2026 | [Coulomb's Law - Net Electric Force & Point Charges](https://www.youtube.com/watch?v=kCp5yYjo9zE) by The Organic Chemistry Tutor |
+| [Kirchhoff's rules and DC circuits](https://lessicon.com/s/37ac42302706?src=github&c=uni-physics-kirchhoff) | University Physics II (electricity and magnetism) final | US college finals, Dec 7–18 2026 |  |
 
 ### University Physics I
 
@@ -692,6 +706,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 |---|---|---|---|
 | [Confidence intervals](https://lessicon.com/library/university-statistics/confidence-intervals?src=github&c=uni-stats-confidence-intervals) | University Introductory Statistics midterm / final | US college intro statistics exams and finals, Nov 16–Dec 18 2026 |  |
 | [Correlation and linear regression](https://lessicon.com/library/university-statistics/correlation-and-linear-regression?src=github&c=uni-stats-regression) | University |  |  |
+| [The chi square test](https://lessicon.com/s/8b594ef9f248?src=github&c=uni-stats-chi-square) | University Intro Statistics final | US college finals, Dec 7–18 2026 |  |
 | [The normal distribution and z-scores](https://lessicon.com/library/university-statistics/the-normal-distribution-and-z-scores?src=github&c=uni-stats-normal-z-scores) | University Introductory Statistics midterm / final | US college intro statistics exams and finals, Nov 16–Dec 18 2026 |  |
 
 ## Other
