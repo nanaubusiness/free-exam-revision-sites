@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-546 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+553 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -9,22 +9,22 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
-- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 2 Earth and Space Science exam, Tue 1 Dec 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Earth and Space Science exam, Wed 2 Dec 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Earth and Space Science exam, Tue 1 Dec 2026 9:30am (NZQA timetable)
 - SAT: Sat 5 Dec 2026 (registration deadline 20 Nov): 5 sites
 - UK Year 11 GCSE mocks: mid-November to mid-December 2026, school by school: 99 sites
 - UK Year 13 A-level mocks and autumn tests: November to December 2026: 14 sites
@@ -41,7 +41,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
 - [University (first year)](#university-first-year) (72)
-- [Other](#other) (155)
+- [Other](#other) (162)
 
 ## NCEA (New Zealand)
 
@@ -872,6 +872,18 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Metals and non-metals](https://lessicon.com/library/cbse-class-10-science/metals-and-non-metals?src=github&c=cbse10-metals-nonmetals) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Our environment](https://lessicon.com/library/cbse-class-10-science/our-environment?src=github&c=cbse10-our-environment) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [The human eye and the colourful world](https://lessicon.com/library/cbse-class-10-science/the-human-eye-and-the-colourful-world?src=github&c=cbse10-human-eye) | CBSE Class 10 Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+
+### CBSE Class 11 Physics
+
+| Topic | Exam / board | When | Built from |
+|---|---|---|---|
+| [Gravitation](https://lessicon.com/s/d12bd1df0f67?src=github&c=cbse11-gravitation) | CBSE Class 11 Physics exam |  |  |
+| [Laws of motion](https://lessicon.com/s/6ee3c4312457?src=github&c=cbse11-laws-of-motion) | CBSE Class 11 Physics exam |  |  |
+| [Motion in a straight line](https://lessicon.com/s/ce5ae981d721?src=github&c=cbse11-straight-line) | CBSE Class 11 Physics exam |  |  |
+| [Oscillations](https://lessicon.com/s/2f44e10338b8?src=github&c=cbse11-oscillations) | CBSE Class 11 Physics exam |  |  |
+| [Thermodynamics](https://lessicon.com/s/b70798379a49?src=github&c=cbse11-thermodynamics) | CBSE Class 11 Physics exam |  |  |
+| [Units and measurement](https://lessicon.com/s/36e06edabb70?src=github&c=cbse11-units-measurement) | CBSE Class 11 Physics exam |  |  |
+| [Work, energy and power](https://lessicon.com/s/d2f1786ef6f8?src=github&c=cbse11-work-energy-power) | CBSE Class 11 Physics exam |  |  |
 
 ### CBSE Class 12 Biology
 
