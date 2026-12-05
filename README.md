@@ -10,16 +10,16 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
+- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
+- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
@@ -959,35 +959,35 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Circles](https://lessicon.com/s/e977a5ee8600?src=github&c=cbse9-circles) | CBSE Class 9 Maths exam |  |  |
-| [Coordinate geometry](https://lessicon.com/s/0769fb24b344?src=github&c=cbse9-coordinate-geometry) | CBSE Class 9 Maths exam |  |  |
-| [Heron's formula](https://lessicon.com/s/a021c84caa8c?src=github&c=cbse9-herons-formula) | CBSE Class 9 Maths exam |  |  |
-| [Introduction to Euclid's geometry](https://lessicon.com/s/94645cdd3685?src=github&c=cbse9-euclid-geometry) | CBSE Class 9 Maths exam |  |  |
-| [Linear equations in two variables](https://lessicon.com/s/803bd3f87b5e?src=github&c=cbse9-linear-equations) | CBSE Class 9 Maths exam |  |  |
-| [Lines and angles](https://lessicon.com/s/df9ab3905930?src=github&c=cbse9-lines-angles) | CBSE Class 9 Maths exam |  |  |
-| [Number systems](https://lessicon.com/s/60a918d26412?src=github&c=cbse9-number-systems) | CBSE Class 9 Maths exam |  |  |
-| [Polynomials](https://lessicon.com/s/b6c26271c53f?src=github&c=cbse9-polynomials) | CBSE Class 9 Maths exam |  |  |
-| [Quadrilaterals](https://lessicon.com/s/91913eb4dffb?src=github&c=cbse9-quadrilaterals) | CBSE Class 9 Maths exam |  |  |
-| [Statistics](https://lessicon.com/s/b2968119ae27?src=github&c=cbse9-statistics) | CBSE Class 9 Maths exam |  |  |
-| [Surface areas and volumes](https://lessicon.com/s/cb2068a2fd6d?src=github&c=cbse9-surface-volume) | CBSE Class 9 Maths exam |  |  |
-| [Triangles](https://lessicon.com/s/6a20f4d789ad?src=github&c=cbse9-triangles) | CBSE Class 9 Maths exam |  |  |
+| [Circles](https://lessicon.com/library/cbse-class-9-maths/circles?src=github&c=cbse9-circles) | CBSE Class 9 Maths exam |  |  |
+| [Coordinate geometry](https://lessicon.com/library/cbse-class-9-maths/coordinate-geometry?src=github&c=cbse9-coordinate-geometry) | CBSE Class 9 Maths exam |  |  |
+| [Heron's formula](https://lessicon.com/library/cbse-class-9-maths/herons-formula?src=github&c=cbse9-herons-formula) | CBSE Class 9 Maths exam |  |  |
+| [Introduction to Euclid's geometry](https://lessicon.com/library/cbse-class-9-maths/introduction-to-euclids-geometry?src=github&c=cbse9-euclid-geometry) | CBSE Class 9 Maths exam |  |  |
+| [Linear equations in two variables](https://lessicon.com/library/cbse-class-9-maths/linear-equations-in-two-variables?src=github&c=cbse9-linear-equations) | CBSE Class 9 Maths exam |  |  |
+| [Lines and angles](https://lessicon.com/library/cbse-class-9-maths/lines-and-angles?src=github&c=cbse9-lines-angles) | CBSE Class 9 Maths exam |  |  |
+| [Number systems](https://lessicon.com/library/cbse-class-9-maths/number-systems?src=github&c=cbse9-number-systems) | CBSE Class 9 Maths exam |  |  |
+| [Polynomials](https://lessicon.com/library/cbse-class-9-maths/polynomials?src=github&c=cbse9-polynomials) | CBSE Class 9 Maths exam |  |  |
+| [Quadrilaterals](https://lessicon.com/library/cbse-class-9-maths/quadrilaterals?src=github&c=cbse9-quadrilaterals) | CBSE Class 9 Maths exam |  |  |
+| [Statistics](https://lessicon.com/library/cbse-class-9-maths/statistics?src=github&c=cbse9-statistics) | CBSE Class 9 Maths exam |  |  |
+| [Surface areas and volumes](https://lessicon.com/library/cbse-class-9-maths/surface-areas-and-volumes?src=github&c=cbse9-surface-volume) | CBSE Class 9 Maths exam |  |  |
+| [Triangles](https://lessicon.com/library/cbse-class-9-maths/triangles?src=github&c=cbse9-triangles) | CBSE Class 9 Maths exam |  |  |
 
 ### CBSE Class 9 Science
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Atoms and molecules](https://lessicon.com/s/7625ed6a078d?src=github&c=cbse9-atoms-molecules) | CBSE Class 9 Science exam |  |  |
-| [Force and laws of motion](https://lessicon.com/s/da9636c3b0cc?src=github&c=cbse9-force-laws) | CBSE Class 9 Science exam |  |  |
-| [Gravitation](https://lessicon.com/s/61bd4f8b1b6e?src=github&c=cbse9-gravitation) | CBSE Class 9 Science exam |  |  |
-| [Improvement in food resources](https://lessicon.com/s/85b5b32ffd9f?src=github&c=cbse9-food-resources) | CBSE Class 9 Science exam |  |  |
-| [Is matter around us pure?](https://lessicon.com/s/b4c96ae571bc?src=github&c=cbse9-matter-pure) | CBSE Class 9 Science exam |  |  |
-| [Matter in our surroundings](https://lessicon.com/s/5caaf47250fd?src=github&c=cbse9-matter-surroundings) | CBSE Class 9 Science exam |  |  |
-| [Motion](https://lessicon.com/s/b3e926c089a0?src=github&c=cbse9-motion) | CBSE Class 9 Science exam |  |  |
-| [Sound](https://lessicon.com/s/78d6e56c7ac6?src=github&c=cbse9-sound) | CBSE Class 9 Science exam |  |  |
-| [Structure of the atom](https://lessicon.com/s/fa8f8ced8dc6?src=github&c=cbse9-structure-atom) | CBSE Class 9 Science exam |  |  |
-| [The fundamental unit of life](https://lessicon.com/s/0d9354b042c0?src=github&c=cbse9-unit-of-life) | CBSE Class 9 Science exam |  |  |
-| [Tissues](https://lessicon.com/s/75c042fa5aa9?src=github&c=cbse9-tissues) | CBSE Class 9 Science exam |  |  |
-| [Work and energy](https://lessicon.com/s/3777cf89b0e4?src=github&c=cbse9-work-energy) | CBSE Class 9 Science exam |  |  |
+| [Atoms and molecules](https://lessicon.com/library/cbse-class-9-science/atoms-and-molecules?src=github&c=cbse9-atoms-molecules) | CBSE Class 9 Science exam |  |  |
+| [Force and laws of motion](https://lessicon.com/library/cbse-class-9-science/force-and-laws-of-motion?src=github&c=cbse9-force-laws) | CBSE Class 9 Science exam |  |  |
+| [Gravitation](https://lessicon.com/library/cbse-class-9-science/gravitation?src=github&c=cbse9-gravitation) | CBSE Class 9 Science exam |  |  |
+| [Improvement in food resources](https://lessicon.com/library/cbse-class-9-science/improvement-in-food-resources?src=github&c=cbse9-food-resources) | CBSE Class 9 Science exam |  |  |
+| [Is matter around us pure?](https://lessicon.com/library/cbse-class-9-science/is-matter-around-us-pure?src=github&c=cbse9-matter-pure) | CBSE Class 9 Science exam |  |  |
+| [Matter in our surroundings](https://lessicon.com/library/cbse-class-9-science/matter-in-our-surroundings?src=github&c=cbse9-matter-surroundings) | CBSE Class 9 Science exam |  |  |
+| [Motion](https://lessicon.com/library/cbse-class-9-science/motion?src=github&c=cbse9-motion) | CBSE Class 9 Science exam |  |  |
+| [Sound](https://lessicon.com/library/cbse-class-9-science/sound?src=github&c=cbse9-sound) | CBSE Class 9 Science exam |  |  |
+| [Structure of the atom](https://lessicon.com/library/cbse-class-9-science/structure-of-the-atom?src=github&c=cbse9-structure-atom) | CBSE Class 9 Science exam |  |  |
+| [The fundamental unit of life](https://lessicon.com/library/cbse-class-9-science/the-fundamental-unit-of-life?src=github&c=cbse9-unit-of-life) | CBSE Class 9 Science exam |  |  |
+| [Tissues](https://lessicon.com/library/cbse-class-9-science/tissues?src=github&c=cbse9-tissues) | CBSE Class 9 Science exam |  |  |
+| [Work and energy](https://lessicon.com/library/cbse-class-9-science/work-and-energy?src=github&c=cbse9-work-energy) | CBSE Class 9 Science exam |  |  |
 
 ### CLAT
 
