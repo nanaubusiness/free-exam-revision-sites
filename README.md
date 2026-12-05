@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-522 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+526 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -9,22 +9,22 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
-- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 3 Earth and Space Science exam, Wed 2 Dec 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Earth and Space Science exam, Tue 1 Dec 2026 9:30am (NZQA timetable)
+- NCEA Level 3 Earth and Space Science exam, Wed 2 Dec 2026 2:00pm (NZQA timetable)
 - SAT: Sat 5 Dec 2026 (registration deadline 20 Nov): 5 sites
 - UK Year 11 GCSE mocks: mid-November to mid-December 2026, school by school: 99 sites
 - UK Year 13 A-level mocks and autumn tests: November to December 2026: 14 sites
@@ -41,7 +41,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
 - [University (first year)](#university-first-year) (72)
-- [Other](#other) (131)
+- [Other](#other) (135)
 
 ## NCEA (New Zealand)
 
@@ -942,6 +942,15 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Ray optics and optical instruments](https://lessicon.com/library/cbse-class-12-physics/ray-optics-and-optical-instruments?src=github&c=cbse12-ray-optics) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Semiconductor electronics](https://lessicon.com/library/cbse-class-12-physics/semiconductor-electronics?src=github&c=cbse12-semiconductors) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Wave optics](https://lessicon.com/library/cbse-class-12-physics/wave-optics?src=github&c=cbse12-wave-optics) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+
+### CBSE Class 9 Science
+
+| Topic | Exam / board | When | Built from |
+|---|---|---|---|
+| [Atoms and molecules](https://lessicon.com/s/7625ed6a078d?src=github&c=cbse9-atoms-molecules) | CBSE Class 9 Science exam |  |  |
+| [Is matter around us pure?](https://lessicon.com/s/b4c96ae571bc?src=github&c=cbse9-matter-pure) | CBSE Class 9 Science exam |  |  |
+| [Matter in our surroundings](https://lessicon.com/s/5caaf47250fd?src=github&c=cbse9-matter-surroundings) | CBSE Class 9 Science exam |  |  |
+| [Structure of the atom](https://lessicon.com/s/fa8f8ced8dc6?src=github&c=cbse9-structure-atom) | CBSE Class 9 Science exam |  |  |
 
 ### CLAT
 
