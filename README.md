@@ -9,12 +9,12 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
@@ -877,13 +877,13 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Gravitation](https://lessicon.com/s/d12bd1df0f67?src=github&c=cbse11-gravitation) | CBSE Class 11 Physics exam |  |  |
-| [Laws of motion](https://lessicon.com/s/6ee3c4312457?src=github&c=cbse11-laws-of-motion) | CBSE Class 11 Physics exam |  |  |
-| [Motion in a straight line](https://lessicon.com/s/ce5ae981d721?src=github&c=cbse11-straight-line) | CBSE Class 11 Physics exam |  |  |
-| [Oscillations](https://lessicon.com/s/2f44e10338b8?src=github&c=cbse11-oscillations) | CBSE Class 11 Physics exam |  |  |
-| [Thermodynamics](https://lessicon.com/s/b70798379a49?src=github&c=cbse11-thermodynamics) | CBSE Class 11 Physics exam |  |  |
-| [Units and measurement](https://lessicon.com/s/36e06edabb70?src=github&c=cbse11-units-measurement) | CBSE Class 11 Physics exam |  |  |
-| [Work, energy and power](https://lessicon.com/s/d2f1786ef6f8?src=github&c=cbse11-work-energy-power) | CBSE Class 11 Physics exam |  |  |
+| [Gravitation](https://lessicon.com/library/cbse-class-11-physics/gravitation?src=github&c=cbse11-gravitation) | CBSE Class 11 Physics exam |  |  |
+| [Laws of motion](https://lessicon.com/library/cbse-class-11-physics/laws-of-motion?src=github&c=cbse11-laws-of-motion) | CBSE Class 11 Physics exam |  |  |
+| [Motion in a straight line](https://lessicon.com/library/cbse-class-11-physics/motion-in-a-straight-line?src=github&c=cbse11-straight-line) | CBSE Class 11 Physics exam |  |  |
+| [Oscillations](https://lessicon.com/library/cbse-class-11-physics/oscillations?src=github&c=cbse11-oscillations) | CBSE Class 11 Physics exam |  |  |
+| [Thermodynamics](https://lessicon.com/library/cbse-class-11-physics/thermodynamics?src=github&c=cbse11-thermodynamics) | CBSE Class 11 Physics exam |  |  |
+| [Units and measurement](https://lessicon.com/library/cbse-class-11-physics/units-and-measurement?src=github&c=cbse11-units-measurement) | CBSE Class 11 Physics exam |  |  |
+| [Work, energy and power](https://lessicon.com/library/cbse-class-11-physics/work-energy-and-power?src=github&c=cbse11-work-energy-power) | CBSE Class 11 Physics exam |  |  |
 
 ### CBSE Class 12 Biology
 
