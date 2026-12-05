@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-534 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+546 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -9,17 +9,17 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
-- NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
@@ -41,7 +41,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
 - [University (first year)](#university-first-year) (72)
-- [Other](#other) (143)
+- [Other](#other) (155)
 
 ## NCEA (New Zealand)
 
@@ -942,6 +942,23 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Ray optics and optical instruments](https://lessicon.com/library/cbse-class-12-physics/ray-optics-and-optical-instruments?src=github&c=cbse12-ray-optics) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Semiconductor electronics](https://lessicon.com/library/cbse-class-12-physics/semiconductor-electronics?src=github&c=cbse12-semiconductors) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Wave optics](https://lessicon.com/library/cbse-class-12-physics/wave-optics?src=github&c=cbse12-wave-optics) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+
+### CBSE Class 9 Maths
+
+| Topic | Exam / board | When | Built from |
+|---|---|---|---|
+| [Circles](https://lessicon.com/s/e977a5ee8600?src=github&c=cbse9-circles) | CBSE Class 9 Maths exam |  |  |
+| [Coordinate geometry](https://lessicon.com/s/0769fb24b344?src=github&c=cbse9-coordinate-geometry) | CBSE Class 9 Maths exam |  |  |
+| [Heron's formula](https://lessicon.com/s/a021c84caa8c?src=github&c=cbse9-herons-formula) | CBSE Class 9 Maths exam |  |  |
+| [Introduction to Euclid's geometry](https://lessicon.com/s/94645cdd3685?src=github&c=cbse9-euclid-geometry) | CBSE Class 9 Maths exam |  |  |
+| [Linear equations in two variables](https://lessicon.com/s/803bd3f87b5e?src=github&c=cbse9-linear-equations) | CBSE Class 9 Maths exam |  |  |
+| [Lines and angles](https://lessicon.com/s/df9ab3905930?src=github&c=cbse9-lines-angles) | CBSE Class 9 Maths exam |  |  |
+| [Number systems](https://lessicon.com/s/60a918d26412?src=github&c=cbse9-number-systems) | CBSE Class 9 Maths exam |  |  |
+| [Polynomials](https://lessicon.com/s/b6c26271c53f?src=github&c=cbse9-polynomials) | CBSE Class 9 Maths exam |  |  |
+| [Quadrilaterals](https://lessicon.com/s/91913eb4dffb?src=github&c=cbse9-quadrilaterals) | CBSE Class 9 Maths exam |  |  |
+| [Statistics](https://lessicon.com/s/b2968119ae27?src=github&c=cbse9-statistics) | CBSE Class 9 Maths exam |  |  |
+| [Surface areas and volumes](https://lessicon.com/s/cb2068a2fd6d?src=github&c=cbse9-surface-volume) | CBSE Class 9 Maths exam |  |  |
+| [Triangles](https://lessicon.com/s/6a20f4d789ad?src=github&c=cbse9-triangles) | CBSE Class 9 Maths exam |  |  |
 
 ### CBSE Class 9 Science
 
