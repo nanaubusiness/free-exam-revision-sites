@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-526 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+534 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -16,10 +16,10 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
-- NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
@@ -41,7 +41,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
 - [University (first year)](#university-first-year) (72)
-- [Other](#other) (135)
+- [Other](#other) (143)
 
 ## NCEA (New Zealand)
 
@@ -948,9 +948,17 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Atoms and molecules](https://lessicon.com/s/7625ed6a078d?src=github&c=cbse9-atoms-molecules) | CBSE Class 9 Science exam |  |  |
+| [Force and laws of motion](https://lessicon.com/s/da9636c3b0cc?src=github&c=cbse9-force-laws) | CBSE Class 9 Science exam |  |  |
+| [Gravitation](https://lessicon.com/s/61bd4f8b1b6e?src=github&c=cbse9-gravitation) | CBSE Class 9 Science exam |  |  |
+| [Improvement in food resources](https://lessicon.com/s/85b5b32ffd9f?src=github&c=cbse9-food-resources) | CBSE Class 9 Science exam |  |  |
 | [Is matter around us pure?](https://lessicon.com/s/b4c96ae571bc?src=github&c=cbse9-matter-pure) | CBSE Class 9 Science exam |  |  |
 | [Matter in our surroundings](https://lessicon.com/s/5caaf47250fd?src=github&c=cbse9-matter-surroundings) | CBSE Class 9 Science exam |  |  |
+| [Motion](https://lessicon.com/s/b3e926c089a0?src=github&c=cbse9-motion) | CBSE Class 9 Science exam |  |  |
+| [Sound](https://lessicon.com/s/78d6e56c7ac6?src=github&c=cbse9-sound) | CBSE Class 9 Science exam |  |  |
 | [Structure of the atom](https://lessicon.com/s/fa8f8ced8dc6?src=github&c=cbse9-structure-atom) | CBSE Class 9 Science exam |  |  |
+| [The fundamental unit of life](https://lessicon.com/s/0d9354b042c0?src=github&c=cbse9-unit-of-life) | CBSE Class 9 Science exam |  |  |
+| [Tissues](https://lessicon.com/s/75c042fa5aa9?src=github&c=cbse9-tissues) | CBSE Class 9 Science exam |  |  |
+| [Work and energy](https://lessicon.com/s/3777cf89b0e4?src=github&c=cbse9-work-energy) | CBSE Class 9 Science exam |  |  |
 
 ### CLAT
 
