@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-576 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+587 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -9,17 +9,17 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
-- NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
@@ -41,7 +41,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
 - [University (first year)](#university-first-year) (72)
-- [Other](#other) (185)
+- [Other](#other) (196)
 
 ## NCEA (New Zealand)
 
@@ -913,18 +913,18 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Business Environment](https://lessicon.com/s/2b928a97624e?src=github&c=cbse12-business-environment) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Consumer Protection](https://lessicon.com/s/df9d989d8aec?src=github&c=cbse12-consumer-protection) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Controlling](https://lessicon.com/s/3f8246cf5d80?src=github&c=cbse12-controlling) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Directing](https://lessicon.com/s/c99415729dad?src=github&c=cbse12-directing) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Financial Management](https://lessicon.com/s/c377f64ad6b2?src=github&c=cbse12-financial-management) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Financial Markets](https://lessicon.com/s/6bd9eb49daa0?src=github&c=cbse12-financial-markets) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Marketing Management](https://lessicon.com/s/13d02f003fdb?src=github&c=cbse12-marketing) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Business Environment](https://lessicon.com/library/cbse-class-12-business-studies/business-environment?src=github&c=cbse12-business-environment) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Consumer Protection](https://lessicon.com/library/cbse-class-12-business-studies/consumer-protection?src=github&c=cbse12-consumer-protection) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Controlling](https://lessicon.com/library/cbse-class-12-business-studies/controlling?src=github&c=cbse12-controlling) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Directing](https://lessicon.com/library/cbse-class-12-business-studies/directing?src=github&c=cbse12-directing) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Financial Management](https://lessicon.com/library/cbse-class-12-business-studies/financial-management?src=github&c=cbse12-financial-management) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Financial Markets](https://lessicon.com/library/cbse-class-12-business-studies/financial-markets?src=github&c=cbse12-financial-markets) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Marketing Management](https://lessicon.com/library/cbse-class-12-business-studies/marketing-management?src=github&c=cbse12-marketing) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Nature and Significance of Management](https://lessicon.com/library/cbse-class-12-business-studies/nature-and-significance-of-management?src=github&c=cbse12-nature-management) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Organising](https://lessicon.com/s/e9814b0b5d06?src=github&c=cbse12-organising) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Planning](https://lessicon.com/s/c665f2d20b96?src=github&c=cbse12-planning) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Organising](https://lessicon.com/library/cbse-class-12-business-studies/organising?src=github&c=cbse12-organising) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Planning](https://lessicon.com/library/cbse-class-12-business-studies/planning?src=github&c=cbse12-planning) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Principles of Management](https://lessicon.com/library/cbse-class-12-business-studies/principles-of-management?src=github&c=cbse12-principles-management) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Staffing](https://lessicon.com/s/a9395bc6e412?src=github&c=cbse12-staffing) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Staffing](https://lessicon.com/library/cbse-class-12-business-studies/staffing?src=github&c=cbse12-staffing) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 12 Chemistry
 
@@ -941,13 +941,25 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Solutions](https://lessicon.com/library/cbse-class-12-chemistry/solutions?src=github&c=cbse12-solutions) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [The d- and f-block elements](https://lessicon.com/library/cbse-class-12-chemistry/the-d-and-f-block-elements?src=github&c=cbse12-d-f-block) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
+### CBSE Class 12 Indian Economic Development
+
+| Topic | Exam / board | When | Built from |
+|---|---|---|---|
+| [Employment: Growth, Informalisation and Other Issues](https://lessicon.com/s/fdb3f4e9aac7?src=github&c=cbse12-ied-employment) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Environment and Sustainable Development](https://lessicon.com/s/c3025924e580?src=github&c=cbse12-ied-environment) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Human Capital Formation in India](https://lessicon.com/s/b6930a954968?src=github&c=cbse12-ied-human-capital) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Indian Economy 1950–1990](https://lessicon.com/s/66cd26445749?src=github&c=cbse12-ied-1950-1990) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Indian Economy on the Eve of Independence](https://lessicon.com/s/fbe7250ae36b?src=github&c=cbse12-ied-eve-of-independence) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Liberalisation, Privatisation and Globalisation](https://lessicon.com/s/d882e570c0a1?src=github&c=cbse12-ied-lpg) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Rural Development](https://lessicon.com/s/9f6b438de1ef?src=github&c=cbse12-ied-rural-development) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+
 ### CBSE Class 12 Macroeconomics
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Balance of Payments and Foreign Exchange](https://lessicon.com/s/2208d0dfed61?src=github&c=cbse12-open-economy) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Determination of Income and Employment](https://lessicon.com/s/dc4622b4dcaa?src=github&c=cbse12-income-determination) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Government Budget and the Economy](https://lessicon.com/s/179e1a807348?src=github&c=cbse12-government-budget) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Balance of Payments and Foreign Exchange](https://lessicon.com/library/cbse-class-12-macroeconomics/balance-of-payments-and-foreign-exchange?src=github&c=cbse12-open-economy) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Determination of Income and Employment](https://lessicon.com/library/cbse-class-12-macroeconomics/determination-of-income-and-employment?src=github&c=cbse12-income-determination) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Government Budget and the Economy](https://lessicon.com/library/cbse-class-12-macroeconomics/government-budget-and-the-economy?src=github&c=cbse12-government-budget) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Money and Banking](https://lessicon.com/library/cbse-class-12-macroeconomics/money-and-banking?src=github&c=cbse12-money-banking) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [National Income Accounting](https://lessicon.com/library/cbse-class-12-macroeconomics/national-income-accounting?src=github&c=cbse12-national-income) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
@@ -987,6 +999,15 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Ray optics and optical instruments](https://lessicon.com/library/cbse-class-12-physics/ray-optics-and-optical-instruments?src=github&c=cbse12-ray-optics) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Semiconductor electronics](https://lessicon.com/library/cbse-class-12-physics/semiconductor-electronics?src=github&c=cbse12-semiconductors) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Wave optics](https://lessicon.com/library/cbse-class-12-physics/wave-optics?src=github&c=cbse12-wave-optics) | CBSE Class 12 Physics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+
+### CBSE Class 12 Political Science
+
+| Topic | Exam / board | When | Built from |
+|---|---|---|---|
+| [Challenges to and Restoration of the Congress System](https://lessicon.com/s/8e3888777613?src=github&c=cbse12-pol-congress-system) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Environment and Natural Resources](https://lessicon.com/s/65aee1052443?src=github&c=cbse12-pol-environment) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [India's External Relations](https://lessicon.com/s/665696679d82?src=github&c=cbse12-pol-external-relations) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [The Crisis of Democratic Order](https://lessicon.com/s/2f26a09c35b1?src=github&c=cbse12-pol-emergency) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 9 Maths
 
