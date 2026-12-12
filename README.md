@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-587 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+590 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -9,17 +9,17 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
-- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
@@ -41,7 +41,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
 - [University (first year)](#university-first-year) (72)
-- [Other](#other) (196)
+- [Other](#other) (199)
 
 ## NCEA (New Zealand)
 
@@ -1004,9 +1004,12 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
+| [Challenges of Nation Building](https://lessicon.com/s/ad82dced7f0b?src=github&c=cbse12-pol-nation-building) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Challenges to and Restoration of the Congress System](https://lessicon.com/s/8e3888777613?src=github&c=cbse12-pol-congress-system) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Environment and Natural Resources](https://lessicon.com/s/65aee1052443?src=github&c=cbse12-pol-environment) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Globalisation](https://lessicon.com/s/c4829ee17124?src=github&c=cbse12-pol-globalisation) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [India's External Relations](https://lessicon.com/s/665696679d82?src=github&c=cbse12-pol-external-relations) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [International Organisations](https://lessicon.com/s/c4af703ce48f?src=github&c=cbse12-pol-international-organis) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [The Crisis of Democratic Order](https://lessicon.com/s/2f26a09c35b1?src=github&c=cbse12-pol-emergency) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 9 Maths
