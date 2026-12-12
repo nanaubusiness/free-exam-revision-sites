@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-563 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+576 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -9,22 +9,22 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 2 Earth and Space Science exam, Tue 1 Dec 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Earth and Space Science exam, Wed 2 Dec 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Earth and Space Science exam, Tue 1 Dec 2026 9:30am (NZQA timetable)
 - SAT: Sat 5 Dec 2026 (registration deadline 20 Nov): 5 sites
 - UK Year 11 GCSE mocks: mid-November to mid-December 2026, school by school: 99 sites
 - UK Year 13 A-level mocks and autumn tests: November to December 2026: 14 sites
@@ -41,7 +41,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
 - [University (first year)](#university-first-year) (72)
-- [Other](#other) (172)
+- [Other](#other) (185)
 
 ## NCEA (New Zealand)
 
@@ -913,8 +913,18 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
+| [Business Environment](https://lessicon.com/s/2b928a97624e?src=github&c=cbse12-business-environment) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Consumer Protection](https://lessicon.com/s/df9d989d8aec?src=github&c=cbse12-consumer-protection) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Controlling](https://lessicon.com/s/3f8246cf5d80?src=github&c=cbse12-controlling) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Directing](https://lessicon.com/s/c99415729dad?src=github&c=cbse12-directing) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Financial Management](https://lessicon.com/s/c377f64ad6b2?src=github&c=cbse12-financial-management) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Financial Markets](https://lessicon.com/s/6bd9eb49daa0?src=github&c=cbse12-financial-markets) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Marketing Management](https://lessicon.com/s/13d02f003fdb?src=github&c=cbse12-marketing) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Nature and Significance of Management](https://lessicon.com/library/cbse-class-12-business-studies/nature-and-significance-of-management?src=github&c=cbse12-nature-management) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Organising](https://lessicon.com/s/e9814b0b5d06?src=github&c=cbse12-organising) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Planning](https://lessicon.com/s/c665f2d20b96?src=github&c=cbse12-planning) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Principles of Management](https://lessicon.com/library/cbse-class-12-business-studies/principles-of-management?src=github&c=cbse12-principles-management) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Staffing](https://lessicon.com/s/a9395bc6e412?src=github&c=cbse12-staffing) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 12 Chemistry
 
@@ -935,6 +945,9 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
+| [Balance of Payments and Foreign Exchange](https://lessicon.com/s/2208d0dfed61?src=github&c=cbse12-open-economy) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Determination of Income and Employment](https://lessicon.com/s/dc4622b4dcaa?src=github&c=cbse12-income-determination) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Government Budget and the Economy](https://lessicon.com/s/179e1a807348?src=github&c=cbse12-government-budget) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Money and Banking](https://lessicon.com/library/cbse-class-12-macroeconomics/money-and-banking?src=github&c=cbse12-money-banking) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [National Income Accounting](https://lessicon.com/library/cbse-class-12-macroeconomics/national-income-accounting?src=github&c=cbse12-national-income) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
