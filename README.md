@@ -10,14 +10,14 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
 - NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
+- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
@@ -818,21 +818,21 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Agriculture](https://lessicon.com/library/cbse-class-10-geography/agriculture?src=github&c=cbse10-agriculture) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Forest and Wildlife Resources](https://lessicon.com/s/0c96b3cdd07d?src=github&c=cbse10-forest-wildlife) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Lifelines of National Economy](https://lessicon.com/s/b56bf0802eda?src=github&c=cbse10-lifelines) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Forest and Wildlife Resources](https://lessicon.com/library/cbse-class-10-geography/forest-and-wildlife-resources?src=github&c=cbse10-forest-wildlife) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Lifelines of National Economy](https://lessicon.com/library/cbse-class-10-geography/lifelines-of-national-economy?src=github&c=cbse10-lifelines) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Manufacturing industries](https://lessicon.com/library/cbse-class-10-geography/manufacturing-industries?src=github&c=cbse10-manufacturing) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Minerals and energy resources](https://lessicon.com/library/cbse-class-10-geography/minerals-and-energy-resources?src=github&c=cbse10-minerals-energy) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [Resources and development](https://lessicon.com/library/cbse-class-10-geography/resources-and-development?src=github&c=cbse10-resources-development) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Water Resources](https://lessicon.com/s/9d867492d603?src=github&c=cbse10-water-resources) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Water Resources](https://lessicon.com/library/cbse-class-10-geography/water-resources?src=github&c=cbse10-water-resources) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 10 History
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Nationalism in India](https://lessicon.com/library/cbse-class-10-history/nationalism-in-india?src=github&c=cbse10-nationalism-india) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [Print Culture and the Modern World](https://lessicon.com/s/4eb332fa044e?src=github&c=cbse10-print-culture) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [The Age of Industrialisation](https://lessicon.com/s/395c1c9c13e1?src=github&c=cbse10-industrialisation) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
-| [The Making of a Global World](https://lessicon.com/s/6c78947862c0?src=github&c=cbse10-global-world) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [Print Culture and the Modern World](https://lessicon.com/library/cbse-class-10-history/print-culture-and-the-modern-world?src=github&c=cbse10-print-culture) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [The Age of Industrialisation](https://lessicon.com/library/cbse-class-10-history/the-age-of-industrialisation?src=github&c=cbse10-industrialisation) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
+| [The Making of a Global World](https://lessicon.com/library/cbse-class-10-history/the-making-of-a-global-world?src=github&c=cbse10-global-world) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 | [The rise of nationalism in Europe](https://lessicon.com/library/cbse-class-10-history/the-rise-of-nationalism-in-europe?src=github&c=cbse10-nationalism-europe) | CBSE Class 10 Social Science board exam | CBSE Class 10 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 10 Maths
@@ -913,8 +913,8 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Nature and Significance of Management](https://lessicon.com/s/b55ce55f6e85?src=github&c=cbse12-nature-management) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Principles of Management](https://lessicon.com/s/a903a13c2700?src=github&c=cbse12-principles-management) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Nature and Significance of Management](https://lessicon.com/library/cbse-class-12-business-studies/nature-and-significance-of-management?src=github&c=cbse12-nature-management) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Principles of Management](https://lessicon.com/library/cbse-class-12-business-studies/principles-of-management?src=github&c=cbse12-principles-management) | CBSE Class 12 Business Studies board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 12 Chemistry
 
@@ -935,8 +935,8 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Money and Banking](https://lessicon.com/s/7a522cef8175?src=github&c=cbse12-money-banking) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [National Income Accounting](https://lessicon.com/s/16ae1b3b0924?src=github&c=cbse12-national-income) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Money and Banking](https://lessicon.com/library/cbse-class-12-macroeconomics/money-and-banking?src=github&c=cbse12-money-banking) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [National Income Accounting](https://lessicon.com/library/cbse-class-12-macroeconomics/national-income-accounting?src=github&c=cbse12-national-income) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 12 Maths
 
