@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-599 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+604 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -15,9 +15,9 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
+- NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
@@ -41,7 +41,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
 - [University (first year)](#university-first-year) (72)
-- [Other](#other) (208)
+- [Other](#other) (213)
 
 ## NCEA (New Zealand)
 
@@ -947,7 +947,12 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 |---|---|---|---|
 | [Human Development](https://lessicon.com/s/e36895492c7f?src=github&c=cbse12-geo-human-development) | CBSE Class 12 |  |  |
 | [International Trade](https://lessicon.com/s/ddb153dd4434?src=github&c=cbse12-geo-international-trade) | CBSE Class 12 |  |  |
+| [Land Resources and Agriculture](https://lessicon.com/s/cf4ebaf5bd38?src=github&c=cbse12-geoi-land-agriculture) | CBSE Class 12 |  |  |
 | [Primary Activities](https://lessicon.com/s/19a60b7d85ba?src=github&c=cbse12-geo-primary-activities) | CBSE Class 12 |  |  |
+| [Secondary Activities](https://lessicon.com/s/8e26e103456d?src=github&c=cbse12-geo-secondary-activities) | CBSE Class 12 |  |  |
+| [Tertiary and Quaternary Activities](https://lessicon.com/s/2e27f1fb776d?src=github&c=cbse12-geo-tertiary-quaternary) | CBSE Class 12 |  |  |
+| [The World Population](https://lessicon.com/s/e4556153235b?src=github&c=cbse12-geo-world-population) | CBSE Class 12 |  |  |
+| [Transport and Communication](https://lessicon.com/s/78fd24d20df1?src=github&c=cbse12-geo-transport-communicati) | CBSE Class 12 |  |  |
 
 ### CBSE Class 12 Indian Economic Development
 
