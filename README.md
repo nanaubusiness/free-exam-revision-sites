@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-590 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+599 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -9,22 +9,22 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 3 Earth and Space Science exam, Wed 2 Dec 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Earth and Space Science exam, Tue 1 Dec 2026 9:30am (NZQA timetable)
+- NCEA Level 3 Earth and Space Science exam, Wed 2 Dec 2026 2:00pm (NZQA timetable)
 - SAT: Sat 5 Dec 2026 (registration deadline 20 Nov): 5 sites
 - UK Year 11 GCSE mocks: mid-November to mid-December 2026, school by school: 99 sites
 - UK Year 13 A-level mocks and autumn tests: November to December 2026: 14 sites
@@ -41,7 +41,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
 - [University (first year)](#university-first-year) (72)
-- [Other](#other) (199)
+- [Other](#other) (208)
 
 ## NCEA (New Zealand)
 
@@ -941,10 +941,19 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Solutions](https://lessicon.com/library/cbse-class-12-chemistry/solutions?src=github&c=cbse12-solutions) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [The d- and f-block elements](https://lessicon.com/library/cbse-class-12-chemistry/the-d-and-f-block-elements?src=github&c=cbse12-d-f-block) | CBSE Class 12 Chemistry board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
+### CBSE Class 12 Geography
+
+| Topic | Exam / board | When | Built from |
+|---|---|---|---|
+| [Human Development](https://lessicon.com/s/e36895492c7f?src=github&c=cbse12-geo-human-development) | CBSE Class 12 |  |  |
+| [International Trade](https://lessicon.com/s/ddb153dd4434?src=github&c=cbse12-geo-international-trade) | CBSE Class 12 |  |  |
+| [Primary Activities](https://lessicon.com/s/19a60b7d85ba?src=github&c=cbse12-geo-primary-activities) | CBSE Class 12 |  |  |
+
 ### CBSE Class 12 Indian Economic Development
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
+| [Comparative Development Experiences of India and its Neighbours](https://lessicon.com/s/917e48896dea?src=github&c=cbse12-ied-comparative-developme) | CBSE Class 12 |  |  |
 | [Employment: Growth, Informalisation and Other Issues](https://lessicon.com/s/fdb3f4e9aac7?src=github&c=cbse12-ied-employment) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Environment and Sustainable Development](https://lessicon.com/s/c3025924e580?src=github&c=cbse12-ied-environment) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Human Capital Formation in India](https://lessicon.com/s/b6930a954968?src=github&c=cbse12-ied-human-capital) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
@@ -1006,11 +1015,16 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 |---|---|---|---|
 | [Challenges of Nation Building](https://lessicon.com/s/ad82dced7f0b?src=github&c=cbse12-pol-nation-building) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Challenges to and Restoration of the Congress System](https://lessicon.com/s/8e3888777613?src=github&c=cbse12-pol-congress-system) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Contemporary South Asia](https://lessicon.com/s/6a80a7ccc16f?src=github&c=cbse12-pol-south-asia) | CBSE Class 12 |  |  |
 | [Environment and Natural Resources](https://lessicon.com/s/65aee1052443?src=github&c=cbse12-pol-environment) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Globalisation](https://lessicon.com/s/c4829ee17124?src=github&c=cbse12-pol-globalisation) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [India's External Relations](https://lessicon.com/s/665696679d82?src=github&c=cbse12-pol-external-relations) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [International Organisations](https://lessicon.com/s/c4af703ce48f?src=github&c=cbse12-pol-international-organis) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [New Centres of Power](https://lessicon.com/s/93a53a0dc6e5?src=github&c=cbse12-pol-new-centres) | CBSE Class 12 |  |  |
+| [Regional Aspirations](https://lessicon.com/s/3a69297794ac?src=github&c=cbse12-pol-regional-aspirations) | CBSE Class 12 |  |  |
+| [Security in the Contemporary World](https://lessicon.com/s/7e428ceb364e?src=github&c=cbse12-pol-security) | CBSE Class 12 |  |  |
 | [The Crisis of Democratic Order](https://lessicon.com/s/2f26a09c35b1?src=github&c=cbse12-pol-emergency) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [The End of Bipolarity](https://lessicon.com/s/031ddac75e13?src=github&c=cbse12-pol-end-of-bipolarity) | CBSE Class 12 |  |  |
 
 ### CBSE Class 9 Maths
 
