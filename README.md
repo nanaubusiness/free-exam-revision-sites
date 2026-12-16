@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-613 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+625 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -9,17 +9,17 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
@@ -41,7 +41,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
 - [University (first year)](#university-first-year) (72)
-- [Other](#other) (222)
+- [Other](#other) (234)
 
 ## NCEA (New Zealand)
 
@@ -946,9 +946,12 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Human Development](https://lessicon.com/s/e36895492c7f?src=github&c=cbse12-geo-human-development) | CBSE Class 12 |  |  |
+| [Human Geography: Nature and Scope](https://lessicon.com/s/00184671d459?src=github&c=cbse12-geo-human-geography) | CBSE Class 12 |  |  |
 | [Human Settlements](https://lessicon.com/s/5c116b7203b0?src=github&c=cbse12-geoi-settlements) | CBSE Class 12 |  |  |
 | [International Trade](https://lessicon.com/s/ddb153dd4434?src=github&c=cbse12-geo-international-trade) | CBSE Class 12 |  |  |
 | [Land Resources and Agriculture](https://lessicon.com/s/cf4ebaf5bd38?src=github&c=cbse12-geoi-land-agriculture) | CBSE Class 12 |  |  |
+| [Mineral and Energy Resources](https://lessicon.com/s/6f857f1f9377?src=github&c=cbse12-geoi-minerals-energy) | CBSE Class 12 |  |  |
+| [Planning and Sustainable Development in Indian Context](https://lessicon.com/s/18753f23ce0e?src=github&c=cbse12-geoi-planning-sustainable) | CBSE Class 12 |  |  |
 | [Population: Distribution, Density, Growth and Composition](https://lessicon.com/s/bae29216cfe2?src=github&c=cbse12-geoi-population) | CBSE Class 12 |  |  |
 | [Primary Activities](https://lessicon.com/s/19a60b7d85ba?src=github&c=cbse12-geo-primary-activities) | CBSE Class 12 |  |  |
 | [Secondary Activities](https://lessicon.com/s/8e26e103456d?src=github&c=cbse12-geo-secondary-activities) | CBSE Class 12 |  |  |
@@ -961,12 +964,18 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
+| [An Imperial Capital: Vijayanagara](https://lessicon.com/s/425a190cb501?src=github&c=cbse12-his-vijayanagara) | CBSE Class 12 |  |  |
 | [Bhakti-Sufi Traditions: Changes in Religious Beliefs and Devotional Texts](https://lessicon.com/s/47bdefb42d81?src=github&c=cbse12-his-bhakti-sufi) | CBSE Class 12 |  |  |
 | [Bricks, Beads and Bones: The Harappan Civilisation](https://lessicon.com/s/20db3a2f4fb9?src=github&c=cbse12-his-harappan) | CBSE Class 12 |  |  |
 | [Colonialism and the Countryside: Exploring Official Archives](https://lessicon.com/s/2f320e2499d8?src=github&c=cbse12-his-colonialism-countrysi) | CBSE Class 12 |  |  |
 | [Framing the Constitution: The Beginning of a New Era](https://lessicon.com/s/cf5a42f90f88?src=github&c=cbse12-his-framing-constitution) | CBSE Class 12 |  |  |
 | [Kings, Farmers and Towns: Early States and Economies](https://lessicon.com/s/69790871e8b5?src=github&c=cbse12-his-kings-farmers-towns) | CBSE Class 12 |  |  |
+| [Kinship, Caste and Class: Early Societies](https://lessicon.com/s/b04e30b8b508?src=github&c=cbse12-his-kinship-caste-class) | CBSE Class 12 |  |  |
 | [Mahatma Gandhi and the Nationalist Movement: Civil Disobedience and Beyond](https://lessicon.com/s/0463deccfb3e?src=github&c=cbse12-his-gandhi) | CBSE Class 12 |  |  |
+| [Peasants, Zamindars and the State: Agrarian Society and the Mughal Empire](https://lessicon.com/s/b439de7d7427?src=github&c=cbse12-his-peasants-zamindars) | CBSE Class 12 |  |  |
+| [Rebels and the Raj: The Revolt of 1857 and Its Representations](https://lessicon.com/s/b8b17b288dea?src=github&c=cbse12-his-rebels-raj) | CBSE Class 12 |  |  |
+| [Thinkers, Beliefs and Buildings: Cultural Developments](https://lessicon.com/s/49aee7265441?src=github&c=cbse12-his-thinkers-beliefs) | CBSE Class 12 |  |  |
+| [Through the Eyes of Travellers: Perceptions of Society](https://lessicon.com/s/491c3cfe2b52?src=github&c=cbse12-his-travellers) | CBSE Class 12 |  |  |
 
 ### CBSE Class 12 Indian Economic Development
 
@@ -1036,10 +1045,13 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Challenges to and Restoration of the Congress System](https://lessicon.com/s/8e3888777613?src=github&c=cbse12-pol-congress-system) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [Contemporary South Asia](https://lessicon.com/s/6a80a7ccc16f?src=github&c=cbse12-pol-south-asia) | CBSE Class 12 |  |  |
 | [Environment and Natural Resources](https://lessicon.com/s/65aee1052443?src=github&c=cbse12-pol-environment) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Era of One-Party Dominance](https://lessicon.com/s/0916d94fc9b5?src=github&c=cbse12-pol-one-party-dominance) | CBSE Class 12 |  |  |
 | [Globalisation](https://lessicon.com/s/c4829ee17124?src=github&c=cbse12-pol-globalisation) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [India's External Relations](https://lessicon.com/s/665696679d82?src=github&c=cbse12-pol-external-relations) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [International Organisations](https://lessicon.com/s/c4af703ce48f?src=github&c=cbse12-pol-international-organis) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 | [New Centres of Power](https://lessicon.com/s/93a53a0dc6e5?src=github&c=cbse12-pol-new-centres) | CBSE Class 12 |  |  |
+| [Politics of Planned Development](https://lessicon.com/s/8ded8afbe78d?src=github&c=cbse12-pol-planned-development) | CBSE Class 12 |  |  |
+| [Recent Developments in Indian Politics](https://lessicon.com/s/199619d5d703?src=github&c=cbse12-pol-recent-developments) | CBSE Class 12 |  |  |
 | [Regional Aspirations](https://lessicon.com/s/3a69297794ac?src=github&c=cbse12-pol-regional-aspirations) | CBSE Class 12 |  |  |
 | [Security in the Contemporary World](https://lessicon.com/s/7e428ceb364e?src=github&c=cbse12-pol-security) | CBSE Class 12 |  |  |
 | [The Crisis of Democratic Order](https://lessicon.com/s/2f26a09c35b1?src=github&c=cbse12-pol-emergency) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
