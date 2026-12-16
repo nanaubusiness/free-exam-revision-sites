@@ -9,17 +9,17 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 ## Exams coming up
 
 - NCEA 2026 exam period, 10 Nov–4 Dec 2026 (check NZQA for the English session)
-- NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 History exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Calculus exam, Mon 16 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 2 Chemistry exam, Mon 16 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
+- NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 1 Science exam, Wed 25 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Economics exam, Fri 27 Nov 2026 9:30am (NZQA timetable)
@@ -945,50 +945,50 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Human Development](https://lessicon.com/s/e36895492c7f?src=github&c=cbse12-geo-human-development) | CBSE Class 12 |  |  |
-| [Human Geography: Nature and Scope](https://lessicon.com/s/00184671d459?src=github&c=cbse12-geo-human-geography) | CBSE Class 12 |  |  |
-| [Human Settlements](https://lessicon.com/s/5c116b7203b0?src=github&c=cbse12-geoi-settlements) | CBSE Class 12 |  |  |
-| [International Trade](https://lessicon.com/s/ddb153dd4434?src=github&c=cbse12-geo-international-trade) | CBSE Class 12 |  |  |
-| [Land Resources and Agriculture](https://lessicon.com/s/cf4ebaf5bd38?src=github&c=cbse12-geoi-land-agriculture) | CBSE Class 12 |  |  |
-| [Mineral and Energy Resources](https://lessicon.com/s/6f857f1f9377?src=github&c=cbse12-geoi-minerals-energy) | CBSE Class 12 |  |  |
-| [Planning and Sustainable Development in Indian Context](https://lessicon.com/s/18753f23ce0e?src=github&c=cbse12-geoi-planning-sustainable) | CBSE Class 12 |  |  |
-| [Population: Distribution, Density, Growth and Composition](https://lessicon.com/s/bae29216cfe2?src=github&c=cbse12-geoi-population) | CBSE Class 12 |  |  |
-| [Primary Activities](https://lessicon.com/s/19a60b7d85ba?src=github&c=cbse12-geo-primary-activities) | CBSE Class 12 |  |  |
-| [Secondary Activities](https://lessicon.com/s/8e26e103456d?src=github&c=cbse12-geo-secondary-activities) | CBSE Class 12 |  |  |
-| [Tertiary and Quaternary Activities](https://lessicon.com/s/2e27f1fb776d?src=github&c=cbse12-geo-tertiary-quaternary) | CBSE Class 12 |  |  |
-| [The World Population](https://lessicon.com/s/e4556153235b?src=github&c=cbse12-geo-world-population) | CBSE Class 12 |  |  |
-| [Transport and Communication](https://lessicon.com/s/78fd24d20df1?src=github&c=cbse12-geo-transport-communicati) | CBSE Class 12 |  |  |
-| [Water Resources](https://lessicon.com/s/7a9072e785d0?src=github&c=cbse12-geoi-water) | CBSE Class 12 |  |  |
+| [Human Development](https://lessicon.com/library/cbse-class-12-geography/human-development?src=github&c=cbse12-geo-human-development) | CBSE Class 12 |  |  |
+| [Human Geography: Nature and Scope](https://lessicon.com/library/cbse-class-12-geography/human-geography-nature-and-scope?src=github&c=cbse12-geo-human-geography) | CBSE Class 12 |  |  |
+| [Human Settlements](https://lessicon.com/library/cbse-class-12-geography/human-settlements?src=github&c=cbse12-geoi-settlements) | CBSE Class 12 |  |  |
+| [International Trade](https://lessicon.com/library/cbse-class-12-geography/international-trade?src=github&c=cbse12-geo-international-trade) | CBSE Class 12 |  |  |
+| [Land Resources and Agriculture](https://lessicon.com/library/cbse-class-12-geography/land-resources-and-agriculture?src=github&c=cbse12-geoi-land-agriculture) | CBSE Class 12 |  |  |
+| [Mineral and Energy Resources](https://lessicon.com/library/cbse-class-12-geography/mineral-and-energy-resources?src=github&c=cbse12-geoi-minerals-energy) | CBSE Class 12 |  |  |
+| [Planning and Sustainable Development in Indian Context](https://lessicon.com/library/cbse-class-12-geography/planning-and-sustainable-development-in-indian-context?src=github&c=cbse12-geoi-planning-sustainable) | CBSE Class 12 |  |  |
+| [Population: Distribution, Density, Growth and Composition](https://lessicon.com/library/cbse-class-12-geography/population-distribution-density-growth-and-composition?src=github&c=cbse12-geoi-population) | CBSE Class 12 |  |  |
+| [Primary Activities](https://lessicon.com/library/cbse-class-12-geography/primary-activities?src=github&c=cbse12-geo-primary-activities) | CBSE Class 12 |  |  |
+| [Secondary Activities](https://lessicon.com/library/cbse-class-12-geography/secondary-activities?src=github&c=cbse12-geo-secondary-activities) | CBSE Class 12 |  |  |
+| [Tertiary and Quaternary Activities](https://lessicon.com/library/cbse-class-12-geography/tertiary-and-quaternary-activities?src=github&c=cbse12-geo-tertiary-quaternary) | CBSE Class 12 |  |  |
+| [The World Population](https://lessicon.com/library/cbse-class-12-geography/the-world-population?src=github&c=cbse12-geo-world-population) | CBSE Class 12 |  |  |
+| [Transport and Communication](https://lessicon.com/library/cbse-class-12-geography/transport-and-communication?src=github&c=cbse12-geo-transport-communicati) | CBSE Class 12 |  |  |
+| [Water Resources](https://lessicon.com/library/cbse-class-12-geography/water-resources?src=github&c=cbse12-geoi-water) | CBSE Class 12 |  |  |
 
 ### CBSE Class 12 History
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [An Imperial Capital: Vijayanagara](https://lessicon.com/s/425a190cb501?src=github&c=cbse12-his-vijayanagara) | CBSE Class 12 |  |  |
-| [Bhakti-Sufi Traditions: Changes in Religious Beliefs and Devotional Texts](https://lessicon.com/s/47bdefb42d81?src=github&c=cbse12-his-bhakti-sufi) | CBSE Class 12 |  |  |
-| [Bricks, Beads and Bones: The Harappan Civilisation](https://lessicon.com/s/20db3a2f4fb9?src=github&c=cbse12-his-harappan) | CBSE Class 12 |  |  |
-| [Colonialism and the Countryside: Exploring Official Archives](https://lessicon.com/s/2f320e2499d8?src=github&c=cbse12-his-colonialism-countrysi) | CBSE Class 12 |  |  |
-| [Framing the Constitution: The Beginning of a New Era](https://lessicon.com/s/cf5a42f90f88?src=github&c=cbse12-his-framing-constitution) | CBSE Class 12 |  |  |
-| [Kings, Farmers and Towns: Early States and Economies](https://lessicon.com/s/69790871e8b5?src=github&c=cbse12-his-kings-farmers-towns) | CBSE Class 12 |  |  |
-| [Kinship, Caste and Class: Early Societies](https://lessicon.com/s/b04e30b8b508?src=github&c=cbse12-his-kinship-caste-class) | CBSE Class 12 |  |  |
-| [Mahatma Gandhi and the Nationalist Movement: Civil Disobedience and Beyond](https://lessicon.com/s/0463deccfb3e?src=github&c=cbse12-his-gandhi) | CBSE Class 12 |  |  |
-| [Peasants, Zamindars and the State: Agrarian Society and the Mughal Empire](https://lessicon.com/s/b439de7d7427?src=github&c=cbse12-his-peasants-zamindars) | CBSE Class 12 |  |  |
-| [Rebels and the Raj: The Revolt of 1857 and Its Representations](https://lessicon.com/s/b8b17b288dea?src=github&c=cbse12-his-rebels-raj) | CBSE Class 12 |  |  |
-| [Thinkers, Beliefs and Buildings: Cultural Developments](https://lessicon.com/s/49aee7265441?src=github&c=cbse12-his-thinkers-beliefs) | CBSE Class 12 |  |  |
-| [Through the Eyes of Travellers: Perceptions of Society](https://lessicon.com/s/491c3cfe2b52?src=github&c=cbse12-his-travellers) | CBSE Class 12 |  |  |
+| [An Imperial Capital: Vijayanagara](https://lessicon.com/library/cbse-class-12-history/an-imperial-capital-vijayanagara?src=github&c=cbse12-his-vijayanagara) | CBSE Class 12 |  |  |
+| [Bhakti-Sufi Traditions: Changes in Religious Beliefs and Devotional Texts](https://lessicon.com/library/cbse-class-12-history/bhakti-sufi-traditions-changes-in-religious-beliefs?src=github&c=cbse12-his-bhakti-sufi) | CBSE Class 12 |  |  |
+| [Bricks, Beads and Bones: The Harappan Civilisation](https://lessicon.com/library/cbse-class-12-history/bricks-beads-and-bones-the-harappan-civilisation?src=github&c=cbse12-his-harappan) | CBSE Class 12 |  |  |
+| [Colonialism and the Countryside: Exploring Official Archives](https://lessicon.com/library/cbse-class-12-history/colonialism-and-the-countryside-exploring-official-archives?src=github&c=cbse12-his-colonialism-countrysi) | CBSE Class 12 |  |  |
+| [Framing the Constitution: The Beginning of a New Era](https://lessicon.com/library/cbse-class-12-history/framing-the-constitution-the-beginning-of-a-new-era?src=github&c=cbse12-his-framing-constitution) | CBSE Class 12 |  |  |
+| [Kings, Farmers and Towns: Early States and Economies](https://lessicon.com/library/cbse-class-12-history/kings-farmers-and-towns-early-states-and-economies?src=github&c=cbse12-his-kings-farmers-towns) | CBSE Class 12 |  |  |
+| [Kinship, Caste and Class: Early Societies](https://lessicon.com/library/cbse-class-12-history/kinship-caste-and-class-early-societies?src=github&c=cbse12-his-kinship-caste-class) | CBSE Class 12 |  |  |
+| [Mahatma Gandhi and the Nationalist Movement: Civil Disobedience and Beyond](https://lessicon.com/library/cbse-class-12-history/mahatma-gandhi-and-the-nationalist-movement-civil?src=github&c=cbse12-his-gandhi) | CBSE Class 12 |  |  |
+| [Peasants, Zamindars and the State: Agrarian Society and the Mughal Empire](https://lessicon.com/library/cbse-class-12-history/peasants-zamindars-and-the-state-agrarian-society?src=github&c=cbse12-his-peasants-zamindars) | CBSE Class 12 |  |  |
+| [Rebels and the Raj: The Revolt of 1857 and Its Representations](https://lessicon.com/library/cbse-class-12-history/rebels-and-the-raj-the-revolt-of-1857-and-its?src=github&c=cbse12-his-rebels-raj) | CBSE Class 12 |  |  |
+| [Thinkers, Beliefs and Buildings: Cultural Developments](https://lessicon.com/library/cbse-class-12-history/thinkers-beliefs-and-buildings-cultural-developments?src=github&c=cbse12-his-thinkers-beliefs) | CBSE Class 12 |  |  |
+| [Through the Eyes of Travellers: Perceptions of Society](https://lessicon.com/library/cbse-class-12-history/through-the-eyes-of-travellers-perceptions-of-society?src=github&c=cbse12-his-travellers) | CBSE Class 12 |  |  |
 
 ### CBSE Class 12 Indian Economic Development
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Comparative Development Experiences of India and its Neighbours](https://lessicon.com/s/917e48896dea?src=github&c=cbse12-ied-comparative-developme) | CBSE Class 12 |  |  |
-| [Employment: Growth, Informalisation and Other Issues](https://lessicon.com/s/fdb3f4e9aac7?src=github&c=cbse12-ied-employment) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Environment and Sustainable Development](https://lessicon.com/s/c3025924e580?src=github&c=cbse12-ied-environment) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Human Capital Formation in India](https://lessicon.com/s/b6930a954968?src=github&c=cbse12-ied-human-capital) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Indian Economy 1950–1990](https://lessicon.com/s/66cd26445749?src=github&c=cbse12-ied-1950-1990) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Indian Economy on the Eve of Independence](https://lessicon.com/s/fbe7250ae36b?src=github&c=cbse12-ied-eve-of-independence) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Liberalisation, Privatisation and Globalisation](https://lessicon.com/s/d882e570c0a1?src=github&c=cbse12-ied-lpg) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Rural Development](https://lessicon.com/s/9f6b438de1ef?src=github&c=cbse12-ied-rural-development) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Comparative Development Experiences of India and its Neighbours](https://lessicon.com/library/cbse-class-12-indian-economic-development/comparative-development-experiences-of-india-and-its?src=github&c=cbse12-ied-comparative-developme) | CBSE Class 12 |  |  |
+| [Employment: Growth, Informalisation and Other Issues](https://lessicon.com/library/cbse-class-12-indian-economic-development/employment-growth-informalisation-and-other-issues?src=github&c=cbse12-ied-employment) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Environment and Sustainable Development](https://lessicon.com/library/cbse-class-12-indian-economic-development/environment-and-sustainable-development?src=github&c=cbse12-ied-environment) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Human Capital Formation in India](https://lessicon.com/library/cbse-class-12-indian-economic-development/human-capital-formation-in-india?src=github&c=cbse12-ied-human-capital) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Indian Economy 1950–1990](https://lessicon.com/library/cbse-class-12-indian-economic-development/indian-economy-1950-1990?src=github&c=cbse12-ied-1950-1990) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Indian Economy on the Eve of Independence](https://lessicon.com/library/cbse-class-12-indian-economic-development/indian-economy-on-the-eve-of-independence?src=github&c=cbse12-ied-eve-of-independence) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Liberalisation, Privatisation and Globalisation](https://lessicon.com/library/cbse-class-12-indian-economic-development/liberalisation-privatisation-and-globalisation?src=github&c=cbse12-ied-lpg) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Rural Development](https://lessicon.com/library/cbse-class-12-indian-economic-development/rural-development?src=github&c=cbse12-ied-rural-development) | CBSE Class 12 Economics board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
 
 ### CBSE Class 12 Macroeconomics
 
@@ -1041,21 +1041,21 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Challenges of Nation Building](https://lessicon.com/s/ad82dced7f0b?src=github&c=cbse12-pol-nation-building) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Challenges to and Restoration of the Congress System](https://lessicon.com/s/8e3888777613?src=github&c=cbse12-pol-congress-system) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Contemporary South Asia](https://lessicon.com/s/6a80a7ccc16f?src=github&c=cbse12-pol-south-asia) | CBSE Class 12 |  |  |
-| [Environment and Natural Resources](https://lessicon.com/s/65aee1052443?src=github&c=cbse12-pol-environment) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [Era of One-Party Dominance](https://lessicon.com/s/0916d94fc9b5?src=github&c=cbse12-pol-one-party-dominance) | CBSE Class 12 |  |  |
-| [Globalisation](https://lessicon.com/s/c4829ee17124?src=github&c=cbse12-pol-globalisation) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [India's External Relations](https://lessicon.com/s/665696679d82?src=github&c=cbse12-pol-external-relations) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [International Organisations](https://lessicon.com/s/c4af703ce48f?src=github&c=cbse12-pol-international-organis) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [New Centres of Power](https://lessicon.com/s/93a53a0dc6e5?src=github&c=cbse12-pol-new-centres) | CBSE Class 12 |  |  |
-| [Politics of Planned Development](https://lessicon.com/s/8ded8afbe78d?src=github&c=cbse12-pol-planned-development) | CBSE Class 12 |  |  |
-| [Recent Developments in Indian Politics](https://lessicon.com/s/199619d5d703?src=github&c=cbse12-pol-recent-developments) | CBSE Class 12 |  |  |
-| [Regional Aspirations](https://lessicon.com/s/3a69297794ac?src=github&c=cbse12-pol-regional-aspirations) | CBSE Class 12 |  |  |
-| [Security in the Contemporary World](https://lessicon.com/s/7e428ceb364e?src=github&c=cbse12-pol-security) | CBSE Class 12 |  |  |
-| [The Crisis of Democratic Order](https://lessicon.com/s/2f26a09c35b1?src=github&c=cbse12-pol-emergency) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
-| [The End of Bipolarity](https://lessicon.com/s/031ddac75e13?src=github&c=cbse12-pol-end-of-bipolarity) | CBSE Class 12 |  |  |
+| [Challenges of Nation Building](https://lessicon.com/library/cbse-class-12-political-science/challenges-of-nation-building?src=github&c=cbse12-pol-nation-building) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Challenges to and Restoration of the Congress System](https://lessicon.com/library/cbse-class-12-political-science/challenges-to-and-restoration-of-the-congress-system?src=github&c=cbse12-pol-congress-system) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Contemporary South Asia](https://lessicon.com/library/cbse-class-12-political-science/contemporary-south-asia?src=github&c=cbse12-pol-south-asia) | CBSE Class 12 |  |  |
+| [Environment and Natural Resources](https://lessicon.com/library/cbse-class-12-political-science/environment-and-natural-resources?src=github&c=cbse12-pol-environment) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [Era of One-Party Dominance](https://lessicon.com/library/cbse-class-12-political-science/era-of-one-party-dominance?src=github&c=cbse12-pol-one-party-dominance) | CBSE Class 12 |  |  |
+| [Globalisation](https://lessicon.com/library/cbse-class-12-political-science/globalisation?src=github&c=cbse12-pol-globalisation) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [India's External Relations](https://lessicon.com/library/cbse-class-12-political-science/indias-external-relations?src=github&c=cbse12-pol-external-relations) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [International Organisations](https://lessicon.com/library/cbse-class-12-political-science/international-organisations?src=github&c=cbse12-pol-international-organis) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [New Centres of Power](https://lessicon.com/library/cbse-class-12-political-science/new-centres-of-power?src=github&c=cbse12-pol-new-centres) | CBSE Class 12 |  |  |
+| [Politics of Planned Development](https://lessicon.com/library/cbse-class-12-political-science/politics-of-planned-development?src=github&c=cbse12-pol-planned-development) | CBSE Class 12 |  |  |
+| [Recent Developments in Indian Politics](https://lessicon.com/library/cbse-class-12-political-science/recent-developments-in-indian-politics?src=github&c=cbse12-pol-recent-developments) | CBSE Class 12 |  |  |
+| [Regional Aspirations](https://lessicon.com/library/cbse-class-12-political-science/regional-aspirations?src=github&c=cbse12-pol-regional-aspirations) | CBSE Class 12 |  |  |
+| [Security in the Contemporary World](https://lessicon.com/library/cbse-class-12-political-science/security-in-the-contemporary-world?src=github&c=cbse12-pol-security) | CBSE Class 12 |  |  |
+| [The Crisis of Democratic Order](https://lessicon.com/library/cbse-class-12-political-science/the-crisis-of-democratic-order?src=github&c=cbse12-pol-emergency) | CBSE Class 12 Political Science board exam | CBSE Class 12 pre-boards, Dec 2026–Jan 2027 |  |
+| [The End of Bipolarity](https://lessicon.com/library/cbse-class-12-political-science/the-end-of-bipolarity?src=github&c=cbse12-pol-end-of-bipolarity) | CBSE Class 12 |  |  |
 
 ### CBSE Class 9 Maths
 
