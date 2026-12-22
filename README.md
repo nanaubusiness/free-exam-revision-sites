@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-644 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+648 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -41,7 +41,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
 - [University (first year)](#university-first-year) (72)
-- [Other](#other) (253)
+- [Other](#other) (257)
 
 ## NCEA (New Zealand)
 
@@ -1103,10 +1103,14 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
-| [Human and Social Biology](https://lessicon.com/s/f9610fa1e132?src=github&c=hsb) | CSEC exams, January 2027: Paper 02 on Wednesday, January 6, Paper 01 on Tuesday, January 19 · May–June 2027: Paper 02 on Monday, May 10, Paper 01 on Monday, May 31 |  |  |
-| [Mathematics](https://lessicon.com/s/00f173972b91?src=github&c=mathematics) | CSEC exams, January 2027: Paper 02 on Monday, January 11, Paper 01 on Friday, January 15 · May–June 2027: Paper 02 on Tuesday, May 11, Paper 01 on Thursday, May 27 |  |  |
-| [Principles of Business](https://lessicon.com/s/5eb8849b6df8?src=github&c=pob) | CSEC exams, January 2027: Paper 02 on Tuesday, January 5, Paper 01 on Tuesday, January 26 · May–June 2027: Paper 02 on Tuesday, May 25, Paper 01 on Wednesday, June 9 |  |  |
-| [Social Studies](https://lessicon.com/s/357339d4c59c?src=github&c=social-studies) | CSEC exams, January 2027: Paper 02 on Friday, January 8, Paper 01 on Wednesday, January 27 · May–June 2027: Paper 02 on Wednesday, May 12, Paper 01 on Wednesday, June 2 |  |  |
+| [Biology](https://lessicon.com/s/91e985ad4e68?src=github&c=biology) | CSEC exams, January 2027: Paper 02 on Thursday, January 14, Paper 01 on Thursday, January 21 · May–June 2027: Paper 02 on Thursday, May 13, Paper 01 on Friday, June 4 |  |  |
+| [Chemistry](https://lessicon.com/s/602ff4565c12?src=github&c=chemistry) | CSEC exams, January 2027: Paper 02 on Tuesday, January 12, Paper 01 on Thursday, January 28 · May–June 2027: Paper 02 on Friday, May 14, Paper 01 on Tuesday, June 8 |  |  |
+| [Human and Social Biology](https://lessicon.com/library/csec/human-and-social-biology?src=github&c=hsb) | CSEC exams, January 2027: Paper 02 on Wednesday, January 6, Paper 01 on Tuesday, January 19 · May–June 2027: Paper 02 on Monday, May 10, Paper 01 on Monday, May 31 |  |  |
+| [Information Technology](https://lessicon.com/s/510dd62e144b?src=github&c=information-technology) | CSEC exams, January 2027: Paper 02 on Friday, January 8, Paper 01 on Friday, January 29 · May–June 2027: Paper 02 on Thursday, May 13, Paper 01 on Friday, May 28 |  |  |
+| [Mathematics](https://lessicon.com/library/csec/mathematics?src=github&c=mathematics) | CSEC exams, January 2027: Paper 02 on Monday, January 11, Paper 01 on Friday, January 15 · May–June 2027: Paper 02 on Tuesday, May 11, Paper 01 on Thursday, May 27 |  |  |
+| [Physics](https://lessicon.com/s/683006bbb23e?src=github&c=physics) | CSEC exams, January 2027: Paper 02 on Tuesday, January 5, Paper 01 on Monday, January 25 · May–June 2027: Paper 02 on Friday, May 21, Paper 01 on Tuesday, June 1 |  |  |
+| [Principles of Business](https://lessicon.com/library/csec/principles-of-business?src=github&c=pob) | CSEC exams, January 2027: Paper 02 on Tuesday, January 5, Paper 01 on Tuesday, January 26 · May–June 2027: Paper 02 on Tuesday, May 25, Paper 01 on Wednesday, June 9 |  |  |
+| [Social Studies](https://lessicon.com/library/csec/social-studies?src=github&c=social-studies) | CSEC exams, January 2027: Paper 02 on Friday, January 8, Paper 01 on Wednesday, January 27 · May–June 2027: Paper 02 on Wednesday, May 12, Paper 01 on Wednesday, June 2 |  |  |
 
 ### ENEM
 
