@@ -1131,15 +1131,15 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Biologi](https://lessicon.com/library/spm/biologi?src=github&c=biologi) | SPM 2026 Biologi |  |  |
-| [Biologi Kertas 1](https://lessicon.com/s/32f2d83e1060?src=github&c=biologi-k1) | SPM 2026 Biologi Kertas 1 (4551/1) · Isnin, 18 Januari 2027 |  |  |
-| [Fizik Kertas 1](https://lessicon.com/s/387b41d25ff2?src=github&c=fizik-k1) | SPM 2026 Fizik Kertas 1 (4531/1) · Selasa, 12 Januari 2027 |  |  |
+| [Biologi Kertas 1](https://lessicon.com/library/spm/biologi-kertas-1?src=github&c=biologi-k1) | SPM 2026 Biologi Kertas 1 (4551/1) · Isnin, 18 Januari 2027 |  |  |
+| [Fizik Kertas 1](https://lessicon.com/library/spm/fizik-kertas-1?src=github&c=fizik-k1) | SPM 2026 Fizik Kertas 1 (4531/1) · Selasa, 12 Januari 2027 |  |  |
 | [Matematik](https://lessicon.com/library/spm/matematik?src=github&c=matematik) | SPM 2026 Matematik (1449) |  |  |
-| [Matematik Kertas 2](https://lessicon.com/s/cab45dda4f02?src=github&c=matematik-k2) | SPM 2026 Matematik Kertas 2 (1449/2) · Isnin, 11 Januari 2027 |  |  |
-| [Perniagaan Kertas 2](https://lessicon.com/s/928c5cc49a89?src=github&c=perniagaan-k2) | SPM 2026 Perniagaan Kertas 2 (3766/2) · Rabu, 13 Januari 2027 |  |  |
-| [Sains Kertas 1](https://lessicon.com/s/70eb0afcc097?src=github&c=sains-k1) | SPM 2026 Sains Kertas 1 (1511/1) · Selasa, 12 Januari 2027 |  |  |
+| [Matematik Kertas 2](https://lessicon.com/library/spm/matematik-kertas-2?src=github&c=matematik-k2) | SPM 2026 Matematik Kertas 2 (1449/2) · Isnin, 11 Januari 2027 |  |  |
+| [Perniagaan Kertas 2](https://lessicon.com/library/spm/perniagaan-kertas-2?src=github&c=perniagaan-k2) | SPM 2026 Perniagaan Kertas 2 (3766/2) · Rabu, 13 Januari 2027 |  |  |
+| [Sains Kertas 1](https://lessicon.com/library/spm/sains-kertas-1?src=github&c=sains-k1) | SPM 2026 Sains Kertas 1 (1511/1) · Selasa, 12 Januari 2027 |  |  |
 | [Sejarah](https://lessicon.com/library/spm/sejarah?src=github&c=spm) | SPM 2026 Sejarah (1249) |  |  |
-| [Sejarah Tingkatan 4](https://lessicon.com/s/9b397636079a?src=github&c=sejarah-t4) | SPM 2026 Sejarah Kertas 1 (1249/1) · Rabu, 13 Januari 2027 |  |  |
-| [Sejarah Tingkatan 5](https://lessicon.com/s/6b99d446af0a?src=github&c=sejarah-t5) | SPM 2026 Sejarah Kertas 1 (1249/1) · Rabu, 13 Januari 2027 |  |  |
+| [Sejarah Tingkatan 4](https://lessicon.com/library/spm/sejarah-tingkatan-4?src=github&c=sejarah-t4) | SPM 2026 Sejarah Kertas 1 (1249/1) · Rabu, 13 Januari 2027 |  |  |
+| [Sejarah Tingkatan 5](https://lessicon.com/library/spm/sejarah-tingkatan-5?src=github&c=sejarah-t5) | SPM 2026 Sejarah Kertas 1 (1249/1) · Rabu, 13 Januari 2027 |  |  |
 
 ### Vestibular Fuvest e Unicamp
 
