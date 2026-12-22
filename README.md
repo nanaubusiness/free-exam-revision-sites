@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-625 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+632 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -15,9 +15,9 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - NCEA Level 3 Biology exam, Tue 17 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 2 Physics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Economics exam, Wed 18 Nov 2026 2:00pm (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
-- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
 - NCEA Level 1 Chemistry and Biology exam, Thu 19 Nov 2026 2:00pm (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 (NZQA timetable)
+- NCEA Level 2 Mathematics and Statistics exam, Thu 19 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 2 Biology exam, Fri 20 Nov 2026 9:30am (NZQA timetable)
 - NCEA Level 3 Chemistry exam, Fri 20 Nov 2026 2:00pm (NZQA timetable)
 - NCEA Level 3 Statistics exam, Tue 24 Nov 2026 9:30am (NZQA timetable)
@@ -41,7 +41,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
 - [University (first year)](#university-first-year) (72)
-- [Other](#other) (234)
+- [Other](#other) (241)
 
 ## NCEA (New Zealand)
 
@@ -1131,8 +1131,15 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | Topic | Exam / board | When | Built from |
 |---|---|---|---|
 | [Biologi](https://lessicon.com/library/spm/biologi?src=github&c=biologi) | SPM 2026 Biologi |  |  |
+| [Biologi Kertas 1](https://lessicon.com/s/32f2d83e1060?src=github&c=biologi-k1) | SPM 2026 Biologi Kertas 1 (4551/1) · Isnin, 18 Januari 2027 |  |  |
+| [Fizik Kertas 1](https://lessicon.com/s/387b41d25ff2?src=github&c=fizik-k1) | SPM 2026 Fizik Kertas 1 (4531/1) · Selasa, 12 Januari 2027 |  |  |
 | [Matematik](https://lessicon.com/library/spm/matematik?src=github&c=matematik) | SPM 2026 Matematik (1449) |  |  |
+| [Matematik Kertas 2](https://lessicon.com/s/cab45dda4f02?src=github&c=matematik-k2) | SPM 2026 Matematik Kertas 2 (1449/2) · Isnin, 11 Januari 2027 |  |  |
+| [Perniagaan Kertas 2](https://lessicon.com/s/928c5cc49a89?src=github&c=perniagaan-k2) | SPM 2026 Perniagaan Kertas 2 (3766/2) · Rabu, 13 Januari 2027 |  |  |
+| [Sains Kertas 1](https://lessicon.com/s/70eb0afcc097?src=github&c=sains-k1) | SPM 2026 Sains Kertas 1 (1511/1) · Selasa, 12 Januari 2027 |  |  |
 | [Sejarah](https://lessicon.com/library/spm/sejarah?src=github&c=spm) | SPM 2026 Sejarah (1249) |  |  |
+| [Sejarah Tingkatan 4](https://lessicon.com/s/9b397636079a?src=github&c=sejarah-t4) | SPM 2026 Sejarah Kertas 1 (1249/1) · Rabu, 13 Januari 2027 |  |  |
+| [Sejarah Tingkatan 5](https://lessicon.com/s/6b99d446af0a?src=github&c=sejarah-t5) | SPM 2026 Sejarah Kertas 1 (1249/1) · Rabu, 13 Januari 2027 |  |  |
 
 ### Vestibular Fuvest e Unicamp
 
