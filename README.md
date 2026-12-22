@@ -1,6 +1,6 @@
 # Free exam revision sites: GCSE, A-level, AP, SAT, IB, NCEA and first-year university
 
-632 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
+640 free, fact-checked study sites, one per exam topic, built with [Lessicon](https://lessicon.com/?src=github&c=readme) by Aboud, a student.
 
 Each link opens a whole study website for that topic: short explanations, flashcards, a quiz and a concept map. Every card and quiz answer was checked against the source notes before the site was listed. Nothing to install and no account needed to study from them.
 
@@ -41,7 +41,7 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 - [SAT](#sat) (8)
 - [IB Diploma](#ib-diploma) (4)
 - [University (first year)](#university-first-year) (72)
-- [Other](#other) (241)
+- [Other](#other) (249)
 
 ## NCEA (New Zealand)
 
@@ -1107,6 +1107,19 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 | [Física](https://lessicon.com/library/enem/fisica?src=github&c=enem) | ENEM 2026, 2º dia: Ciências da Natureza |  |  |
 | [Matemática](https://lessicon.com/library/enem/matematica?src=github&c=enem) | ENEM 2026, 2º dia: Matemática e suas Tecnologias |  |  |
 | [Química](https://lessicon.com/library/enem/quimica?src=github&c=enem) | ENEM 2026, 2º dia: Ciências da Natureza |  |  |
+
+### New York Regents
+
+| Topic | Exam / board | When | Built from |
+|---|---|---|---|
+| [Algebra I](https://lessicon.com/s/640811f60572?src=github&c=algebra-1) | Next Regents exams: Wednesday, January 27, 2027, 1:15 p.m. · Wednesday, June 16, 2027, 1:15 p.m. |  |  |
+| [Algebra II](https://lessicon.com/s/f3a2e13cbfcb?src=github&c=algebra-2) | Next Regents exams: Friday, January 29, 2027, 9:15 a.m. · Thursday, June 17, 2027, 1:15 p.m. |  |  |
+| [Earth and Space Sciences](https://lessicon.com/s/8e1db6c2b946?src=github&c=earth-space) | Next Regents exams: Tuesday, January 26, 2027, 1:15 p.m. · Tuesday, June 15, 2027, 1:15 p.m. |  |  |
+| [Geometry](https://lessicon.com/s/596f404cc8c8?src=github&c=geometry) | Next Regents exams: Thursday, January 28, 2027, 1:15 p.m. · Tuesday, June 22, 2027, 1:15 p.m. |  |  |
+| [Global History and Geography II](https://lessicon.com/s/11fc9251398d?src=github&c=global-2) | Next Regents exams: Thursday, January 28, 2027, 9:15 a.m. · Wednesday, June 16, 2027, 9:15 a.m. |  |  |
+| [Life Science: Biology](https://lessicon.com/s/7bad1d924c1a?src=github&c=biology) | Next Regents exams: Friday, January 29, 2027, 9:15 a.m. · Thursday, June 17, 2027, 9:15 a.m. |  |  |
+| [Physical Setting/Chemistry](https://lessicon.com/s/1d9220741ac1?src=github&c=chemistry) | Next Regents exams: Tuesday, January 26, 2027, 1:15 p.m. · Wednesday, June 23, 2027, 9:15 a.m. |  |  |
+| [US History and Government](https://lessicon.com/s/26493b3a3340?src=github&c=us-history) | Next Regents exams: Wednesday, January 27, 2027, 9:15 a.m. · Tuesday, June 22, 2027, 9:15 a.m. |  |  |
 
 ### Nursing NCLEX
 
