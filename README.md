@@ -1114,12 +1114,12 @@ Got your own notes or your teacher's slides? [Turn them into a study site like t
 |---|---|---|---|
 | [Algebra I](https://lessicon.com/s/640811f60572?src=github&c=algebra-1) | Next Regents exams: Wednesday, January 27, 2027, 1:15 p.m. · Wednesday, June 16, 2027, 1:15 p.m. |  |  |
 | [Algebra II](https://lessicon.com/s/f3a2e13cbfcb?src=github&c=algebra-2) | Next Regents exams: Friday, January 29, 2027, 9:15 a.m. · Thursday, June 17, 2027, 1:15 p.m. |  |  |
-| [Earth and Space Sciences](https://lessicon.com/s/8e1db6c2b946?src=github&c=earth-space) | Next Regents exams: Tuesday, January 26, 2027, 1:15 p.m. · Tuesday, June 15, 2027, 1:15 p.m. |  |  |
-| [Geometry](https://lessicon.com/s/596f404cc8c8?src=github&c=geometry) | Next Regents exams: Thursday, January 28, 2027, 1:15 p.m. · Tuesday, June 22, 2027, 1:15 p.m. |  |  |
+| [Earth and Space Sciences](https://lessicon.com/library/new-york-regents/earth-and-space-sciences?src=github&c=earth-space) | Next Regents exams: Tuesday, January 26, 2027, 1:15 p.m. · Tuesday, June 15, 2027, 1:15 p.m. |  |  |
+| [Geometry](https://lessicon.com/library/new-york-regents/geometry?src=github&c=geometry) | Next Regents exams: Thursday, January 28, 2027, 1:15 p.m. · Tuesday, June 22, 2027, 1:15 p.m. |  |  |
 | [Global History and Geography II](https://lessicon.com/s/11fc9251398d?src=github&c=global-2) | Next Regents exams: Thursday, January 28, 2027, 9:15 a.m. · Wednesday, June 16, 2027, 9:15 a.m. |  |  |
-| [Life Science: Biology](https://lessicon.com/s/7bad1d924c1a?src=github&c=biology) | Next Regents exams: Friday, January 29, 2027, 9:15 a.m. · Thursday, June 17, 2027, 9:15 a.m. |  |  |
+| [Life Science: Biology](https://lessicon.com/library/new-york-regents/life-science-biology?src=github&c=biology) | Next Regents exams: Friday, January 29, 2027, 9:15 a.m. · Thursday, June 17, 2027, 9:15 a.m. |  |  |
 | [Physical Setting/Chemistry](https://lessicon.com/s/1d9220741ac1?src=github&c=chemistry) | Next Regents exams: Tuesday, January 26, 2027, 1:15 p.m. · Wednesday, June 23, 2027, 9:15 a.m. |  |  |
-| [US History and Government](https://lessicon.com/s/26493b3a3340?src=github&c=us-history) | Next Regents exams: Wednesday, January 27, 2027, 9:15 a.m. · Tuesday, June 22, 2027, 9:15 a.m. |  |  |
+| [US History and Government](https://lessicon.com/library/new-york-regents/us-history-and-government?src=github&c=us-history) | Next Regents exams: Wednesday, January 27, 2027, 9:15 a.m. · Tuesday, June 22, 2027, 9:15 a.m. |  |  |
 
 ### Nursing NCLEX
 
